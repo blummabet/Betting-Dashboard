@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T20:47:26.717331+00:00",
+ "generatedAt": "2026-11-28T21:02:45.707168+00:00",
  "engine": "2026-09-01",
  "engineGefiltert": true,
  "regeln": {
@@ -16,22 +16,22 @@
    "strom": "betfair",
    "n": 6758,
    "status": "freigegeben",
-   "grund": "ROI belegt (Untergrenze +45.4 %) — für diese Schublade wird gar kein CLV erhoben. Unbekannt ist kein Nein, aber auch kein Ja.",
-   "roi": 0.5638,
-   "pl": 3810.07,
-   "roiLb": 0.4542,
+   "grund": "ROI belegt (Untergrenze +45.5 %) — für diese Schublade wird gar kein CLV erhoben. Unbekannt ist kein Nein, aber auch kein Ja.",
+   "roi": 0.5643,
+   "pl": 3813.45,
+   "roiLb": 0.4547,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
    "clvOg": null,
    "fehltN": 0,
-   "noetigNRoi": 256,
+   "noetigNRoi": 255,
    "noetigNClv": null,
    "noetigGrund": null,
    "entfernung": {
-    "median": 255,
+    "median": 254,
     "lo": 205,
-    "hi": 322,
+    "hi": 321,
     "nieAnteil": 0.0,
     "schaetzbar": true
    },
@@ -55,7 +55,7 @@
     "roiBei": 0.0529,
     "rausgefallen": 0,
     "nNeu": 264,
-    "roiNeu": 13.1312
+    "roiNeu": 13.144
    }
   },
   {
@@ -82,7 +82,7 @@
     "nieAnteil": 0.017,
     "schaetzbar": false
    },
-   "alterTage": 5.9,
+   "alterTage": 6.0,
    "art": "vorangemeldet",
    "angemeldet": "2026-09-01T20:41:52.601081+00:00",
    "zielN": 40,
@@ -381,6 +381,40 @@
     "ab": "2026-10-23T18:30:06.608600+00:00",
     "nBei": 34,
     "nNeu": 0
+   }
+  },
+  {
+   "schublade": "English Premier League · Over/Under 3.5 Goals",
+   "strom": "betfair",
+   "n": 44,
+   "status": "kandidat",
+   "grund": "ROI belegt (Untergrenze +9.1 %) — aber von 442 gleichzeitig geprüften Schubladen legt der Zufall allein 22.1 über diese Hürde, und drüber liegen 29. Freigabe erst nach Bestätigung nach vorn.",
+   "roi": 0.312,
+   "pl": 13.73,
+   "roiLb": 0.091,
+   "clv": 0.12,
+   "clvLb": null,
+   "clvUrteil": "gemessen, nicht belegt",
+   "clvOg": null,
+   "fehltN": 17,
+   "noetigNRoi": null,
+   "noetigNClv": null,
+   "noetigGrund": "keine_einzelwerte",
+   "entfernung": null,
+   "alterTage": null,
+   "art": "liga_markt",
+   "naeherung": false,
+   "mehrfachtest": {
+    "nTests": 442,
+    "erwartet": 22.1,
+    "nUeber": 29,
+    "ueberschuss": false
+   },
+   "zielN": 61,
+   "seitKandidat": {
+    "ab": "2026-10-31T14:58:14.175902+00:00",
+    "nBei": 31,
+    "nNeu": 13
    }
   },
   {
@@ -792,40 +826,6 @@
    }
   },
   {
-   "schublade": "English Premier League · Over/Under 3.5 Goals",
-   "strom": "betfair",
-   "n": 44,
-   "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +3.3 %) — aber von 442 gleichzeitig geprüften Schubladen legt der Zufall allein 22.1 über diese Hürde, und drüber liegen 29. Freigabe erst nach Bestätigung nach vorn.",
-   "roi": 0.2548,
-   "pl": 11.21,
-   "roiLb": 0.0333,
-   "clv": 0.12,
-   "clvLb": null,
-   "clvUrteil": "gemessen, nicht belegt",
-   "clvOg": null,
-   "fehltN": 17,
-   "noetigNRoi": null,
-   "noetigNClv": null,
-   "noetigGrund": "keine_einzelwerte",
-   "entfernung": null,
-   "alterTage": null,
-   "art": "liga_markt",
-   "naeherung": false,
-   "mehrfachtest": {
-    "nTests": 442,
-    "erwartet": 22.1,
-    "nUeber": 29,
-    "ueberschuss": false
-   },
-   "zielN": 61,
-   "seitKandidat": {
-    "ab": "2026-10-31T14:58:14.175902+00:00",
-    "nBei": 31,
-    "nNeu": 13
-   }
-  },
-  {
    "schublade": "Japanese J League 2 · Match Odds",
    "strom": "betfair",
    "n": 71,
@@ -1088,7 +1088,7 @@
    "gruppen": 7,
    "basis": null,
    "n": 40000,
-   "pl": 231.96,
+   "pl": 233.18,
    "roi": 0.0058,
    "clv": null,
    "belegte": 28
@@ -1098,7 +1098,7 @@
   {
    "schublade": "🔒 Fade-Unter · Ganzspiel-Torlinie",
    "strom": "betfair",
-   "roiLb": 0.4542,
+   "roiLb": 0.4547,
    "clvUrteil": "nicht erhoben",
    "aufloesbar": false,
    "grund": "für diesen Schnitt gibt es keine Liste offener Plays — die Schublade rechnet auf Aggregaten, nicht auf einzelnen Zeilen",
@@ -2618,18 +2618,6 @@
    "belegt": false
   },
   {
-   "liga": "English Sky Bet League 1",
-   "n": 318,
-   "wins": 161,
-   "hit": 0.5063,
-   "hitLb": 0.4603,
-   "roi": -0.0396,
-   "roiLb": -0.1362,
-   "pl": -12.59,
-   "clv": -0.18,
-   "belegt": false
-  },
-  {
    "liga": "French Premiere Ligue",
    "n": 44,
    "wins": 27,
@@ -2654,6 +2642,18 @@
    "belegt": false
   },
   {
+   "liga": "English Premier League",
+   "n": 290,
+   "wins": 148,
+   "hit": 0.5103,
+   "hitLb": 0.4622,
+   "roi": -0.0381,
+   "roiLb": -0.1385,
+   "pl": -11.05,
+   "clv": 0.308,
+   "belegt": false
+  },
+  {
    "liga": "Chinese Super League",
    "n": 112,
    "wins": 63,
@@ -2663,6 +2663,18 @@
    "roiLb": -0.1403,
    "pl": 1.8,
    "clv": 0.806,
+   "belegt": false
+  },
+  {
+   "liga": "English Sky Bet League 1",
+   "n": 318,
+   "wins": 160,
+   "hit": 0.5031,
+   "hitLb": 0.4572,
+   "roi": -0.044,
+   "roiLb": -0.1407,
+   "pl": -13.99,
+   "clv": -0.18,
    "belegt": false
   },
   {
@@ -2723,18 +2735,6 @@
    "roiLb": -0.146,
    "pl": 3.71,
    "clv": -0.331,
-   "belegt": false
-  },
-  {
-   "liga": "English Premier League",
-   "n": 290,
-   "wins": 147,
-   "hit": 0.5069,
-   "hitLb": 0.4588,
-   "roi": -0.0468,
-   "roiLb": -0.1469,
-   "pl": -13.57,
-   "clv": 0.308,
    "belegt": false
   },
   {
@@ -4552,22 +4552,22 @@
    "strom": "betfair",
    "n": 6758,
    "status": "freigegeben",
-   "grund": "ROI belegt (Untergrenze +45.4 %) — für diese Schublade wird gar kein CLV erhoben. Unbekannt ist kein Nein, aber auch kein Ja.",
-   "roi": 0.5638,
-   "pl": 3810.07,
-   "roiLb": 0.4542,
+   "grund": "ROI belegt (Untergrenze +45.5 %) — für diese Schublade wird gar kein CLV erhoben. Unbekannt ist kein Nein, aber auch kein Ja.",
+   "roi": 0.5643,
+   "pl": 3813.45,
+   "roiLb": 0.4547,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
    "clvOg": null,
    "fehltN": 0,
-   "noetigNRoi": 256,
+   "noetigNRoi": 255,
    "noetigNClv": null,
    "noetigGrund": null,
    "entfernung": {
-    "median": 255,
+    "median": 254,
     "lo": 205,
-    "hi": 322,
+    "hi": 321,
     "nieAnteil": 0.0,
     "schaetzbar": true
    },
@@ -4591,7 +4591,7 @@
     "roiBei": 0.0529,
     "rausgefallen": 0,
     "nNeu": 264,
-    "roiNeu": 13.1312
+    "roiNeu": 13.144
    }
   },
   {
@@ -4618,7 +4618,7 @@
     "nieAnteil": 0.017,
     "schaetzbar": false
    },
-   "alterTage": 5.9,
+   "alterTage": 6.0,
    "art": "vorangemeldet",
    "angemeldet": "2026-09-01T20:41:52.601081+00:00",
    "zielN": 40,
@@ -4915,6 +4915,40 @@
     "ab": "2026-10-23T18:30:06.608600+00:00",
     "nBei": 34,
     "nNeu": 0
+   }
+  },
+  {
+   "schublade": "English Premier League · Over/Under 3.5 Goals",
+   "strom": "betfair",
+   "n": 44,
+   "status": "kandidat",
+   "grund": "ROI belegt (Untergrenze +9.1 %) — aber von 442 gleichzeitig geprüften Schubladen legt der Zufall allein 22.1 über diese Hürde, und drüber liegen 29. Freigabe erst nach Bestätigung nach vorn.",
+   "roi": 0.312,
+   "pl": 13.73,
+   "roiLb": 0.091,
+   "clv": 0.12,
+   "clvLb": null,
+   "clvUrteil": "gemessen, nicht belegt",
+   "clvOg": null,
+   "fehltN": 17,
+   "noetigNRoi": null,
+   "noetigNClv": null,
+   "noetigGrund": "keine_einzelwerte",
+   "entfernung": null,
+   "alterTage": null,
+   "art": "liga_markt",
+   "naeherung": false,
+   "mehrfachtest": {
+    "nTests": 442,
+    "erwartet": 22.1,
+    "nUeber": 29,
+    "ueberschuss": false
+   },
+   "zielN": 61,
+   "seitKandidat": {
+    "ab": "2026-10-31T14:58:14.175902+00:00",
+    "nBei": 31,
+    "nNeu": 13
    }
   },
   {
@@ -5326,40 +5360,6 @@
    }
   },
   {
-   "schublade": "English Premier League · Over/Under 3.5 Goals",
-   "strom": "betfair",
-   "n": 44,
-   "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +3.3 %) — aber von 442 gleichzeitig geprüften Schubladen legt der Zufall allein 22.1 über diese Hürde, und drüber liegen 29. Freigabe erst nach Bestätigung nach vorn.",
-   "roi": 0.2548,
-   "pl": 11.21,
-   "roiLb": 0.0333,
-   "clv": 0.12,
-   "clvLb": null,
-   "clvUrteil": "gemessen, nicht belegt",
-   "clvOg": null,
-   "fehltN": 17,
-   "noetigNRoi": null,
-   "noetigNClv": null,
-   "noetigGrund": "keine_einzelwerte",
-   "entfernung": null,
-   "alterTage": null,
-   "art": "liga_markt",
-   "naeherung": false,
-   "mehrfachtest": {
-    "nTests": 442,
-    "erwartet": 22.1,
-    "nUeber": 29,
-    "ueberschuss": false
-   },
-   "zielN": 61,
-   "seitKandidat": {
-    "ab": "2026-10-31T14:58:14.175902+00:00",
-    "nBei": 31,
-    "nNeu": 13
-   }
-  },
-  {
    "schublade": "Japanese J League 2 · Match Odds",
    "strom": "betfair",
    "n": 71,
@@ -5591,9 +5591,9 @@
    "n": 6092,
    "status": "geprueft",
    "grund": "ROI nicht belegt über null",
-   "roi": 0.0163,
-   "pl": 99.3,
-   "roiLb": -0.0041,
+   "roi": 0.0165,
+   "pl": 100.52,
+   "roiLb": -0.0039,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -9312,28 +9312,6 @@
    "naeherung": false
   },
   {
-   "schublade": "English Sky Bet League 1 · Over/Under 3.5 Goals",
-   "strom": "betfair",
-   "n": 46,
-   "status": "geprueft",
-   "grund": "ROI nicht belegt über null",
-   "roi": -0.0517,
-   "pl": -2.38,
-   "roiLb": -0.2413,
-   "clv": null,
-   "clvLb": null,
-   "clvUrteil": "nicht erhoben",
-   "clvOg": null,
-   "fehltN": 0,
-   "noetigNRoi": null,
-   "noetigNClv": null,
-   "noetigGrund": "keine_einzelwerte",
-   "entfernung": null,
-   "alterTage": null,
-   "art": "liga_markt",
-   "naeherung": false
-  },
-  {
    "schublade": "AFC Champions League · Half Time",
    "strom": "betfair",
    "n": 32,
@@ -10024,6 +10002,28 @@
    "roi": -0.0389,
    "pl": -1.48,
    "roiLb": -0.2734,
+   "clv": null,
+   "clvLb": null,
+   "clvUrteil": "nicht erhoben",
+   "clvOg": null,
+   "fehltN": 0,
+   "noetigNRoi": null,
+   "noetigNClv": null,
+   "noetigGrund": "keine_einzelwerte",
+   "entfernung": null,
+   "alterTage": null,
+   "art": "liga_markt",
+   "naeherung": false
+  },
+  {
+   "schublade": "English Sky Bet League 1 · Over/Under 3.5 Goals",
+   "strom": "betfair",
+   "n": 46,
+   "status": "geprueft",
+   "grund": "ROI nicht belegt über null",
+   "roi": -0.0822,
+   "pl": -3.78,
+   "roiLb": -0.2739,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -14667,7 +14667,7 @@
    "noetigNClv": null,
    "noetigGrund": "nicht_positiv",
    "fehltN": 0,
-   "alterTage": 26.7,
+   "alterTage": 26.8,
    "art": "mix",
    "wert": "bf+money"
   },
