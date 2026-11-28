@@ -22,11 +22,9 @@
       "id": "grosses_geld_bleibt_im_feed",
       "label": "Grosses Geld faellt nicht aus dem Feed",
       "severity": "error",
-      "ok": false,
-      "nFail": 1,
-      "failures": [
-        "36326971: zuletzt 40.815 € und Anpfiff erst in 21.4 h — trotzdem nicht mehr im Feed"
-      ],
+      "ok": true,
+      "nFail": 0,
+      "failures": [],
       "note": "Der Detail-Deckel darf nicht das teuerste Spiel schneiden — genau das ist am 08.09. passiert (alle vier CL-Spiele, Real Madrid mit 102.861 €)."
     },
     {
@@ -92,19 +90,20 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Kontingent: 2020720 verbraucht, 2979280 uebrig"
+      "note": "Kontingent: 2021678 verbraucht, 2978322 uebrig"
     },
     {
       "id": "anker_namensabgleich",
       "label": "Pinnacle-Anker scheitert nicht am eigenen Abgleich",
       "severity": "warn",
       "ok": false,
-      "nFail": 2,
+      "nFail": 3,
       "failures": [
         "Kumamoto v FC Osaka (Japanese J League 3): name — bester Kandidat „Kawasaki Frontale v Gamba Osaka“",
+        "USM Alger v AS Real Bamako (CAF Confederation Cup): name — bester Kandidat „Real Sociedad v Sevilla“",
         "Guimaraes v Club Football Estrela (Portuguese Primeira Liga): name — bester Kandidat „Vitória SC v CF Estrela“"
       ],
-      "note": "ohne Anker: kein_kandidat 41 · name 2. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
+      "note": "ohne Anker: kein_kandidat 43 · name 3. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
     },
     {
       "id": "pinnacle_nicht_verworfen",
@@ -188,6 +187,6 @@
       "note": "betfair_public_eval.py wertet Treffer/ROI der oeffentlichen Moneyflow-Signale aus. Nur geprueft, wenn die Datei einen Zeitstempel fuehrt."
     }
   ],
-  "nFail": 3,
-  "generatedAt": "2026-11-28T22:18:12.922191+00:00"
+  "nFail": 2,
+  "generatedAt": "2026-11-28T22:33:12.049710+00:00"
 }
