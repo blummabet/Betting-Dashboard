@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T15:19:24.014056+00:00",
+ "generatedAt": "2026-11-29T15:34:48.504520+00:00",
  "engine": "2026-09-01",
  "engineGefiltert": true,
  "regeln": {
@@ -16,22 +16,22 @@
    "strom": "betfair",
    "n": 6781,
    "status": "freigegeben",
-   "grund": "ROI belegt (Untergrenze +46.4 %) — für diese Schublade wird gar kein CLV erhoben. Unbekannt ist kein Nein, aber auch kein Ja.",
-   "roi": 0.574,
-   "pl": 3892.35,
-   "roiLb": 0.4638,
+   "grund": "ROI belegt (Untergrenze +46.3 %) — für diese Schublade wird gar kein CLV erhoben. Unbekannt ist kein Nein, aber auch kein Ja.",
+   "roi": 0.5731,
+   "pl": 3886.43,
+   "roiLb": 0.4629,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
    "clvOg": null,
    "fehltN": 0,
-   "noetigNRoi": 250,
+   "noetigNRoi": 251,
    "noetigNClv": null,
    "noetigGrund": null,
    "entfernung": {
-    "median": 249,
-    "lo": 204,
-    "hi": 317,
+    "median": 250,
+    "lo": 203,
+    "hi": 320,
     "nieAnteil": 0.0,
     "schaetzbar": true
    },
@@ -55,7 +55,7 @@
     "roiBei": 0.0529,
     "rausgefallen": 0,
     "nNeu": 287,
-    "roiNeu": 12.365
+    "roiNeu": 12.3438
    }
   },
   {
@@ -82,7 +82,7 @@
     "nieAnteil": 0.025,
     "schaetzbar": false
    },
-   "alterTage": 0.6,
+   "alterTage": 0.7,
    "art": "push_filter",
    "quelle": "pick_push_ledger.py",
    "seitFreigabe": {
@@ -316,6 +316,40 @@
    }
   },
   {
+   "schublade": "Chinese League 2 · Match Odds",
+   "strom": "betfair",
+   "n": 33,
+   "status": "kandidat",
+   "grund": "ROI belegt (Untergrenze +13.4 %) — aber von 468 gleichzeitig geprüften Schubladen legt der Zufall allein 23.4 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "roi": 0.8273,
+   "pl": 27.3,
+   "roiLb": 0.1339,
+   "clv": -0.17,
+   "clvLb": null,
+   "clvUrteil": "gemessen, nicht belegt",
+   "clvOg": null,
+   "fehltN": 31,
+   "noetigNRoi": null,
+   "noetigNClv": null,
+   "noetigGrund": "keine_einzelwerte",
+   "entfernung": null,
+   "alterTage": null,
+   "art": "liga_markt",
+   "naeherung": false,
+   "mehrfachtest": {
+    "nTests": 468,
+    "erwartet": 23.4,
+    "nUeber": 28,
+    "ueberschuss": false
+   },
+   "zielN": 64,
+   "seitKandidat": {
+    "ab": "2026-10-23T18:30:06.608600+00:00",
+    "nBei": 34,
+    "nNeu": 0
+   }
+  },
+  {
    "schublade": "English National League · Over/Under 2.5 Goals",
    "strom": "betfair",
    "n": 57,
@@ -415,40 +449,6 @@
     "ab": "2026-11-07T18:33:35.439217+00:00",
     "nBei": 33,
     "nNeu": 4
-   }
-  },
-  {
-   "schublade": "Chinese League 2 · Match Odds",
-   "strom": "betfair",
-   "n": 34,
-   "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +9.5 %) — aber von 468 gleichzeitig geprüften Schubladen legt der Zufall allein 23.4 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
-   "roi": 0.7735,
-   "pl": 26.3,
-   "roiLb": 0.0951,
-   "clv": -0.17,
-   "clvLb": null,
-   "clvUrteil": "gemessen, nicht belegt",
-   "clvOg": null,
-   "fehltN": 30,
-   "noetigNRoi": null,
-   "noetigNClv": null,
-   "noetigGrund": "keine_einzelwerte",
-   "entfernung": null,
-   "alterTage": null,
-   "art": "liga_markt",
-   "naeherung": false,
-   "mehrfachtest": {
-    "nTests": 468,
-    "erwartet": 23.4,
-    "nUeber": 28,
-    "ueberschuss": false
-   },
-   "zielN": 64,
-   "seitKandidat": {
-    "ab": "2026-10-23T18:30:06.608600+00:00",
-    "nBei": 34,
-    "nNeu": 0
    }
   },
   {
@@ -1053,8 +1053,8 @@
    "gruppen": 7,
    "basis": null,
    "n": 40000,
-   "pl": 266.28,
-   "roi": 0.0067,
+   "pl": 271.29,
+   "roi": 0.0068,
    "clv": null,
    "belegte": 27
   }
@@ -1063,7 +1063,7 @@
   {
    "schublade": "🔒 Fade-Unter · Ganzspiel-Torlinie",
    "strom": "betfair",
-   "roiLb": 0.4638,
+   "roiLb": 0.4629,
    "clvUrteil": "nicht erhoben",
    "aufloesbar": false,
    "grund": "für diesen Schnitt gibt es keine Liste offener Plays — die Schublade rechnet auf Aggregaten, nicht auf einzelnen Zeilen",
@@ -1275,6 +1275,18 @@
    "belegt": false
   },
   {
+   "liga": "Hungarian NB I",
+   "n": 151,
+   "wins": 85,
+   "hit": 0.5629,
+   "hitLb": 0.496,
+   "roi": 0.1344,
+   "roiLb": -0.0138,
+   "pl": 20.3,
+   "clv": 0.009,
+   "belegt": false
+  },
+  {
    "liga": "German Frauen-Bundesliga",
    "n": 71,
    "wins": 44,
@@ -1320,6 +1332,18 @@
    "roiLb": -0.0171,
    "pl": 12.48,
    "clv": 0.581,
+   "belegt": false
+  },
+  {
+   "liga": "Chinese League 2",
+   "n": 195,
+   "wins": 102,
+   "hit": 0.5231,
+   "hitLb": 0.4643,
+   "roi": 0.1504,
+   "roiLb": -0.0184,
+   "pl": 29.33,
+   "clv": 0.289,
    "belegt": false
   },
   {
@@ -1383,18 +1407,6 @@
    "belegt": false
   },
   {
-   "liga": "Chinese League 2",
-   "n": 199,
-   "wins": 103,
-   "hit": 0.5176,
-   "hitLb": 0.4595,
-   "roi": 0.1386,
-   "roiLb": -0.0278,
-   "pl": 27.59,
-   "clv": 0.277,
-   "belegt": false
-  },
-  {
    "liga": "Slovakian 2 Liga",
    "n": 76,
    "wins": 46,
@@ -1416,18 +1428,6 @@
    "roiLb": -0.0371,
    "pl": 16.57,
    "clv": 0.19,
-   "belegt": false
-  },
-  {
-   "liga": "Hungarian NB I",
-   "n": 146,
-   "wins": 81,
-   "hit": 0.5548,
-   "hitLb": 0.4867,
-   "roi": 0.1125,
-   "roiLb": -0.0374,
-   "pl": 16.43,
-   "clv": -0.036,
    "belegt": false
   },
   {
@@ -3495,18 +3495,6 @@
    "belegt": false
   },
   {
-   "liga": "Bangalore Super Division League",
-   "n": 198,
-   "wins": 103,
-   "hit": 0.5202,
-   "hitLb": 0.4619,
-   "roi": -0.1467,
-   "roiLb": -0.2544,
-   "pl": -29.05,
-   "clv": 0.974,
-   "belegt": false
-  },
-  {
    "liga": "Singapore Premier League",
    "n": 86,
    "wins": 43,
@@ -3540,6 +3528,18 @@
    "roiLb": -0.2573,
    "pl": 0.98,
    "clv": -3.766,
+   "belegt": false
+  },
+  {
+   "liga": "Bangalore Super Division League",
+   "n": 197,
+   "wins": 102,
+   "hit": 0.5178,
+   "hitLb": 0.4594,
+   "roi": -0.1498,
+   "roiLb": -0.258,
+   "pl": -29.51,
+   "clv": 0.938,
    "belegt": false
   },
   {
@@ -4482,22 +4482,22 @@
    "strom": "betfair",
    "n": 6781,
    "status": "freigegeben",
-   "grund": "ROI belegt (Untergrenze +46.4 %) — für diese Schublade wird gar kein CLV erhoben. Unbekannt ist kein Nein, aber auch kein Ja.",
-   "roi": 0.574,
-   "pl": 3892.35,
-   "roiLb": 0.4638,
+   "grund": "ROI belegt (Untergrenze +46.3 %) — für diese Schublade wird gar kein CLV erhoben. Unbekannt ist kein Nein, aber auch kein Ja.",
+   "roi": 0.5731,
+   "pl": 3886.43,
+   "roiLb": 0.4629,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
    "clvOg": null,
    "fehltN": 0,
-   "noetigNRoi": 250,
+   "noetigNRoi": 251,
    "noetigNClv": null,
    "noetigGrund": null,
    "entfernung": {
-    "median": 249,
-    "lo": 204,
-    "hi": 317,
+    "median": 250,
+    "lo": 203,
+    "hi": 320,
     "nieAnteil": 0.0,
     "schaetzbar": true
    },
@@ -4521,7 +4521,7 @@
     "roiBei": 0.0529,
     "rausgefallen": 0,
     "nNeu": 287,
-    "roiNeu": 12.365
+    "roiNeu": 12.3438
    }
   },
   {
@@ -4548,7 +4548,7 @@
     "nieAnteil": 0.025,
     "schaetzbar": false
    },
-   "alterTage": 0.6,
+   "alterTage": 0.7,
    "art": "push_filter",
    "quelle": "pick_push_ledger.py",
    "seitFreigabe": {
@@ -4780,6 +4780,40 @@
    }
   },
   {
+   "schublade": "Chinese League 2 · Match Odds",
+   "strom": "betfair",
+   "n": 33,
+   "status": "kandidat",
+   "grund": "ROI belegt (Untergrenze +13.4 %) — aber von 468 gleichzeitig geprüften Schubladen legt der Zufall allein 23.4 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "roi": 0.8273,
+   "pl": 27.3,
+   "roiLb": 0.1339,
+   "clv": -0.17,
+   "clvLb": null,
+   "clvUrteil": "gemessen, nicht belegt",
+   "clvOg": null,
+   "fehltN": 31,
+   "noetigNRoi": null,
+   "noetigNClv": null,
+   "noetigGrund": "keine_einzelwerte",
+   "entfernung": null,
+   "alterTage": null,
+   "art": "liga_markt",
+   "naeherung": false,
+   "mehrfachtest": {
+    "nTests": 468,
+    "erwartet": 23.4,
+    "nUeber": 28,
+    "ueberschuss": false
+   },
+   "zielN": 64,
+   "seitKandidat": {
+    "ab": "2026-10-23T18:30:06.608600+00:00",
+    "nBei": 34,
+    "nNeu": 0
+   }
+  },
+  {
    "schublade": "English National League · Over/Under 2.5 Goals",
    "strom": "betfair",
    "n": 57,
@@ -4879,40 +4913,6 @@
     "ab": "2026-11-07T18:33:35.439217+00:00",
     "nBei": 33,
     "nNeu": 4
-   }
-  },
-  {
-   "schublade": "Chinese League 2 · Match Odds",
-   "strom": "betfair",
-   "n": 34,
-   "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +9.5 %) — aber von 468 gleichzeitig geprüften Schubladen legt der Zufall allein 23.4 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
-   "roi": 0.7735,
-   "pl": 26.3,
-   "roiLb": 0.0951,
-   "clv": -0.17,
-   "clvLb": null,
-   "clvUrteil": "gemessen, nicht belegt",
-   "clvOg": null,
-   "fehltN": 30,
-   "noetigNRoi": null,
-   "noetigNClv": null,
-   "noetigGrund": "keine_einzelwerte",
-   "entfernung": null,
-   "alterTage": null,
-   "art": "liga_markt",
-   "naeherung": false,
-   "mehrfachtest": {
-    "nTests": 468,
-    "erwartet": 23.4,
-    "nUeber": 28,
-    "ueberschuss": false
-   },
-   "zielN": 64,
-   "seitKandidat": {
-    "ab": "2026-10-23T18:30:06.608600+00:00",
-    "nBei": 34,
-    "nNeu": 0
    }
   },
   {
@@ -5465,9 +5465,9 @@
    "n": 6103,
    "status": "geprueft",
    "grund": "ROI nicht belegt über null",
-   "roi": 0.0202,
-   "pl": 123.28,
-   "roiLb": -0.0007,
+   "roi": 0.0205,
+   "pl": 125.11,
+   "roiLb": -0.0005,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -5487,9 +5487,9 @@
    "n": 6452,
    "status": "geprueft",
    "grund": "ROI nicht belegt über null",
-   "roi": 0.0248,
-   "pl": 160.01,
-   "roiLb": -0.0018,
+   "roi": 0.025,
+   "pl": 161.3,
+   "roiLb": -0.0016,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -5597,9 +5597,9 @@
    "n": 6216,
    "status": "geprueft",
    "grund": "ROI nicht belegt über null",
-   "roi": 0.004,
-   "pl": 24.86,
-   "roiLb": -0.0166,
+   "roi": 0.0045,
+   "pl": 27.97,
+   "roiLb": -0.0162,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -5704,12 +5704,12 @@
   {
    "schublade": "Both teams to Score?",
    "strom": "betfair",
-   "n": 5972,
+   "n": 5973,
    "status": "geprueft",
    "grund": "ROI nicht belegt über null",
-   "roi": -0.0022,
-   "pl": -13.14,
-   "roiLb": -0.0244,
+   "roi": -0.0024,
+   "pl": -14.34,
+   "roiLb": -0.0245,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -5726,12 +5726,12 @@
   {
    "schublade": "First Half Goals 1.5",
    "strom": "betfair",
-   "n": 4988,
+   "n": 4987,
    "status": "geprueft",
    "grund": "ROI nicht belegt über null",
-   "roi": -0.0056,
-   "pl": -27.93,
-   "roiLb": -0.0302,
+   "roi": -0.0057,
+   "pl": -28.43,
+   "roiLb": -0.0303,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -5802,9 +5802,9 @@
    "n": 4838,
    "status": "geprueft",
    "grund": "ROI nicht belegt über null",
-   "roi": -0.0014,
-   "pl": -6.77,
-   "roiLb": -0.0346,
+   "roi": -0.0013,
+   "pl": -6.29,
+   "roiLb": -0.0345,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -7025,7 +7025,7 @@
     "nieAnteil": 0.933,
     "schaetzbar": false
    },
-   "alterTage": 0.6,
+   "alterTage": 0.7,
    "art": "push_filter",
    "quelle": "pick_push_ledger.py"
   },
@@ -9692,6 +9692,28 @@
    "naeherung": false
   },
   {
+   "schublade": "Chinese League 2 · Over/Under 3.5 Goals",
+   "strom": "betfair",
+   "n": 32,
+   "status": "geprueft",
+   "grund": "ROI nicht belegt über null",
+   "roi": 0.1487,
+   "pl": 4.76,
+   "roiLb": -0.2533,
+   "clv": null,
+   "clvLb": null,
+   "clvUrteil": "nicht erhoben",
+   "clvOg": null,
+   "fehltN": 0,
+   "noetigNRoi": null,
+   "noetigNClv": null,
+   "noetigGrund": "keine_einzelwerte",
+   "entfernung": null,
+   "alterTage": null,
+   "art": "liga_markt",
+   "naeherung": false
+  },
+  {
    "schublade": "English U21 Premier League Cup · Both teams to Score?",
    "strom": "betfair",
    "n": 36,
@@ -10338,28 +10360,6 @@
    "roi": -0.0607,
    "pl": -1.82,
    "roiLb": -0.2796,
-   "clv": null,
-   "clvLb": null,
-   "clvUrteil": "nicht erhoben",
-   "clvOg": null,
-   "fehltN": 0,
-   "noetigNRoi": null,
-   "noetigNClv": null,
-   "noetigGrund": "keine_einzelwerte",
-   "entfernung": null,
-   "alterTage": null,
-   "art": "liga_markt",
-   "naeherung": false
-  },
-  {
-   "schublade": "Chinese League 2 · Over/Under 3.5 Goals",
-   "strom": "betfair",
-   "n": 33,
-   "status": "geprueft",
-   "grund": "ROI nicht belegt über null",
-   "roi": 0.1139,
-   "pl": 3.76,
-   "roiLb": -0.2799,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -12904,6 +12904,28 @@
    "naeherung": false
   },
   {
+   "schublade": "Chinese League 2 · Over/Under 2.5 Goals",
+   "strom": "betfair",
+   "n": 32,
+   "status": "geprueft",
+   "grund": "ROI nicht belegt über null",
+   "roi": -0.1372,
+   "pl": -4.39,
+   "roiLb": -0.4144,
+   "clv": null,
+   "clvLb": null,
+   "clvUrteil": "nicht erhoben",
+   "clvOg": null,
+   "fehltN": 0,
+   "noetigNRoi": null,
+   "noetigNClv": null,
+   "noetigGrund": "keine_einzelwerte",
+   "entfernung": null,
+   "alterTage": null,
+   "art": "liga_markt",
+   "naeherung": false
+  },
+  {
    "schublade": "Polish Ekstraklasa · Both teams to Score?",
    "strom": "betfair",
    "n": 35,
@@ -13176,28 +13198,6 @@
    "roi": -0.0166,
    "pl": -0.53,
    "roiLb": -0.4344,
-   "clv": null,
-   "clvLb": null,
-   "clvUrteil": "nicht erhoben",
-   "clvOg": null,
-   "fehltN": 0,
-   "noetigNRoi": null,
-   "noetigNClv": null,
-   "noetigGrund": "keine_einzelwerte",
-   "entfernung": null,
-   "alterTage": null,
-   "art": "liga_markt",
-   "naeherung": false
-  },
-  {
-   "schublade": "Chinese League 2 · Over/Under 2.5 Goals",
-   "strom": "betfair",
-   "n": 33,
-   "status": "geprueft",
-   "grund": "ROI nicht belegt über null",
-   "roi": -0.1633,
-   "pl": -5.39,
-   "roiLb": -0.4354,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
