@@ -31,9 +31,11 @@
       "id": "nahe_spiele_im_feed",
       "label": "Bald anpfeifende Spiele sind im Feed",
       "severity": "error",
-      "ok": true,
-      "nFail": 0,
-      "failures": [],
+      "ok": false,
+      "nFail": 1,
+      "failures": [
+        "nur 96 von 130 Spielen mit Anpfiff in 6.0 h im Feed — fehlt u. a.: Gimnastic v CD Teruel (Spanish Primera Federación); Al Hidd v Al Khalidiyah (Bahraini Premier); Excelsior Virton v FCV Dender (Belgian Challenger Pro League)"
+      ],
       "note": "Der Detail-Deckel darf den heutigen Abend nicht fuer die Vorschau opfern — am 12.10. fehlten alle Spiele der naechsten 6 h (Orsomarso, 11.904 € HZ)."
     },
     {
@@ -90,7 +92,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Kontingent: 2061927 verbraucht, 2938073 uebrig"
+      "note": "Kontingent: 2062898 verbraucht, 2937102 uebrig"
     },
     {
       "id": "anker_namensabgleich",
@@ -104,7 +106,7 @@
         "Racing de Ferrol v Merida AD (Spanish Primera Federación - Group 1): name — bester Kandidat „Granada CF v AD Ceuta FC“",
         "Al Shamal v Al Rayyan (Qatari Stars League): zeit — bester Kandidat „Al-Shabab v Al-Ettifaq“ · 97.7h Anpfiff-Abstand"
       ],
-      "note": "ohne Anker: kein_kandidat 76 · kein_pinnacle 2 · name 2 · zeit 2. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
+      "note": "ohne Anker: kein_kandidat 75 · kein_pinnacle 1 · name 2 · zeit 2. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
     },
     {
       "id": "pinnacle_nicht_verworfen",
@@ -113,7 +115,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Quelle ohne Pinnacle: 2 — FC Machida v Tokyo-V (15 Buecher, ohne Pinnacle); Incheon Utd v Gangwon (28 Buecher, ohne Pinnacle)"
+      "note": "Quelle ohne Pinnacle: 1 — Incheon Utd v Gangwon (18 Buecher, ohne Pinnacle)"
     },
     {
       "id": "totals_vollstaendig",
@@ -122,7 +124,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Totals: 7 gewollt, 7 abgerufen, 0 mit Daten"
+      "note": "Totals: 6 gewollt, 6 abgerufen, 0 mit Daten"
     },
     {
       "id": "consensus_anchor_coverage",
@@ -188,6 +190,6 @@
       "note": "betfair_public_eval.py wertet Treffer/ROI der oeffentlichen Moneyflow-Signale aus. Nur geprueft, wenn die Datei einen Zeitstempel fuehrt."
     }
   ],
-  "nFail": 2,
-  "generatedAt": "2026-11-29T08:48:54.768181+00:00"
+  "nFail": 3,
+  "generatedAt": "2026-11-29T09:04:01.758819+00:00"
 }
