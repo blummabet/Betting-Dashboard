@@ -77848,7 +77848,7 @@ null
 "leadOdd": 2.04,
 "value": 216085.3,
 "sentAt": "2026-11-28T22:02:39.880400+00:00",
-"status": "pending",
+"status": "lost",
 "htScore": [
 1,
 1
@@ -77869,7 +77869,16 @@ null
 null,
 null
 ]
-}
+},
+"clvBf": -1.85,
+"clvPinn": -1.4,
+"settledAt": "2026-11-29T18:50:25.367450+00:00",
+"ftScore": [
+2,
+2
+],
+"profit": -1.0,
+"via": "track"
 },
 {
 "k": "fresh:36352681:Over/Under 2.5 Goals",
@@ -78316,7 +78325,7 @@ null
 "leadOdd": 1.65,
 "value": 113997.84,
 "sentAt": "2026-11-29T13:04:24.545506+00:00",
-"status": "pending",
+"status": "won",
 "htScore": [
 1,
 0
@@ -78337,7 +78346,17 @@ null
 0,
 0
 ]
-}
+},
+"clvBf": 9.82,
+"clvPinn": 10.32,
+"settledAt": "2026-11-29T18:35:36.551114+00:00",
+"ftScore": [
+2,
+1
+],
+"profit": 0.6499999999999999,
+"via": "track",
+"resChk": true
 },
 {
 "k": "ht:36324131:First Half Goals 1.5",
@@ -78629,7 +78648,8 @@ null
 1
 ],
 "profit": -1.0,
-"via": "track"
+"via": "track",
+"resChk": true
 },
 {
 "k": "fresh:36355017:Match Odds",
@@ -78687,7 +78707,7 @@ null
 "leadOdd": 1.45,
 "value": 88308.66,
 "sentAt": "2026-11-29T14:04:32.915028+00:00",
-"status": "won",
+"status": "lost",
 "htScore": null,
 "leadShare": 0.759785167162541,
 "leadDir": "in",
@@ -78708,13 +78728,14 @@ null
 },
 "clvBf": -34.48,
 "clvPinn": null,
-"settledAt": "2026-11-29T14:49:50.032150+00:00",
+"settledAt": "2026-11-29T18:35:36.730512+00:00",
 "ftScore": [
-2,
+3,
 3
 ],
-"profit": 0.44999999999999996,
-"via": "track"
+"profit": -1.0,
+"via": "results-fix",
+"resChk": true
 },
 {
 "k": "fresh:36327281:Match Odds",
@@ -78763,7 +78784,7 @@ null
 "leadOdd": 1.59,
 "value": 170014.65,
 "sentAt": "2026-11-29T14:19:37.981852+00:00",
-"status": "pending",
+"status": "lost",
 "htScore": null,
 "leadShare": 0.8135355982557974,
 "leadDir": "out",
@@ -78781,7 +78802,17 @@ null
 2,
 0
 ]
-}
+},
+"clvBf": 7.53,
+"clvPinn": null,
+"settledAt": "2026-11-29T18:35:36.551114+00:00",
+"ftScore": [
+2,
+1
+],
+"profit": -1.0,
+"via": "track",
+"resChk": true
 },
 {
 "k": "fresh:36327282:Match Odds",
@@ -79399,7 +79430,10 @@ null
 "value": 61104.41,
 "sentAt": "2026-11-29T18:04:55.350392+00:00",
 "status": "pending",
-"htScore": null,
+"htScore": [
+1,
+0
+],
 "leadShare": 0.793549107175734,
 "leadDir": "out",
 "onLeader": false,
@@ -79440,6 +79474,38 @@ null
 "schwelle": 30000.0,
 "anteilSchwelle": 1.099,
 "raus": "drift",
+"quelle": "public",
+"gesendet": false,
+"live": {
+"time": null,
+"score": [
+null,
+null
+]
+}
+},
+{
+"k": "fresh:36326971:Match Odds",
+"matchId": "36326971",
+"scenario": "fresh",
+"market": "Match Odds",
+"league": "Italian Serie A",
+"home": "Como",
+"away": "Juventus",
+"leadName": "Como",
+"leadOdd": 1.96,
+"value": 213123.2,
+"sentAt": "2026-11-29T18:35:24.907015+00:00",
+"status": "pending",
+"htScore": null,
+"leadShare": 0.674496863785829,
+"leadDir": "flat",
+"onLeader": null,
+"tier": "top",
+"magnitude": 105394.5,
+"schwelle": 100000.0,
+"anteilSchwelle": 1.054,
+"raus": "einseitig",
 "quelle": "public",
 "gesendet": false,
 "live": {
