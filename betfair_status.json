@@ -25,9 +25,9 @@
       "ok": false,
       "nFail": 3,
       "failures": [
-        "36326971: zuletzt 132.891 € und Anpfiff erst in 1.7 h — trotzdem nicht mehr im Feed",
-        "36327199: zuletzt 51.071 € und Anpfiff erst in 1.7 h — trotzdem nicht mehr im Feed",
-        "36330648: zuletzt 31.223 € und Anpfiff erst in 25.9 h — trotzdem nicht mehr im Feed"
+        "36326971: zuletzt 132.891 € und Anpfiff erst in 1.4 h — trotzdem nicht mehr im Feed",
+        "36327199: zuletzt 51.071 € und Anpfiff erst in 1.4 h — trotzdem nicht mehr im Feed",
+        "36330648: zuletzt 31.223 € und Anpfiff erst in 25.7 h — trotzdem nicht mehr im Feed"
       ],
       "note": "Der Detail-Deckel darf nicht das teuerste Spiel schneiden — genau das ist am 08.09. passiert (alle vier CL-Spiele, Real Madrid mit 102.861 €)."
     },
@@ -38,7 +38,7 @@
       "ok": false,
       "nFail": 1,
       "failures": [
-        "nur 15 von 50 Spielen mit Anpfiff in 6.0 h im Feed — fehlt u. a.: Boca Juniors v Gimnasia La Plata (Argentinian Primera Division); Everton De Vina v OHiggins (Chilean Primera Division); Audax Italiano v Palestino (Chilean Primera Division)"
+        "nur 12 von 47 Spielen mit Anpfiff in 6.0 h im Feed — fehlt u. a.: Boca Juniors v Gimnasia La Plata (Argentinian Primera Division); Everton De Vina v OHiggins (Chilean Primera Division); Ind Medellin v Once Caldas (Colombian Primera A)"
       ],
       "note": "Der Detail-Deckel darf den heutigen Abend nicht fuer die Vorschau opfern — am 12.10. fehlten alle Spiele der naechsten 6 h (Orsomarso, 11.904 € HZ)."
     },
@@ -96,18 +96,19 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Kontingent: 2099785 verbraucht, 2900215 uebrig"
+      "note": "Kontingent: 2100757 verbraucht, 2899243 uebrig"
     },
     {
       "id": "anker_namensabgleich",
       "label": "Pinnacle-Anker scheitert nicht am eigenen Abgleich",
       "severity": "warn",
       "ok": false,
-      "nFail": 1,
+      "nFail": 2,
       "failures": [
+        "Sporting Hasselt v FC Liege (Belgian Challenger Pro League): name — bester Kandidat „Standard Liege v Club Brugge“",
         "USM Alger v AS Real Bamako (CAF Confederation Cup): name — bester Kandidat „Real Sociedad v Sevilla“"
       ],
-      "note": "ohne Anker: kein_kandidat 25 · kein_pinnacle 5 · name 1. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
+      "note": "ohne Anker: kein_kandidat 23 · kein_pinnacle 4 · name 2. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
     },
     {
       "id": "pinnacle_nicht_verworfen",
@@ -116,7 +117,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Quelle ohne Pinnacle: 5 — Roma v AC Monza (14 Buecher, ohne Pinnacle); Hoffenheim v Augsburg (12 Buecher, ohne Pinnacle); Toulouse v Rennes (16 Buecher, ohne Pinnacle); Sampdoria v US Cremonese (33 Buecher, ohne Pinnacle); Legia Warsaw v Wieczysta Krakow (23 Buecher, ohne Pinnacle)"
+      "note": "Quelle ohne Pinnacle: 4 — Roma v AC Monza (14 Buecher, ohne Pinnacle); Hoffenheim v Augsburg (9 Buecher, ohne Pinnacle); Legia Warsaw v Wieczysta Krakow (15 Buecher, ohne Pinnacle); Silkeborg v AGF (34 Buecher, ohne Pinnacle)"
     },
     {
       "id": "totals_vollstaendig",
@@ -125,7 +126,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Totals: 13 gewollt, 13 abgerufen, 0 mit Daten"
+      "note": "Totals: 14 gewollt, 14 abgerufen, 0 mit Daten"
     },
     {
       "id": "consensus_anchor_coverage",
@@ -192,5 +193,5 @@
     }
   ],
   "nFail": 4,
-  "generatedAt": "2026-11-29T18:05:07.128370+00:00"
+  "generatedAt": "2026-11-29T18:20:05.864119+00:00"
 }
