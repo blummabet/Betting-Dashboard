@@ -7,7 +7,7 @@
       "ok": false,
       "nFail": 1,
       "failures": [
-        "Close-Feed: jüngster Stand vor 415.5 h (> 12 h → Feed steht) · 1459 Märkte im File"
+        "Close-Feed: jüngster Stand vor 416.0 h (> 12 h → Feed steht) · 1457 Märkte im File"
       ],
       "note": "Jüngster erfasster Markt. Scan alle 30 Min — steht der Feed, sind Preise/CLV/Volumen alt."
     },
@@ -18,7 +18,7 @@
       "ok": false,
       "nFail": 1,
       "failures": [
-        "Auflösungs-Feed: jüngster Stand vor 408.6 h (> 12 h → Feed steht) · 27559 Auflösungen gesamt"
+        "Auflösungs-Feed: jüngster Stand vor 409.1 h (> 12 h → Feed steht) · 27559 Auflösungen gesamt"
       ],
       "note": "Jüngste Markt-Auflösung. Friert er ein, bleiben alle Positionen ewig offen."
     },
@@ -29,7 +29,7 @@
       "ok": false,
       "nFail": 1,
       "failures": [
-        "Wallet-Track: jüngster Stand vor 408.6 h (> 12 h → Feed steht) · 10389 Wallets bewertet"
+        "Wallet-Track: jüngster Stand vor 409.1 h (> 12 h → Feed steht) · 10389 Wallets bewertet"
       ],
       "note": "Grundlage der 'bewiesene Wallet'-Pushes — veraltet = Pushes auf alten Bilanzen."
     },
@@ -93,10 +93,12 @@
       "id": "split_vollstaendig",
       "label": "Geld-Split kennt seine Vollständigkeit",
       "severity": "warn",
-      "ok": true,
-      "nFail": 0,
-      "failures": [],
-      "note": "221 geprueft, davon 66 abgeschnitten"
+      "ok": false,
+      "nFail": 1,
+      "failures": [
+        "66 von 219 Mehrweg-Splits abgeschnitten (30% > 30%) — das Blaettern kommt nicht durch. Jede Seiten-Aussage darauf waere unvollstaendig."
+      ],
+      "note": "219 geprueft, davon 66 abgeschnitten"
     },
     {
       "id": "settlement_alive",
@@ -132,7 +134,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "1459 Close-Zeilen mit absolutem Anpfiff geprueft."
+      "note": "1457 Close-Zeilen mit absolutem Anpfiff geprueft."
     },
     {
       "id": "resolutions_match_open_keys",
@@ -176,7 +178,7 @@
       "ok": false,
       "nFail": 2,
       "failures": [
-        "Backtest: jüngster Stand vor 408.6 h (> 12 h → Feed steht)",
+        "Backtest: jüngster Stand vor 409.1 h (> 12 h → Feed steht)",
         "Stichprobe auf n=0 geschrumpft (< 30) — Trefferquoten nicht belastbar"
       ],
       "note": "poly_money_broad muss frisch sein und n groß genug, sonst ist 'folgt dem Geld' Zufall."
@@ -209,6 +211,6 @@
       "note": "poly_direct_bets.py rechnet über poly_resolutions.json ab. Hängt ein Bet, kennt Poly den Ausgang nicht (Markt noch offen/obskur) oder der Slug passt nicht — dann fehlt echtes Geld in der Bilanz."
     }
   ],
-  "nFail": 7,
-  "generatedAt": "2026-11-29T20:08:56.827476+00:00"
+  "nFail": 8,
+  "generatedAt": "2026-11-29T20:38:57.711194+00:00"
 }
