@@ -77888,7 +77888,8 @@ null
 2
 ],
 "profit": -1.0,
-"via": "track"
+"via": "track",
+"resChk": true
 },
 {
 "k": "fresh:36352681:Over/Under 2.5 Goals",
@@ -79299,7 +79300,7 @@ null
 "leadOdd": 1.82,
 "value": 142517.74,
 "sentAt": "2026-11-29T16:34:56.775540+00:00",
-"status": "pending",
+"status": "lost",
 "htScore": [
 0,
 3
@@ -79320,7 +79321,17 @@ null
 0,
 0
 ]
-}
+},
+"clvBf": -2.31,
+"clvPinn": -1.75,
+"settledAt": "2026-11-29T22:35:14.412886+00:00",
+"ftScore": [
+0,
+4
+],
+"profit": -1.0,
+"via": "track",
+"resChk": true
 },
 {
 "k": "fresh:36351946:Match Odds",
@@ -79777,5 +79788,37 @@ null
 ],
 "profit": -1.0,
 "via": "track"
+},
+{
+"k": "fresh:36362445:Over/Under 3.5 Goals",
+"matchId": "36362445",
+"scenario": "fresh",
+"market": "Over/Under 3.5 Goals",
+"league": "Bolivian Liga de Futbol Profesional",
+"home": "Bolivar",
+"away": "Always Ready",
+"leadName": "Under 3.5 Goals",
+"leadOdd": 1.55,
+"value": 39029.53,
+"sentAt": "2026-11-29T22:35:06.078307+00:00",
+"status": "pending",
+"htScore": null,
+"leadShare": 0.8184013489273378,
+"leadDir": "in",
+"onLeader": false,
+"tier": "rest",
+"magnitude": 31401.6,
+"schwelle": 30000.0,
+"anteilSchwelle": 1.047,
+"raus": "under_tore",
+"quelle": "public",
+"gesendet": false,
+"live": {
+"time": 61,
+"score": [
+1,
+1
+]
+}
 }
 ]
