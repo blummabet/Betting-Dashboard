@@ -34,7 +34,7 @@
       "ok": false,
       "nFail": 1,
       "failures": [
-        "nur 84 von 136 Spielen mit Anpfiff in 6.0 h im Feed — fehlt u. a.: Union St Gilloise v Gent (Belgian Pro League); Sporting Hasselt v FC Liege (Belgian Challenger Pro League); Viking v Valerenga (Norwegian Eliteserien)"
+        "nur 75 von 130 Spielen mit Anpfiff in 6.0 h im Feed — fehlt u. a.: Dortmund v Leverkusen (German Bundesliga); Ingolstadt v Jahn Regensburg (German 3 Liga); Arezzo v Pisa (Italian Serie B)"
       ],
       "note": "Der Detail-Deckel darf den heutigen Abend nicht fuer die Vorschau opfern — am 12.10. fehlten alle Spiele der naechsten 6 h (Orsomarso, 11.904 € HZ)."
     },
@@ -92,23 +92,24 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Kontingent: 2076260 verbraucht, 2923740 uebrig"
+      "note": "Kontingent: 2077250 verbraucht, 2922750 uebrig"
     },
     {
       "id": "anker_namensabgleich",
       "label": "Pinnacle-Anker scheitert nicht am eigenen Abgleich",
       "severity": "warn",
       "ok": false,
-      "nFail": 6,
+      "nFail": 7,
       "failures": [
-        "Muang Loei United F.C. v Satun United FC (Thai League 2): zeit — bester Kandidat „Newcastle United v Manchester United“ · 80.8h Anpfiff-Abstand",
+        "Courts Young Lions v Lion City Sailors FC (Singapore Premier League): name — bester Kandidat „Swansea City v Cardiff City“",
+        "Muang Loei United F.C. v Satun United FC (Thai League 2): zeit — bester Kandidat „Sheffield United v West Ham United“ · 128.5h Anpfiff-Abstand",
         "Racing de Ferrol v Merida AD (Spanish Primera Federación - Group 1): name — bester Kandidat „Granada CF v AD Ceuta FC“",
         "Al Najma (BRN) v Al-Muharraq (Bahraini Premier): zeit — bester Kandidat „Al-Shabab v Al-Ettifaq“ · 95.7h Anpfiff-Abstand",
-        "Al-Saqer FC v Al Orubah (Saudi 1st Division): zeit — bester Kandidat „Al-Shabab v Al-Ettifaq“ · 95.8h Anpfiff-Abstand",
         "Fredrikstad v Aalesunds (Norwegian Eliteserien): name — bester Kandidat „Fredrikstad FK v Aalesund“",
+        "Al-Saqer FC v Al Orubah (Saudi 1st Division): zeit — bester Kandidat „Al-Shabab v Al-Ettifaq“ · 95.8h Anpfiff-Abstand",
         "Al Shamal v Al Rayyan (Qatari Stars League): zeit — bester Kandidat „Al-Shabab v Al-Ettifaq“ · 97.7h Anpfiff-Abstand"
       ],
-      "note": "ohne Anker: kein_kandidat 71 · kein_pinnacle 1 · name 2 · zeit 4. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
+      "note": "ohne Anker: kein_kandidat 66 · name 3 · zeit 4. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
     },
     {
       "id": "pinnacle_nicht_verworfen",
@@ -117,7 +118,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Quelle ohne Pinnacle: 1 — Corum Belediyespor v Kocaelispor (33 Buecher, ohne Pinnacle)"
+      "note": "Quelle ohne Pinnacle: 0"
     },
     {
       "id": "totals_vollstaendig",
@@ -193,5 +194,5 @@
     }
   ],
   "nFail": 3,
-  "generatedAt": "2026-11-29T12:19:49.622555+00:00"
+  "generatedAt": "2026-11-29T12:34:46.684276+00:00"
 }
