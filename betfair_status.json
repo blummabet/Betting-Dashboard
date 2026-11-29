@@ -23,13 +23,12 @@
       "label": "Grosses Geld faellt nicht aus dem Feed",
       "severity": "error",
       "ok": false,
-      "nFail": 5,
+      "nFail": 4,
       "failures": [
-        "36329793: zuletzt 1.538.207 € und Anpfiff erst in 0.2 h — trotzdem nicht mehr im Feed",
-        "36331322: zuletzt 131.662 € und Anpfiff erst in 0.2 h — trotzdem nicht mehr im Feed",
-        "36325606: zuletzt 256.844 € und Anpfiff erst in 0.7 h — trotzdem nicht mehr im Feed",
-        "36326971: zuletzt 132.891 € und Anpfiff erst in 3.4 h — trotzdem nicht mehr im Feed",
-        "36327199: zuletzt 51.071 € und Anpfiff erst in 3.4 h — trotzdem nicht mehr im Feed"
+        "36325606: zuletzt 256.844 € und Anpfiff erst in 0.4 h — trotzdem nicht mehr im Feed",
+        "36326971: zuletzt 132.891 € und Anpfiff erst in 3.2 h — trotzdem nicht mehr im Feed",
+        "36327199: zuletzt 51.071 € und Anpfiff erst in 3.2 h — trotzdem nicht mehr im Feed",
+        "36330648: zuletzt 31.223 € und Anpfiff erst in 27.4 h — trotzdem nicht mehr im Feed"
       ],
       "note": "Der Detail-Deckel darf nicht das teuerste Spiel schneiden — genau das ist am 08.09. passiert (alle vier CL-Spiele, Real Madrid mit 102.861 €)."
     },
@@ -40,7 +39,7 @@
       "ok": false,
       "nFail": 1,
       "failures": [
-        "nur 0 von 58 Spielen mit Anpfiff in 6.0 h im Feed — fehlt u. a.: Internacional v Red Bull Bragantino (Brazilian Serie A); Mirassol v Athletico-PR (Brazilian Serie A); Corinthians v Gremio (Brazilian Serie A)"
+        "nur 0 von 49 Spielen mit Anpfiff in 6.0 h im Feed — fehlt u. a.: Deportivo Tachira v Carabobo FC (Venezuelan Primera Division); Atletico MG v Vasco da Gama (Brazilian Serie A); Corinthians v Gremio (Brazilian Serie A)"
       ],
       "note": "Der Detail-Deckel darf den heutigen Abend nicht fuer die Vorschau opfern — am 12.10. fehlten alle Spiele der naechsten 6 h (Orsomarso, 11.904 € HZ)."
     },
@@ -98,7 +97,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Kontingent: 2092542 verbraucht, 2907458 uebrig"
+      "note": "Kontingent: 2093542 verbraucht, 2906458 uebrig"
     },
     {
       "id": "anker_namensabgleich",
@@ -107,12 +106,12 @@
       "ok": false,
       "nFail": 4,
       "failures": [
-        "Al Sahel v Al-Shabab (Kuwaiti Premier League): zeit — bester Kandidat „Al-Shabab v Al-Ettifaq“ · 95.5h Anpfiff-Abstand",
+        "Crotone v AZ Picerno ASD (Italian Serie C): name — bester Kandidat „FC Zwolle v AZ Alkmaar“",
         "Al Najma (BRN) v Al-Muharraq (Bahraini Premier): zeit — bester Kandidat „Al-Shabab v Al-Ettifaq“ · 95.7h Anpfiff-Abstand",
         "Al Hidd v Al Khalidiyah (Bahraini Premier): zeit — bester Kandidat „Al-Shabab v Al-Ettifaq“ · 95.7h Anpfiff-Abstand",
         "Al-Saqer FC v Al Orubah (Saudi 1st Division): zeit — bester Kandidat „Al-Shabab v Al-Ettifaq“ · 95.8h Anpfiff-Abstand"
       ],
-      "note": "ohne Anker: kein_kandidat 27 · zeit 4. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
+      "note": "ohne Anker: kein_kandidat 32 · kein_pinnacle 2 · name 1 · zeit 3. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
     },
     {
       "id": "pinnacle_nicht_verworfen",
@@ -121,7 +120,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Quelle ohne Pinnacle: 0"
+      "note": "Quelle ohne Pinnacle: 2 — Deportivo v Barcelona (29 Buecher, ohne Pinnacle); Atromitos v Panathinaikos (18 Buecher, ohne Pinnacle)"
     },
     {
       "id": "totals_vollstaendig",
@@ -130,7 +129,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Totals: 14 gewollt, 14 abgerufen, 0 mit Daten"
+      "note": "Totals: 16 gewollt, 16 abgerufen, 0 mit Daten"
     },
     {
       "id": "consensus_anchor_coverage",
@@ -197,5 +196,5 @@
     }
   ],
   "nFail": 4,
-  "generatedAt": "2026-11-29T16:20:04.861002+00:00"
+  "generatedAt": "2026-11-29T16:35:08.865231+00:00"
 }
