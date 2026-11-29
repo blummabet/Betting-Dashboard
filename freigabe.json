@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T01:18:06.209988+00:00",
+ "generatedAt": "2026-11-29T01:33:13.921220+00:00",
  "engine": "2026-09-01",
  "engineGefiltert": true,
  "regeln": {
@@ -1053,8 +1053,8 @@
    "gruppen": 7,
    "basis": null,
    "n": 40000,
-   "pl": 231.13,
-   "roi": 0.0058,
+   "pl": 227.27,
+   "roi": 0.0057,
    "clv": null,
    "belegte": 27
   }
@@ -1217,14 +1217,14 @@
   {
    "liga": "US MLS",
    "n": 505,
-   "wins": 281,
-   "hit": 0.5564,
-   "hitLb": 0.5199,
-   "roi": 0.0865,
-   "roiLb": 0.0057,
-   "pl": 43.7,
+   "wins": 280,
+   "hit": 0.5545,
+   "hitLb": 0.5179,
+   "roi": 0.0787,
+   "roiLb": -0.0017,
+   "pl": 39.75,
    "clv": 0.188,
-   "belegt": true
+   "belegt": false
   },
   {
    "liga": "English National League",
@@ -4325,7 +4325,7 @@
  ],
  "ligenAusbeute": {
   "nTests": 268,
-  "nUeber": 10,
+  "nUeber": 9,
   "erwartet": 13.4,
   "schranke": 24.4,
   "ueberschuss": false,
@@ -4338,7 +4338,6 @@
    "South African Premier Division",
    "South Korean K2 League",
    "Spanish Segunda Federación - Group 2",
-   "US MLS",
    "Uruguayan Segunda Division"
   ]
  },
@@ -5496,28 +5495,6 @@
    }
   },
   {
-   "schublade": "Match Odds",
-   "strom": "betfair",
-   "n": 6437,
-   "status": "geprueft",
-   "grund": "ROI nicht belegt über null",
-   "roi": 0.0255,
-   "pl": 164.14,
-   "roiLb": -0.0011,
-   "clv": null,
-   "clvLb": null,
-   "clvUrteil": "nicht erhoben",
-   "clvOg": null,
-   "fehltN": 0,
-   "noetigNRoi": null,
-   "noetigNClv": null,
-   "noetigGrund": "keine_einzelwerte",
-   "entfernung": null,
-   "alterTage": null,
-   "art": "markt",
-   "naeherung": false
-  },
-  {
    "schublade": "Konjunktion · Top-5 + MLS",
    "strom": "betfair",
    "n": 76,
@@ -5545,6 +5522,28 @@
    "art": "konjunktion",
    "quelle": "killer.py",
    "zuschnitt": "top5"
+  },
+  {
+   "schublade": "Match Odds",
+   "strom": "betfair",
+   "n": 6437,
+   "status": "geprueft",
+   "grund": "ROI nicht belegt über null",
+   "roi": 0.0249,
+   "pl": 160.28,
+   "roiLb": -0.0017,
+   "clv": null,
+   "clvLb": null,
+   "clvUrteil": "nicht erhoben",
+   "clvOg": null,
+   "fehltN": 0,
+   "noetigNRoi": null,
+   "noetigNClv": null,
+   "noetigGrund": "keine_einzelwerte",
+   "entfernung": null,
+   "alterTage": null,
+   "art": "markt",
+   "naeherung": false
   },
   {
    "schublade": "Paraguayan Primera Division · Both teams to Score?",
@@ -6104,28 +6103,6 @@
    "art": "konjunktion",
    "quelle": "killer.py",
    "zuschnitt": "rest"
-  },
-  {
-   "schublade": "US MLS · Match Odds",
-   "strom": "betfair",
-   "n": 74,
-   "status": "geprueft",
-   "grund": "ROI nicht belegt über null",
-   "roi": 0.148,
-   "pl": 10.95,
-   "roiLb": -0.0573,
-   "clv": null,
-   "clvLb": null,
-   "clvUrteil": "nicht erhoben",
-   "clvOg": null,
-   "fehltN": 0,
-   "noetigNRoi": null,
-   "noetigNClv": null,
-   "noetigGrund": "keine_einzelwerte",
-   "entfernung": null,
-   "alterTage": null,
-   "art": "liga_markt",
-   "naeherung": false
   },
   {
    "schublade": "Romanian Liga I · Over/Under 3.5 Goals",
@@ -6694,6 +6671,28 @@
    "roi": 0.111,
    "pl": 4.66,
    "roiLb": -0.1012,
+   "clv": null,
+   "clvLb": null,
+   "clvUrteil": "nicht erhoben",
+   "clvOg": null,
+   "fehltN": 0,
+   "noetigNRoi": null,
+   "noetigNClv": null,
+   "noetigGrund": "keine_einzelwerte",
+   "entfernung": null,
+   "alterTage": null,
+   "art": "liga_markt",
+   "naeherung": false
+  },
+  {
+   "schublade": "US MLS · Match Odds",
+   "strom": "betfair",
+   "n": 74,
+   "status": "geprueft",
+   "grund": "ROI nicht belegt über null",
+   "roi": 0.0946,
+   "pl": 7.0,
+   "roiLb": -0.1023,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -14478,7 +14477,7 @@
    "noetigNClv": null,
    "noetigGrund": null,
    "fehltN": 0,
-   "alterTage": 26.5,
+   "alterTage": 26.6,
    "art": "vorangemeldet",
    "angemeldet": "2026-09-07T08:15:48.444033+00:00",
    "zielN": 120,
@@ -14510,7 +14509,7 @@
    "noetigNClv": null,
    "noetigGrund": null,
    "fehltN": 0,
-   "alterTage": 26.0,
+   "alterTage": 26.1,
    "art": "mix",
    "wert": "bf+money+sharp"
   },
@@ -14552,7 +14551,7 @@
    "noetigNClv": null,
    "noetigGrund": null,
    "fehltN": 0,
-   "alterTage": 26.0,
+   "alterTage": 26.1,
    "art": "conviction",
    "wert": 7
   },
@@ -14573,7 +14572,7 @@
    "noetigNClv": null,
    "noetigGrund": null,
    "fehltN": 0,
-   "alterTage": 26.0,
+   "alterTage": 26.1,
    "art": "vorangemeldet",
    "angemeldet": "2026-09-01T18:59:52.671883+00:00",
    "zielN": 60,
@@ -14605,7 +14604,7 @@
    "noetigNClv": null,
    "noetigGrund": null,
    "fehltN": 0,
-   "alterTage": 26.0,
+   "alterTage": 26.1,
    "art": "mix",
    "wert": "money+sharp+steam"
   },
@@ -14688,7 +14687,7 @@
    "noetigNClv": null,
    "noetigGrund": "nicht_positiv",
    "fehltN": 0,
-   "alterTage": 26.1,
+   "alterTage": 26.2,
    "art": "mix",
    "wert": "money+steam"
   },
@@ -14774,7 +14773,7 @@
    "noetigNClv": null,
    "noetigGrund": "nicht_positiv",
    "fehltN": 0,
-   "alterTage": 26.0,
+   "alterTage": 26.1,
    "art": "conviction",
    "wert": 8
   },
@@ -14859,7 +14858,7 @@
    "noetigNClv": null,
    "noetigGrund": "zu_wenige",
    "fehltN": 0,
-   "alterTage": 30.9,
+   "alterTage": 31.0,
    "art": "conviction",
    "wert": 9
   },
@@ -14986,7 +14985,7 @@
    "noetigNClv": null,
    "noetigGrund": "zu_wenige",
    "fehltN": 0,
-   "alterTage": 30.9,
+   "alterTage": 31.0,
    "art": "conviction",
    "wert": 10
   },
