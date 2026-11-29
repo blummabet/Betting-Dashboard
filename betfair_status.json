@@ -34,7 +34,7 @@
       "ok": false,
       "nFail": 1,
       "failures": [
-        "nur 27 von 92 Spielen mit Anpfiff in 6.0 h im Feed — fehlt u. a.: Porto v Sporting Lisbon (Portuguese Primeira Liga); Cerro Porteno v Guarani (Par) (Paraguayan Primera Division); Deportivo Armenio v Arsenal de Sarandi (Argentinian Primera B Metropolitana)"
+        "nur 17 von 81 Spielen mit Anpfiff in 6.0 h im Feed — fehlt u. a.: Deportes Concepcion v Universidad de Chile (Chilean Primera Division); Univ Catolica (Chile) v Huachipato (Chilean Primera Division); Cerro Porteno v Guarani (Par) (Paraguayan Primera Division)"
       ],
       "note": "Der Detail-Deckel darf den heutigen Abend nicht fuer die Vorschau opfern — am 12.10. fehlten alle Spiele der naechsten 6 h (Orsomarso, 11.904 € HZ)."
     },
@@ -92,22 +92,21 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Kontingent: 2086383 verbraucht, 2913617 uebrig"
+      "note": "Kontingent: 2087406 verbraucht, 2912594 uebrig"
     },
     {
       "id": "anker_namensabgleich",
       "label": "Pinnacle-Anker scheitert nicht am eigenen Abgleich",
       "severity": "warn",
       "ok": false,
-      "nFail": 5,
+      "nFail": 4,
       "failures": [
-        "Al Hidd v Al Khalidiyah (Bahraini Premier): zeit — bester Kandidat „Al-Shabab v Al-Ettifaq“ · 95.7h Anpfiff-Abstand",
         "Al Najma (BRN) v Al-Muharraq (Bahraini Premier): zeit — bester Kandidat „Al-Shabab v Al-Ettifaq“ · 95.7h Anpfiff-Abstand",
+        "Al Hidd v Al Khalidiyah (Bahraini Premier): zeit — bester Kandidat „Al-Shabab v Al-Ettifaq“ · 95.7h Anpfiff-Abstand",
         "Al-Saqer FC v Al Orubah (Saudi 1st Division): zeit — bester Kandidat „Al-Shabab v Al-Ettifaq“ · 95.8h Anpfiff-Abstand",
-        "Fredrikstad v Aalesunds (Norwegian Eliteserien): name — bester Kandidat „Fredrikstad FK v Aalesund“",
-        "Al Shamal v Al Rayyan (Qatari Stars League): zeit — bester Kandidat „Al-Shabab v Al-Ettifaq“ · 97.7h Anpfiff-Abstand"
+        "Fredrikstad v Aalesunds (Norwegian Eliteserien): name — bester Kandidat „Fredrikstad FK v Aalesund“"
       ],
-      "note": "ohne Anker: kein_kandidat 43 · kein_pinnacle 7 · name 1 · zeit 4. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
+      "note": "ohne Anker: kein_kandidat 35 · kein_pinnacle 3 · name 1 · zeit 3. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
     },
     {
       "id": "pinnacle_nicht_verworfen",
@@ -116,7 +115,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Quelle ohne Pinnacle: 6 — Granada v AD Ceuta FC (27 Buecher, ohne Pinnacle); Eyupspor v Basaksehir (9 Buecher, ohne Pinnacle); Luzern v Lugano (38 Buecher, ohne Pinnacle); Lyngby v Viborg (12 Buecher, ohne Pinnacle); Sudtirol v Mantova (37 Buecher, ohne Pinnacle); Kalmar FF v AIK (34 Buecher, ohne Pinnacle)"
+      "note": "Quelle ohne Pinnacle: 3 — Auxerre v Marseille (30 Buecher, ohne Pinnacle); Sturm Graz v WSG Wattens (32 Buecher, ohne Pinnacle); Kalmar FF v AIK (34 Buecher, ohne Pinnacle)"
     },
     {
       "id": "totals_vollstaendig",
@@ -125,7 +124,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Totals: 17 gewollt, 17 abgerufen, 0 mit Daten"
+      "note": "Totals: 16 gewollt, 16 abgerufen, 0 mit Daten"
     },
     {
       "id": "consensus_anchor_coverage",
@@ -192,5 +191,5 @@
     }
   ],
   "nFail": 3,
-  "generatedAt": "2026-11-29T14:49:51.415427+00:00"
+  "generatedAt": "2026-11-29T15:05:03.673955+00:00"
 }
