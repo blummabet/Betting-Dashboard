@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T12:49:09.400237+00:00",
+ "generatedAt": "2026-11-29T13:04:15.882248+00:00",
  "engine": "2026-09-01",
  "engineGefiltert": true,
  "regeln": {
@@ -17,9 +17,9 @@
    "n": 6773,
    "status": "freigegeben",
    "grund": "ROI belegt (Untergrenze +46.5 %) — für diese Schublade wird gar kein CLV erhoben. Unbekannt ist kein Nein, aber auch kein Ja.",
-   "roi": 0.5751,
-   "pl": 3895.21,
-   "roiLb": 0.4649,
+   "roi": 0.575,
+   "pl": 3894.52,
+   "roiLb": 0.4648,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -29,9 +29,9 @@
    "noetigNClv": null,
    "noetigGrund": null,
    "entfernung": {
-    "median": 249,
-    "lo": 203,
-    "hi": 316,
+    "median": 250,
+    "lo": 202,
+    "hi": 317,
     "nieAnteil": 0.0,
     "schaetzbar": true
    },
@@ -55,7 +55,7 @@
     "roiBei": 0.0529,
     "rausgefallen": 0,
     "nNeu": 279,
-    "roiNeu": 12.7298
+    "roiNeu": 12.7274
    }
   },
   {
@@ -129,7 +129,7 @@
     "nieAnteil": 0.025,
     "schaetzbar": false
    },
-   "alterTage": 0.5,
+   "alterTage": 0.6,
    "art": "push_filter",
    "quelle": "pick_push_ledger.py",
    "seitFreigabe": {
@@ -930,12 +930,12 @@
   {
    "schublade": "Match Odds",
    "strom": "betfair",
-   "n": 6443,
+   "n": 6444,
    "status": "kandidat",
    "grund": "ROI belegt (Untergrenze +0.0 %) — aber von 447 gleichzeitig geprüften Schubladen legt der Zufall allein 22.4 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
-   "roi": 0.0267,
-   "pl": 172.03,
-   "roiLb": 0.0001,
+   "roi": 0.0269,
+   "pl": 173.34,
+   "roiLb": 0.0003,
    "clv": 0.34,
    "clvLb": null,
    "clvUrteil": "gemessen, nicht belegt",
@@ -958,7 +958,7 @@
    "seitKandidat": {
     "ab": "2026-10-18T01:30:25.357275+00:00",
     "nBei": 6337,
-    "nNeu": 106
+    "nNeu": 107
    }
   }
  ],
@@ -1018,7 +1018,7 @@
    "gruppen": 7,
    "basis": null,
    "n": 40000,
-   "pl": 262.58,
+   "pl": 263.89,
    "roi": 0.0066,
    "clv": 0.34,
    "belegte": 26
@@ -1028,7 +1028,7 @@
   {
    "schublade": "🔒 Fade-Unter · Ganzspiel-Torlinie",
    "strom": "betfair",
-   "roiLb": 0.4649,
+   "roiLb": 0.4648,
    "clvUrteil": "nicht erhoben",
    "aufloesbar": false,
    "grund": "für diesen Schnitt gibt es keine Liste offener Plays — die Schublade rechnet auf Aggregaten, nicht auf einzelnen Zeilen",
@@ -1804,18 +1804,6 @@
    "belegt": false
   },
   {
-   "liga": "UEFA Europa League",
-   "n": 327,
-   "wins": 179,
-   "hit": 0.5474,
-   "hitLb": 0.5019,
-   "roi": 0.0094,
-   "roiLb": -0.0836,
-   "pl": 3.08,
-   "clv": 0.444,
-   "belegt": false
-  },
-  {
    "liga": "English Sky Bet Championship",
    "n": 462,
    "wins": 244,
@@ -1837,6 +1825,18 @@
    "roiLb": -0.085,
    "pl": 7.94,
    "clv": -0.393,
+   "belegt": false
+  },
+  {
+   "liga": "UEFA Europa League",
+   "n": 324,
+   "wins": 177,
+   "hit": 0.5463,
+   "hitLb": 0.5006,
+   "roi": 0.0084,
+   "roiLb": -0.0852,
+   "pl": 2.73,
+   "clv": 0.452,
    "belegt": false
   },
   {
@@ -2740,6 +2740,18 @@
    "belegt": false
   },
   {
+   "liga": "Thai League 2",
+   "n": 149,
+   "wins": 75,
+   "hit": 0.5034,
+   "hitLb": 0.4365,
+   "roi": -0.0119,
+   "roiLb": -0.1643,
+   "pl": -1.78,
+   "clv": 0.214,
+   "belegt": false
+  },
+  {
    "liga": "Brazilian Serie B",
    "n": 200,
    "wins": 102,
@@ -2869,18 +2881,6 @@
    "roiLb": -0.1716,
    "pl": 0.89,
    "clv": -0.014,
-   "belegt": false
-  },
-  {
-   "liga": "Thai League 2",
-   "n": 146,
-   "wins": 73,
-   "hit": 0.5,
-   "hitLb": 0.4326,
-   "roi": -0.0178,
-   "roiLb": -0.1722,
-   "pl": -2.6,
-   "clv": 0.242,
    "belegt": false
   },
   {
@@ -4472,9 +4472,9 @@
    "n": 6773,
    "status": "freigegeben",
    "grund": "ROI belegt (Untergrenze +46.5 %) — für diese Schublade wird gar kein CLV erhoben. Unbekannt ist kein Nein, aber auch kein Ja.",
-   "roi": 0.5751,
-   "pl": 3895.21,
-   "roiLb": 0.4649,
+   "roi": 0.575,
+   "pl": 3894.52,
+   "roiLb": 0.4648,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -4484,9 +4484,9 @@
    "noetigNClv": null,
    "noetigGrund": null,
    "entfernung": {
-    "median": 249,
-    "lo": 203,
-    "hi": 316,
+    "median": 250,
+    "lo": 202,
+    "hi": 317,
     "nieAnteil": 0.0,
     "schaetzbar": true
    },
@@ -4510,7 +4510,7 @@
     "roiBei": 0.0529,
     "rausgefallen": 0,
     "nNeu": 279,
-    "roiNeu": 12.7298
+    "roiNeu": 12.7274
    }
   },
   {
@@ -4584,7 +4584,7 @@
     "nieAnteil": 0.025,
     "schaetzbar": false
    },
-   "alterTage": 0.5,
+   "alterTage": 0.6,
    "art": "push_filter",
    "quelle": "pick_push_ledger.py",
    "seitFreigabe": {
@@ -5383,12 +5383,12 @@
   {
    "schublade": "Match Odds",
    "strom": "betfair",
-   "n": 6443,
+   "n": 6444,
    "status": "kandidat",
    "grund": "ROI belegt (Untergrenze +0.0 %) — aber von 447 gleichzeitig geprüften Schubladen legt der Zufall allein 22.4 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
-   "roi": 0.0267,
-   "pl": 172.03,
-   "roiLb": 0.0001,
+   "roi": 0.0269,
+   "pl": 173.34,
+   "roiLb": 0.0003,
    "clv": 0.34,
    "clvLb": null,
    "clvUrteil": "gemessen, nicht belegt",
@@ -5411,7 +5411,7 @@
    "seitKandidat": {
     "ab": "2026-10-18T01:30:25.357275+00:00",
     "nBei": 6337,
-    "nNeu": 106
+    "nNeu": 107
    }
   },
   {
@@ -5438,7 +5438,7 @@
     "nieAnteil": 0.053,
     "schaetzbar": false
    },
-   "alterTage": 0.6,
+   "alterTage": 0.7,
    "art": "konjunktion",
    "quelle": "killer.py",
    "zuschnitt": "top5"
@@ -5449,9 +5449,9 @@
    "n": 6100,
    "status": "geprueft",
    "grund": "ROI nicht belegt über null",
-   "roi": 0.0189,
-   "pl": 115.29,
-   "roiLb": -0.002,
+   "roi": 0.0192,
+   "pl": 117.12,
+   "roiLb": -0.0017,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -5581,9 +5581,9 @@
    "n": 6209,
    "status": "geprueft",
    "grund": "ROI nicht belegt über null",
-   "roi": 0.0044,
-   "pl": 27.32,
-   "roiLb": -0.0162,
+   "roi": 0.0042,
+   "pl": 26.08,
+   "roiLb": -0.0165,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -5666,12 +5666,12 @@
   {
    "schublade": "Both teams to Score?",
    "strom": "betfair",
-   "n": 5968,
+   "n": 5967,
    "status": "geprueft",
    "grund": "ROI nicht belegt über null",
-   "roi": -0.0019,
-   "pl": -11.34,
-   "roiLb": -0.0241,
+   "roi": -0.002,
+   "pl": -11.93,
+   "roiLb": -0.0243,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -5937,6 +5937,28 @@
    "grund": "ROI nicht belegt über null",
    "roi": 0.2012,
    "pl": 9.86,
+   "roiLb": -0.0527,
+   "clv": null,
+   "clvLb": null,
+   "clvUrteil": "nicht erhoben",
+   "clvOg": null,
+   "fehltN": 0,
+   "noetigNRoi": null,
+   "noetigNClv": null,
+   "noetigGrund": "keine_einzelwerte",
+   "entfernung": null,
+   "alterTage": null,
+   "art": "liga_markt",
+   "naeherung": false
+  },
+  {
+   "schublade": "UEFA Europa League · Over/Under 3.5 Goals",
+   "strom": "betfair",
+   "n": 46,
+   "status": "geprueft",
+   "grund": "ROI nicht belegt über null",
+   "roi": 0.193,
+   "pl": 8.88,
    "roiLb": -0.0527,
    "clv": null,
    "clvLb": null,
@@ -6271,28 +6293,6 @@
    "naeherung": false
   },
   {
-   "schublade": "UEFA Europa League · Over/Under 3.5 Goals",
-   "strom": "betfair",
-   "n": 47,
-   "status": "geprueft",
-   "grund": "ROI nicht belegt über null",
-   "roi": 0.1677,
-   "pl": 7.88,
-   "roiLb": -0.0764,
-   "clv": null,
-   "clvLb": null,
-   "clvUrteil": "nicht erhoben",
-   "clvOg": null,
-   "fehltN": 0,
-   "noetigNRoi": null,
-   "noetigNClv": null,
-   "noetigGrund": "keine_einzelwerte",
-   "entfernung": null,
-   "alterTage": null,
-   "art": "liga_markt",
-   "naeherung": false
-  },
-  {
    "schublade": "US MLS · Both teams to Score?",
    "strom": "betfair",
    "n": 76,
@@ -6389,28 +6389,6 @@
    "roi": 0.2321,
    "pl": 7.66,
    "roiLb": -0.0817,
-   "clv": null,
-   "clvLb": null,
-   "clvUrteil": "nicht erhoben",
-   "clvOg": null,
-   "fehltN": 0,
-   "noetigNRoi": null,
-   "noetigNClv": null,
-   "noetigGrund": "keine_einzelwerte",
-   "entfernung": null,
-   "alterTage": null,
-   "art": "liga_markt",
-   "naeherung": false
-  },
-  {
-   "schublade": "UEFA Europa League · Over/Under 2.5 Goals",
-   "strom": "betfair",
-   "n": 47,
-   "status": "geprueft",
-   "grund": "ROI nicht belegt über null",
-   "roi": 0.1183,
-   "pl": 5.56,
-   "roiLb": -0.0823,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -6671,6 +6649,28 @@
    "naeherung": false
   },
   {
+   "schublade": "UEFA Europa League · Over/Under 2.5 Goals",
+   "strom": "betfair",
+   "n": 46,
+   "status": "geprueft",
+   "grund": "ROI nicht belegt über null",
+   "roi": 0.1072,
+   "pl": 4.93,
+   "roiLb": -0.097,
+   "clv": null,
+   "clvLb": null,
+   "clvUrteil": "nicht erhoben",
+   "clvOg": null,
+   "fehltN": 0,
+   "noetigNRoi": null,
+   "noetigNClv": null,
+   "noetigGrund": "keine_einzelwerte",
+   "entfernung": null,
+   "alterTage": null,
+   "art": "liga_markt",
+   "naeherung": false
+  },
+  {
    "schublade": "Italian Serie C · Match Odds",
    "strom": "betfair",
    "n": 139,
@@ -6914,7 +6914,7 @@
     "nieAnteil": 0.933,
     "schaetzbar": false
    },
-   "alterTage": 0.5,
+   "alterTage": 0.6,
    "art": "push_filter",
    "quelle": "pick_push_ledger.py"
   },
@@ -9251,28 +9251,6 @@
    "naeherung": false
   },
   {
-   "schublade": "UEFA Europa League · Both teams to Score?",
-   "strom": "betfair",
-   "n": 47,
-   "status": "geprueft",
-   "grund": "ROI nicht belegt über null",
-   "roi": 0.0083,
-   "pl": 0.39,
-   "roiLb": -0.2411,
-   "clv": null,
-   "clvLb": null,
-   "clvUrteil": "nicht erhoben",
-   "clvOg": null,
-   "fehltN": 0,
-   "noetigNRoi": null,
-   "noetigNClv": null,
-   "noetigGrund": "keine_einzelwerte",
-   "entfernung": null,
-   "alterTage": null,
-   "art": "liga_markt",
-   "naeherung": false
-  },
-  {
    "schublade": "Argentinian Primera Division · Over/Under 2.5 Goals",
    "strom": "betfair",
    "n": 46,
@@ -9655,6 +9633,28 @@
    "roi": -0.0523,
    "pl": -1.57,
    "roiLb": -0.2598,
+   "clv": null,
+   "clvLb": null,
+   "clvUrteil": "nicht erhoben",
+   "clvOg": null,
+   "fehltN": 0,
+   "noetigNRoi": null,
+   "noetigNClv": null,
+   "noetigGrund": "keine_einzelwerte",
+   "entfernung": null,
+   "alterTage": null,
+   "art": "liga_markt",
+   "naeherung": false
+  },
+  {
+   "schublade": "UEFA Europa League · Both teams to Score?",
+   "strom": "betfair",
+   "n": 46,
+   "status": "geprueft",
+   "grund": "ROI nicht belegt über null",
+   "roi": -0.0072,
+   "pl": -0.33,
+   "roiLb": -0.2607,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -10351,6 +10351,28 @@
    "naeherung": false
   },
   {
+   "schublade": "Thai League 2 · Match Odds",
+   "strom": "betfair",
+   "n": 35,
+   "status": "geprueft",
+   "grund": "ROI nicht belegt über null",
+   "roi": 0.1374,
+   "pl": 4.81,
+   "roiLb": -0.2879,
+   "clv": null,
+   "clvLb": null,
+   "clvUrteil": "nicht erhoben",
+   "clvOg": null,
+   "fehltN": 0,
+   "noetigNRoi": null,
+   "noetigNClv": null,
+   "noetigGrund": "keine_einzelwerte",
+   "entfernung": null,
+   "alterTage": null,
+   "art": "liga_markt",
+   "naeherung": false
+  },
+  {
    "schublade": "Japanese J League · Both teams to Score?",
    "strom": "betfair",
    "n": 56,
@@ -10975,28 +10997,6 @@
    "roi": -0.0705,
    "pl": -2.96,
    "roiLb": -0.3236,
-   "clv": null,
-   "clvLb": null,
-   "clvUrteil": "nicht erhoben",
-   "clvOg": null,
-   "fehltN": 0,
-   "noetigNRoi": null,
-   "noetigNClv": null,
-   "noetigGrund": "keine_einzelwerte",
-   "entfernung": null,
-   "alterTage": null,
-   "art": "liga_markt",
-   "naeherung": false
-  },
-  {
-   "schublade": "Thai League 2 · Match Odds",
-   "strom": "betfair",
-   "n": 34,
-   "status": "geprueft",
-   "grund": "ROI nicht belegt über null",
-   "roi": 0.1121,
-   "pl": 3.81,
-   "roiLb": -0.3238,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -14630,7 +14630,7 @@
    "noetigNClv": null,
    "noetigGrund": "nicht_positiv",
    "fehltN": 0,
-   "alterTage": 26.6,
+   "alterTage": 26.7,
    "art": "conviction",
    "wert": 5
   },
@@ -14865,7 +14865,7 @@
    "noetigNClv": null,
    "noetigGrund": "zu_wenige",
    "fehltN": 0,
-   "alterTage": 28.1,
+   "alterTage": 28.2,
    "art": "conviction",
    "wert": 3
   },
