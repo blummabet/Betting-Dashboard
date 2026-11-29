@@ -47,8 +47,8 @@
    "polySide": null,
    "pinnMovePP": null,
    "punkte": {
-    "punkte": 3,
-    "moeglich": 4,
+    "punkte": 5,
+    "moeglich": 7,
     "dauerH": 71.37,
     "teile": [
      {
@@ -59,20 +59,20 @@
       "moeglich": 3,
       "grund": {
        "ok": true,
-       "text": "Geld 76% auf der Seite"
+       "text": "Geld 67% auf der Seite"
       },
       "tiefe": {
        "ok": false,
        "text": "frischer Zufluss und Quote zieht mit"
       },
       "geld": {
-       "anteil": 0.764,
-       "betrag": null,
-       "gesamt": null,
+       "anteil": 0.674,
+       "betrag": 143645,
+       "gesamt": 213123,
        "waehrung": "EUR",
        "quelle": "geld"
       },
-      "text": "Geld 76% auf der Seite"
+      "text": "Geld 67% auf der Seite"
      },
      {
       "buch": "POLY",
@@ -88,13 +88,19 @@
      {
       "buch": "PIN",
       "name": "Pinnacle",
-      "status": "unbekannt",
-      "punkte": 0,
-      "moeglich": 0,
-      "grund": null,
-      "tiefe": null,
+      "status": "ja",
+      "punkte": 2,
+      "moeglich": 3,
+      "grund": {
+       "ok": true,
+       "text": "hat dieselbe Seite als Favorit"
+      },
+      "tiefe": {
+       "ok": false,
+       "text": "kein Move gemessen"
+      },
       "geld": null,
-      "text": "Pinnacle nicht erhoben"
+      "text": "hat dieselbe Seite als Favorit"
      },
      {
       "buch": "STAKE",
@@ -165,32 +171,32 @@
    "polySide": null,
    "pinnMovePP": null,
    "punkte": {
-    "punkte": 5,
+    "punkte": 2,
     "moeglich": 7,
     "dauerH": 0.67,
     "teile": [
      {
       "buch": "BF",
       "name": "Betfair",
-      "status": "ja",
-      "punkte": 3,
+      "status": "nein",
+      "punkte": 0,
       "moeglich": 3,
       "grund": {
-       "ok": true,
-       "text": "Geld 67% auf der Seite"
+       "ok": false,
+       "text": "Geld 52% auf der Seite"
       },
       "tiefe": {
-       "ok": true,
+       "ok": false,
        "text": "frischer Zufluss und Quote zieht mit"
       },
       "geld": {
-       "anteil": 0.674,
-       "betrag": 3966,
-       "gesamt": 5884,
+       "anteil": 0.524,
+       "betrag": 7227,
+       "gesamt": 13792,
        "waehrung": "EUR",
        "quelle": "geld"
       },
-      "text": "Geld 67% auf der Seite"
+      "text": "Geld 52% auf der Seite"
      },
      {
       "buch": "POLY",
@@ -261,7 +267,7 @@
    "markt": "Match Odds",
    "seite": "home",
    "name": "AEK Athens",
-   "odd": 1.69,
+   "odd": 1.68,
    "entryOdd": 1.71,
    "anteilPct": 86,
    "stufe": 2,
@@ -270,9 +276,14 @@
      "art": "pinn",
      "text": "Pinnacle stimmt zu",
      "gewicht": 10
+    },
+    {
+     "art": "pinnMove",
+     "text": "Pinnacle zieht mit +1.0pp",
+     "gewicht": 14
     }
    ],
-   "rang": 68.6,
+   "rang": 82.7,
    "track": null,
    "streak": null,
    "poly": null,
@@ -281,7 +292,7 @@
    "polySide": null,
    "pinnMovePP": -0.0,
    "punkte": {
-    "punkte": 5,
+    "punkte": 6,
     "moeglich": 7,
     "dauerH": 0.67,
     "teile": [
@@ -300,9 +311,9 @@
        "text": "frischer Zufluss und Quote zieht mit"
       },
       "geld": {
-       "anteil": 0.863,
-       "betrag": 25231,
-       "gesamt": 29236,
+       "anteil": 0.865,
+       "betrag": 33219,
+       "gesamt": 38403,
        "waehrung": "EUR",
        "quelle": "geld"
       },
@@ -323,15 +334,15 @@
       "buch": "PIN",
       "name": "Pinnacle",
       "status": "ja",
-      "punkte": 2,
+      "punkte": 3,
       "moeglich": 3,
       "grund": {
        "ok": true,
        "text": "hat dieselbe Seite als Favorit"
       },
       "tiefe": {
-       "ok": false,
-       "text": "kein Move gemessen"
+       "ok": true,
+       "text": "Move +1.0pp in unsere Richtung"
       },
       "geld": null,
       "text": "hat dieselbe Seite als Favorit"
@@ -364,8 +375,112 @@
    },
    "wertVsPinn": -0.0249,
    "gehaltenSeit": "2026-11-29T18:19:43.412434+00:00",
-   "zuletztAktiv": "2026-11-29T18:19:43.412434+00:00",
+   "zuletztAktiv": "2026-11-29T18:35:14.349628+00:00",
    "haltePreis": 1.69,
+   "aktiv": true
+  },
+  "36362442|Match Odds": {
+   "matchId": "36362442",
+   "home": "Aurora",
+   "away": "The Strongest",
+   "league": "Bolivian Liga de Futbol Profesional",
+   "kickoff": "2026-11-29T19:00:00Z",
+   "markt": "Match Odds",
+   "seite": "home",
+   "name": "Aurora",
+   "odd": 2.24,
+   "entryOdd": 2.26,
+   "anteilPct": 89,
+   "stufe": 2,
+   "verstaerker": [],
+   "rang": 58.9,
+   "track": null,
+   "streak": null,
+   "poly": null,
+   "polyStatus": "unbekannt",
+   "polyKey": null,
+   "polySide": null,
+   "pinnMovePP": null,
+   "punkte": {
+    "punkte": 3,
+    "moeglich": 4,
+    "dauerH": 0.41,
+    "teile": [
+     {
+      "buch": "BF",
+      "name": "Betfair",
+      "status": "ja",
+      "punkte": 3,
+      "moeglich": 3,
+      "grund": {
+       "ok": true,
+       "text": "Geld 89% auf der Seite"
+      },
+      "tiefe": {
+       "ok": true,
+       "text": "frischer Zufluss und Quote zieht mit"
+      },
+      "geld": {
+       "anteil": 0.889,
+       "betrag": 17387,
+       "gesamt": 19558,
+       "waehrung": "EUR",
+       "quelle": "geld"
+      },
+      "text": "Geld 89% auf der Seite"
+     },
+     {
+      "buch": "POLY",
+      "name": "Polymarket",
+      "status": "unbekannt",
+      "punkte": 0,
+      "moeglich": 0,
+      "grund": null,
+      "tiefe": null,
+      "geld": null,
+      "text": "Polymarket nicht erhoben"
+     },
+     {
+      "buch": "PIN",
+      "name": "Pinnacle",
+      "status": "unbekannt",
+      "punkte": 0,
+      "moeglich": 0,
+      "grund": null,
+      "tiefe": null,
+      "geld": null,
+      "text": "Pinnacle nicht erhoben"
+     },
+     {
+      "buch": "STAKE",
+      "name": "Stake-Highroller",
+      "status": "unbekannt",
+      "punkte": 0,
+      "moeglich": 0,
+      "grund": null,
+      "tiefe": null,
+      "geld": null,
+      "text": "Stake-Highroller nicht erhoben"
+     },
+     {
+      "buch": "ZEIT",
+      "name": "Dauer",
+      "status": "nein",
+      "punkte": 0,
+      "moeglich": 1,
+      "grund": {
+       "ok": false,
+       "text": "steht seit 0.4h vor Anpfiff"
+      },
+      "tiefe": null,
+      "text": "steht seit 0.4h vor Anpfiff"
+     }
+    ]
+   },
+   "wertVsPinn": null,
+   "gehaltenSeit": "2026-11-29T18:35:14.349628+00:00",
+   "zuletztAktiv": "2026-11-29T18:35:14.349628+00:00",
+   "haltePreis": 2.24,
    "aktiv": true
   }
  }
