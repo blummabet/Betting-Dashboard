@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T02:50:43.115563+00:00",
+ "generatedAt": "2026-11-30T03:05:21.563134+00:00",
  "engine": "2026-09-01",
  "engineGefiltert": true,
  "regeln": {
@@ -118,7 +118,7 @@
     "nieAnteil": 0.022,
     "schaetzbar": false
    },
-   "alterTage": 0.0,
+   "alterTage": 0.1,
    "art": "konjunktion_gehalten",
    "quelle": "killer_ledger.json",
    "seitFreigabe": {
@@ -1040,7 +1040,7 @@
    "gruppen": 7,
    "basis": null,
    "n": 40000,
-   "pl": 266.21,
+   "pl": 268.0,
    "roi": 0.0067,
    "clv": null,
    "belegte": 27
@@ -2679,6 +2679,18 @@
    "belegt": false
   },
   {
+   "liga": "Chilean Primera Division",
+   "n": 206,
+   "wins": 108,
+   "hit": 0.5243,
+   "hitLb": 0.4671,
+   "roi": -0.0409,
+   "roiLb": -0.1533,
+   "pl": -8.43,
+   "clv": 0.079,
+   "belegt": false
+  },
+  {
    "liga": "Estonian Premier League",
    "n": 93,
    "wins": 51,
@@ -2724,18 +2736,6 @@
    "roiLb": -0.1601,
    "pl": -2.38,
    "clv": -0.023,
-   "belegt": false
-  },
-  {
-   "liga": "Chilean Primera Division",
-   "n": 206,
-   "wins": 107,
-   "hit": 0.5194,
-   "hitLb": 0.4623,
-   "roi": -0.05,
-   "roiLb": -0.1624,
-   "pl": -10.3,
-   "clv": 0.079,
    "belegt": false
   },
   {
@@ -4525,7 +4525,7 @@
     "nieAnteil": 0.022,
     "schaetzbar": false
    },
-   "alterTage": 0.0,
+   "alterTage": 0.1,
    "art": "konjunktion_gehalten",
    "quelle": "killer_ledger.json",
    "seitFreigabe": {
@@ -5608,9 +5608,9 @@
    "n": 5971,
    "status": "geprueft",
    "grund": "ROI nicht belegt über null",
-   "roi": -0.0058,
-   "pl": -34.63,
-   "roiLb": -0.0279,
+   "roi": -0.0055,
+   "pl": -32.84,
+   "roiLb": -0.0276,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -6097,7 +6097,7 @@
     "nieAnteil": 0.31,
     "schaetzbar": false
    },
-   "alterTage": 0.0,
+   "alterTage": 0.1,
    "art": "konjunktion",
    "quelle": "killer.py",
    "zuschnitt": "rest"
@@ -12673,6 +12673,28 @@
    "naeherung": false
   },
   {
+   "schublade": "Chilean Primera Division · Both teams to Score?",
+   "strom": "betfair",
+   "n": 31,
+   "status": "geprueft",
+   "grund": "ROI nicht belegt über null",
+   "roi": -0.101,
+   "pl": -3.13,
+   "roiLb": -0.4045,
+   "clv": null,
+   "clvLb": null,
+   "clvUrteil": "nicht erhoben",
+   "clvOg": null,
+   "fehltN": 0,
+   "noetigNRoi": null,
+   "noetigNClv": null,
+   "noetigGrund": "keine_einzelwerte",
+   "entfernung": null,
+   "alterTage": null,
+   "art": "liga_markt",
+   "naeherung": false
+  },
+  {
    "schublade": "Turkish Super League · First Half Goals 0.5",
    "strom": "betfair",
    "n": 33,
@@ -13587,28 +13609,6 @@
    "roi": -0.2196,
    "pl": -10.54,
    "roiLb": -0.459,
-   "clv": null,
-   "clvLb": null,
-   "clvUrteil": "nicht erhoben",
-   "clvOg": null,
-   "fehltN": 0,
-   "noetigNRoi": null,
-   "noetigNClv": null,
-   "noetigGrund": "keine_einzelwerte",
-   "entfernung": null,
-   "alterTage": null,
-   "art": "liga_markt",
-   "naeherung": false
-  },
-  {
-   "schublade": "Chilean Primera Division · Both teams to Score?",
-   "strom": "betfair",
-   "n": 31,
-   "status": "geprueft",
-   "grund": "ROI nicht belegt über null",
-   "roi": -0.1613,
-   "pl": -5.0,
-   "roiLb": -0.4637,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -15400,7 +15400,7 @@
    "noetigNClv": null,
    "noetigGrund": "zu_wenige",
    "fehltN": 0,
-   "alterTage": 38.1,
+   "alterTage": 38.2,
    "art": "conviction",
    "wert": 4
   },
