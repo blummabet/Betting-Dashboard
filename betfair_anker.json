@@ -1,5 +1,5 @@
 {
-"generatedAt": "2026-11-30T00:20:04.101122+00:00",
+"generatedAt": "2026-11-30T00:35:19.181507+00:00",
 "n": 61,
 "hinweis": "Zweitmeinungen OHNE die Radar-Volumenschwelle — Quelle fuer den Buecher-Punktestand. `games` in betfair_consensus.json bleibt die Radar-Liste.",
 "anker": {
@@ -35,39 +35,37 @@
 }
 },
 "36380032": {
-"moneySide": "draw",
-"moneyName": "The Draw",
+"moneySide": "home",
+"moneyName": "SV Dakota",
 "poly": null,
 "pinn": null,
 "pinnMove": null,
 "league": "Aruban Division di Honor",
 "kickoff": "2026-11-30T00:00:00Z",
 "verdict": "no_anchor",
-"totVol": 17,
+"totVol": 114,
 "ankerGrund": {
 "spiel": "SV Dakota v SV Bubali",
 "grund": "kein_kandidat",
 "naechster": "Union Berlin v Hamburger SV"
 }
 },
-"36357204": {
-"moneySide": "draw",
-"moneyName": "The Draw",
+"36357201": {
+"moneySide": "home",
+"moneyName": "Everton De Vina",
 "poly": null,
 "pinn": null,
 "pinnMove": null,
 "league": "Chilean Primera Division",
 "kickoff": "2026-11-29T23:30:00Z",
-"verdict": "uneinig",
-"totVol": 1817,
+"verdict": "no_anchor",
+"totVol": 14354,
 "ankerGrund": {
-"spiel": "Audax Italiano v Palestino",
-"grund": "kein_pinnacle",
-"kandidat": "Audax Italiano v Palestino",
+"spiel": "Everton De Vina v OHiggins",
+"kandidat": "Everton de Viña del Mar v O'Higgins",
 "key": "soccer_chile_campeonato",
-"nSoft": 31,
-"pinnacleImEvent": false,
-"nBuecher": 31
+"score": 0.5,
+"grund": "name"
 }
 },
 "36357203": {
@@ -84,25 +82,23 @@
 "league": "Chilean Primera Division",
 "kickoff": "2026-11-29T23:30:00Z",
 "verdict": "konsens",
-"totVol": 13064
+"totVol": 14218
 },
-"36357201": {
+"36357204": {
 "moneySide": "home",
-"moneyName": "Everton De Vina",
+"moneyName": "Audax Italiano",
 "poly": null,
-"pinn": null,
+"pinn": {
+"home": 0.8587,
+"draw": 0.1031,
+"away": 0.0382,
+"fav": "home"
+},
 "pinnMove": null,
 "league": "Chilean Primera Division",
 "kickoff": "2026-11-29T23:30:00Z",
-"verdict": "no_anchor",
-"totVol": 13140,
-"ankerGrund": {
-"spiel": "Everton De Vina v OHiggins",
-"kandidat": "Everton de Viña del Mar v O'Higgins",
-"key": "soccer_chile_campeonato",
-"score": 0.5,
-"grund": "name"
-}
+"verdict": "konsens",
+"totVol": 4069
 },
 "36371950": {
 "moneySide": "away",
@@ -113,7 +109,7 @@
 "league": "Friendlies Women's International",
 "kickoff": "2026-11-29T23:15:00Z",
 "verdict": "no_anchor",
-"totVol": 7569,
+"totVol": 11580,
 "ankerGrund": {
 "spiel": "Argentina (W) v Germany (W)",
 "grund": "kein_kandidat",
@@ -129,7 +125,7 @@
 "league": "Argentinian Torneo A",
 "kickoff": "2026-11-29T23:00:00Z",
 "verdict": "no_anchor",
-"totVol": 1527,
+"totVol": 1754,
 "ankerGrund": {
 "spiel": "Olimpo v CA Douglas Haig",
 "grund": "kein_kandidat",
@@ -142,15 +138,15 @@
 "poly": null,
 "pinn": {
 "home": 0.5868,
-"draw": 0.2409,
-"away": 0.1723,
+"draw": 0.2385,
+"away": 0.1748,
 "fav": "home"
 },
 "pinnMove": null,
 "league": "Mexican Liga MX",
 "kickoff": "2026-11-30T01:07:00Z",
 "verdict": "konsens",
-"totVol": 3583
+"totVol": 3888
 },
 "36354232": {
 "moneySide": "away",
@@ -262,7 +258,7 @@
 "league": "English Premier League",
 "kickoff": "2026-12-02T20:15:00Z",
 "verdict": "konsens",
-"totVol": 4041
+"totVol": 4062
 },
 "36354231": {
 "moneySide": "home",
@@ -278,7 +274,7 @@
 "league": "Spanish La Liga",
 "kickoff": "2026-12-02T20:30:00Z",
 "verdict": "konsens",
-"totVol": 3327
+"totVol": 3333
 },
 "36380329": {
 "moneySide": "home",
@@ -422,22 +418,6 @@
 "naechster": "FC Ararat-Armenia v NEC Nijmegen"
 }
 },
-"36355818": {
-"moneySide": "home",
-"moneyName": "Benfica",
-"poly": null,
-"pinn": {
-"home": 0.8183,
-"draw": 0.1154,
-"away": 0.0663,
-"fav": "home"
-},
-"pinnMove": null,
-"league": "Portuguese Primeira Liga",
-"kickoff": "2026-11-30T20:15:00Z",
-"verdict": "konsens",
-"totVol": 10328
-},
 "36354892": {
 "moneySide": "away",
 "moneyName": "Trabzonspor",
@@ -452,7 +432,23 @@
 "league": "Turkish Super League",
 "kickoff": "2026-11-30T16:00:00Z",
 "verdict": "konsens",
-"totVol": 4012
+"totVol": 4014
+},
+"36355818": {
+"moneySide": "home",
+"moneyName": "Benfica",
+"poly": null,
+"pinn": {
+"home": 0.8183,
+"draw": 0.1154,
+"away": 0.0663,
+"fav": "home"
+},
+"pinnMove": null,
+"league": "Portuguese Primeira Liga",
+"kickoff": "2026-11-30T20:15:00Z",
+"verdict": "konsens",
+"totVol": 10402
 },
 "36373534": {
 "moneySide": "home",
@@ -521,16 +517,16 @@
 "moneyName": "Braga",
 "poly": null,
 "pinn": {
-"home": 0.1344,
-"draw": 0.2209,
-"away": 0.6448,
+"home": 0.1345,
+"draw": 0.2212,
+"away": 0.6443,
 "fav": "away"
 },
 "pinnMove": null,
 "league": "Portuguese Primeira Liga",
 "kickoff": "2026-11-30T20:15:00Z",
 "verdict": "konsens",
-"totVol": 2656
+"totVol": 2699
 },
 "36356852": {
 "moneySide": "away",
@@ -546,7 +542,7 @@
 "league": "Spanish Segunda Division",
 "kickoff": "2026-11-30T19:30:00Z",
 "verdict": "uneinig",
-"totVol": 451
+"totVol": 467
 },
 "36360043": {
 "moneySide": "away",
@@ -557,7 +553,7 @@
 "league": "Israeli Premier League",
 "kickoff": "2026-11-30T18:00:00Z",
 "verdict": "no_anchor",
-"totVol": 456,
+"totVol": 467,
 "ankerGrund": {
 "spiel": "Maccabi Netanya v Hapoel Be'er Sheva",
 "grund": "kein_kandidat",
@@ -670,7 +666,7 @@
 "league": "Indonesian Championship",
 "kickoff": "2026-11-30T08:30:00Z",
 "verdict": "no_anchor",
-"totVol": 80,
+"totVol": 88,
 "ankerGrund": {
 "spiel": "Persiku Kudus v Psms Medan",
 "grund": "kein_kandidat"
@@ -752,6 +748,22 @@
 "grund": "kein_kandidat"
 }
 },
+"36380222": {
+"moneySide": "home",
+"moneyName": "Bekasi City",
+"poly": null,
+"pinn": null,
+"pinnMove": null,
+"league": "Indonesian Championship",
+"kickoff": "2026-11-30T12:00:00Z",
+"verdict": "no_anchor",
+"totVol": 2,
+"ankerGrund": {
+"spiel": "Bekasi City v Semen Padang",
+"grund": "kein_kandidat",
+"naechster": "Coventry City v Ipswich Town"
+}
+},
 "36380041": {
 "moneySide": "home",
 "moneyName": "Persinga Ngawi",
@@ -783,9 +795,9 @@
 "naechster": "Manchester City v Leeds United"
 }
 },
-"36380206": {
+"36380193": {
 "moneySide": "home",
-"moneyName": "Persinab Nabire",
+"moneyName": "Persipani Paniai",
 "poly": null,
 "pinn": null,
 "pinnMove": null,
@@ -794,9 +806,8 @@
 "verdict": "no_anchor",
 "totVol": 1,
 "ankerGrund": {
-"spiel": "Persinab Nabire v Persikutim United",
-"grund": "kein_kandidat",
-"naechster": "Manchester City v Leeds United"
+"spiel": "Persipani Paniai v Persipal FC",
+"grund": "kein_kandidat"
 }
 },
 "36380048": {
@@ -814,9 +825,9 @@
 "grund": "kein_kandidat"
 }
 },
-"36380193": {
+"36380206": {
 "moneySide": "home",
-"moneyName": "Persipani Paniai",
+"moneyName": "Persinab Nabire",
 "poly": null,
 "pinn": null,
 "pinnMove": null,
@@ -825,8 +836,9 @@
 "verdict": "no_anchor",
 "totVol": 1,
 "ankerGrund": {
-"spiel": "Persipani Paniai v Persipal FC",
-"grund": "kein_kandidat"
+"spiel": "Persinab Nabire v Persikutim United",
+"grund": "kein_kandidat",
+"naechster": "Manchester City v Leeds United"
 }
 },
 "36380208": {
@@ -859,18 +871,18 @@
 "grund": "kein_kandidat"
 }
 },
-"36380217": {
+"36380219": {
 "moneySide": "home",
-"moneyName": "Sreenidhi FC",
+"moneyName": "Police FC",
 "poly": null,
 "pinn": null,
 "pinnMove": null,
-"league": "Indian I-League",
+"league": "Kenyan Premier League",
 "kickoff": "2026-11-30T10:30:00Z",
 "verdict": "no_anchor",
 "totVol": 1,
 "ankerGrund": {
-"spiel": "Sreenidhi FC v Gokulam FC",
+"spiel": "Police FC v Muranga Seal",
 "grund": "kein_kandidat"
 }
 },
@@ -889,35 +901,19 @@
 "grund": "kein_kandidat"
 }
 },
-"36380219": {
+"36380217": {
 "moneySide": "home",
-"moneyName": "Police FC",
+"moneyName": "Sreenidhi FC",
 "poly": null,
 "pinn": null,
 "pinnMove": null,
-"league": "Kenyan Premier League",
+"league": "Indian I-League",
 "kickoff": "2026-11-30T10:30:00Z",
 "verdict": "no_anchor",
 "totVol": 1,
 "ankerGrund": {
-"spiel": "Police FC v Muranga Seal",
+"spiel": "Sreenidhi FC v Gokulam FC",
 "grund": "kein_kandidat"
-}
-},
-"36380222": {
-"moneySide": "home",
-"moneyName": "Bekasi City",
-"poly": null,
-"pinn": null,
-"pinnMove": null,
-"league": "Indonesian Championship",
-"kickoff": "2026-11-30T12:00:00Z",
-"verdict": "no_anchor",
-"totVol": 2,
-"ankerGrund": {
-"spiel": "Bekasi City v Semen Padang",
-"grund": "kein_kandidat",
-"naechster": "Coventry City v Ipswich Town"
 }
 },
 "36379240": {
