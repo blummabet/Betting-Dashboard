@@ -2,8 +2,8 @@
   "_meta": {
     "description": "Append-only Lern-Gedächtnis: je aufgelöster Card-Pick ein Snapshot der gefeuerten Signale + Outcome. Quelle für update_signal_weights.py (Bayesian-Loop). Dedup nach matchKey|market.",
     "version": "1.0",
-    "updated_at": "2026-11-29T16:45:30Z",
-    "total_records": 403,
+    "updated_at": "2026-11-30T00:09:23Z",
+    "total_records": 413,
     "oddsBackfilled": "2026-09-06 — Quote/entryOdd aus den Pick-Dateien nachgetragen; der Ledger trug sie nie (0 von 318)."
   },
   "records": [
@@ -628,7 +628,7 @@
           "score": 0.66
         }
       ],
-      "resolvedAt": "2026-11-29T16:45:30Z",
+      "resolvedAt": "2026-11-30T00:09:23Z",
       "source": "steam",
       "convictionScore": 6,
       "lateEntry": true,
@@ -1046,6 +1046,55 @@
       "entryBook": "soft",
       "processVerdict": "JUSTIFIED",
       "clvBasis": "roh"
+    },
+    {
+      "key": "ENG-12-42-50|Heimsieg",
+      "matchKey": "ENG-12-42-50",
+      "market": "Heimsieg",
+      "result": "LOSS",
+      "signals": [
+        {
+          "name": "injury",
+          "score": -2.6
+        },
+        {
+          "name": "lineup_signal",
+          "score": 1.82
+        },
+        {
+          "name": "chance_creation",
+          "score": 1.37
+        },
+        {
+          "name": "form_rating",
+          "score": 1.67
+        },
+        {
+          "name": "topscorer_momentum",
+          "score": -0.73
+        },
+        {
+          "name": "transfer_shift",
+          "score": 0.48
+        },
+        {
+          "name": "opener_move",
+          "score": 0.67
+        }
+      ],
+      "resolvedAt": "2026-11-30T00:09:14Z",
+      "source": "steam",
+      "convictionScore": 6,
+      "lateEntry": true,
+      "engineVersion": "v1",
+      "clvPP": -4.95,
+      "clvResolved": true,
+      "odds": 1.95,
+      "entryOdd": 1.95,
+      "entryBook": "soft",
+      "processVerdict": "UNLUCKY",
+      "clvFairPP": -2.37,
+      "clvBasis": "fair"
     },
     {
       "key": "ENG-12-45-40|Auswärtssieg",
@@ -6094,6 +6143,116 @@
       "clvBasis": "fair"
     },
     {
+      "key": "ESP-14-544-529|AH Auswärts −1.5",
+      "matchKey": "ESP-14-544-529",
+      "market": "AH Auswärts −1.5",
+      "result": "WIN",
+      "signals": [
+        {
+          "name": "form_trend",
+          "score": 6.0
+        },
+        {
+          "name": "h2h_pattern",
+          "score": 1.2
+        },
+        {
+          "name": "xg_strength",
+          "score": 3.68
+        },
+        {
+          "name": "chance_creation",
+          "score": 4.3
+        },
+        {
+          "name": "form_rating",
+          "score": 4.43
+        },
+        {
+          "name": "topscorer_momentum",
+          "score": 0.34
+        },
+        {
+          "name": "move_following",
+          "score": 2.0
+        },
+        {
+          "name": "venue_form",
+          "score": 1.17
+        },
+        {
+          "name": "betfair_money",
+          "score": 2.28
+        }
+      ],
+      "resolvedAt": "2026-11-30T00:09:14Z",
+      "source": "steam",
+      "convictionScore": 5,
+      "lateEntry": true,
+      "engineVersion": "v1",
+      "clvPP": 0.0,
+      "clvResolved": false,
+      "odds": 1.72,
+      "entryOdd": 1.72,
+      "entryBook": "pini",
+      "processVerdict": "JUSTIFIED"
+    },
+    {
+      "key": "ESP-14-544-529|AH Auswärts −1.75",
+      "matchKey": "ESP-14-544-529",
+      "market": "AH Auswärts −1.75",
+      "result": "WIN",
+      "signals": [
+        {
+          "name": "form_trend",
+          "score": 6.0
+        },
+        {
+          "name": "h2h_pattern",
+          "score": 1.2
+        },
+        {
+          "name": "xg_strength",
+          "score": 3.68
+        },
+        {
+          "name": "chance_creation",
+          "score": 4.3
+        },
+        {
+          "name": "form_rating",
+          "score": 4.43
+        },
+        {
+          "name": "topscorer_momentum",
+          "score": 0.34
+        },
+        {
+          "name": "move_following",
+          "score": 2.0
+        },
+        {
+          "name": "venue_form",
+          "score": 1.17
+        },
+        {
+          "name": "betfair_money",
+          "score": 2.28
+        }
+      ],
+      "resolvedAt": "2026-11-30T00:09:14Z",
+      "source": "steam",
+      "convictionScore": 4,
+      "lateEntry": false,
+      "engineVersion": "v1",
+      "clvPP": 0.0,
+      "clvResolved": false,
+      "odds": 1.84,
+      "entryOdd": 1.84,
+      "entryBook": "pini",
+      "processVerdict": "LUCKY"
+    },
+    {
       "key": "ESP-14-797-530|Auswärtssieg",
       "matchKey": "ESP-14-797-530",
       "market": "Auswärtssieg",
@@ -10285,6 +10444,29 @@
       "clvBasis": "fair"
     },
     {
+      "key": "FRA-12-80-91|Beide Teams treffen — Ja",
+      "matchKey": "FRA-12-80-91",
+      "market": "Beide Teams treffen — Ja",
+      "result": "WIN",
+      "signals": [
+        {
+          "name": "xg_strength",
+          "score": 1.32
+        }
+      ],
+      "resolvedAt": "2026-11-30T00:09:14Z",
+      "source": "steam",
+      "convictionScore": 4,
+      "lateEntry": true,
+      "engineVersion": "v1",
+      "clvPP": 0.0,
+      "clvResolved": false,
+      "odds": 1.61,
+      "entryOdd": 1.61,
+      "entryBook": "soft",
+      "processVerdict": "JUSTIFIED"
+    },
+    {
       "key": "FRA-12-84-110|Unter 3.5 Tore",
       "matchKey": "FRA-12-84-110",
       "market": "Unter 3.5 Tore",
@@ -10334,6 +10516,46 @@
       "entryOdd": 1.45,
       "entryBook": "soft",
       "processVerdict": "UNLUCKY"
+    },
+    {
+      "key": "FRA-12-96-94|Doppelte Chance — 1X",
+      "matchKey": "FRA-12-96-94",
+      "market": "Doppelte Chance — 1X",
+      "result": "WIN",
+      "signals": [
+        {
+          "name": "injury",
+          "score": 4.5
+        },
+        {
+          "name": "lineup_signal",
+          "score": -3.74
+        },
+        {
+          "name": "chance_creation",
+          "score": -2.62
+        },
+        {
+          "name": "move_following",
+          "score": 2.0
+        },
+        {
+          "name": "betfair_money",
+          "score": 4.0
+        }
+      ],
+      "resolvedAt": "2026-11-30T00:09:14Z",
+      "source": "steam",
+      "convictionScore": 5,
+      "lateEntry": true,
+      "engineVersion": "v1",
+      "clvPP": -0.8,
+      "clvResolved": true,
+      "odds": 1.42,
+      "entryOdd": 1.42,
+      "entryBook": "soft",
+      "processVerdict": "JUSTIFIED",
+      "clvBasis": "roh"
     },
     {
       "key": "FRA-3-110-95|Doppelte Chance — 1X",
@@ -13483,6 +13705,66 @@
       "clvBasis": "roh"
     },
     {
+      "key": "GER-11-167-170|Doppelte Chance — X2",
+      "matchKey": "GER-11-167-170",
+      "market": "Doppelte Chance — X2",
+      "result": "WIN",
+      "signals": [
+        {
+          "name": "xg_strength",
+          "score": 1.35
+        },
+        {
+          "name": "lineup_signal",
+          "score": 1.59
+        },
+        {
+          "name": "chance_creation",
+          "score": 2.74
+        },
+        {
+          "name": "form_rating",
+          "score": 1.38
+        },
+        {
+          "name": "topscorer_momentum",
+          "score": 1.2
+        },
+        {
+          "name": "transfer_shift",
+          "score": -0.48
+        },
+        {
+          "name": "streak_momentum",
+          "score": -0.06
+        },
+        {
+          "name": "move_following",
+          "score": 1.2
+        },
+        {
+          "name": "venue_form",
+          "score": -1.0
+        },
+        {
+          "name": "betfair_money",
+          "score": -2.36
+        }
+      ],
+      "resolvedAt": "2026-11-30T00:09:14Z",
+      "source": "steam",
+      "convictionScore": 5,
+      "lateEntry": false,
+      "engineVersion": "v1",
+      "clvPP": 0.56,
+      "clvResolved": true,
+      "odds": 2.12,
+      "entryOdd": 2.12,
+      "entryBook": "soft",
+      "processVerdict": "JUSTIFIED",
+      "clvBasis": "roh"
+    },
+    {
       "key": "GER-11-172-169|Doppelte Chance — X2",
       "matchKey": "GER-11-172-169",
       "market": "Doppelte Chance — X2",
@@ -16597,6 +16879,54 @@
       "clvBasis": "roh"
     },
     {
+      "key": "ITA-13-497-1579|AH Heim −1.75",
+      "matchKey": "ITA-13-497-1579",
+      "market": "AH Heim −1.75",
+      "result": "WIN",
+      "signals": [
+        {
+          "name": "injury",
+          "score": 2.6
+        },
+        {
+          "name": "form_trend",
+          "score": 4.5
+        },
+        {
+          "name": "h2h_pattern",
+          "score": 1.33
+        },
+        {
+          "name": "xg_strength",
+          "score": 2.45
+        },
+        {
+          "name": "chance_creation",
+          "score": 2.68
+        },
+        {
+          "name": "form_rating",
+          "score": 1.93
+        },
+        {
+          "name": "venue_form",
+          "score": 1.21
+        }
+      ],
+      "resolvedAt": "2026-11-30T00:09:14Z",
+      "source": "steam",
+      "convictionScore": 4,
+      "lateEntry": false,
+      "engineVersion": "v1",
+      "clvPP": -3.75,
+      "clvResolved": true,
+      "odds": 1.83,
+      "entryOdd": 1.83,
+      "entryBook": "pini",
+      "processVerdict": "JUSTIFIED",
+      "clvBasis": "roh"
+    },
+    {
       "key": "ITA-13-503-487|Auswärtssieg",
       "matchKey": "ITA-13-503-487",
       "market": "Auswärtssieg",
@@ -16762,6 +17092,171 @@
       "clvResolved": false,
       "odds": 1.75,
       "entryOdd": 1.75,
+      "entryBook": "soft",
+      "processVerdict": "JUSTIFIED"
+    },
+    {
+      "key": "ITA-13-895-496|Heimsieg",
+      "matchKey": "ITA-13-895-496",
+      "market": "Heimsieg",
+      "result": "WIN",
+      "signals": [
+        {
+          "name": "lead_lag_bias",
+          "score": 2.29
+        },
+        {
+          "name": "form_trend",
+          "score": 1.9
+        },
+        {
+          "name": "xg_strength",
+          "score": 1.43
+        },
+        {
+          "name": "lineup_signal",
+          "score": -1.18
+        },
+        {
+          "name": "form_rating",
+          "score": 1.4
+        },
+        {
+          "name": "topscorer_momentum",
+          "score": 0.71
+        },
+        {
+          "name": "transfer_shift",
+          "score": -0.72
+        },
+        {
+          "name": "streak_momentum",
+          "score": 0.09
+        },
+        {
+          "name": "move_following",
+          "score": 2.0
+        },
+        {
+          "name": "venue_form",
+          "score": 2.0
+        },
+        {
+          "name": "betfair_money",
+          "score": 3.27
+        }
+      ],
+      "resolvedAt": "2026-11-30T00:09:14Z",
+      "source": "steam",
+      "convictionScore": 6,
+      "lateEntry": true,
+      "engineVersion": "v1",
+      "clvPP": -2.16,
+      "clvResolved": true,
+      "odds": 1.92,
+      "entryOdd": 1.92,
+      "entryBook": "soft",
+      "processVerdict": "JUSTIFIED",
+      "clvFairPP": -0.09,
+      "clvBasis": "fair"
+    },
+    {
+      "key": "ITA-13-895-496|Unter 2.5 Tore",
+      "matchKey": "ITA-13-895-496",
+      "market": "Unter 2.5 Tore",
+      "result": "LOSS",
+      "signals": [
+        {
+          "name": "injury",
+          "score": 10.0
+        },
+        {
+          "name": "form_trend",
+          "score": -3.07
+        },
+        {
+          "name": "lineup_signal",
+          "score": 2.12
+        },
+        {
+          "name": "chance_creation",
+          "score": -3.96
+        },
+        {
+          "name": "transfer_shift",
+          "score": 0.36
+        },
+        {
+          "name": "streak_momentum",
+          "score": 0.08
+        },
+        {
+          "name": "betfair_money",
+          "score": 2.88
+        }
+      ],
+      "resolvedAt": "2026-11-30T00:09:14Z",
+      "source": "steam",
+      "convictionScore": 4,
+      "lateEntry": true,
+      "engineVersion": "v1",
+      "clvPP": -3.05,
+      "clvResolved": true,
+      "odds": 2.02,
+      "entryOdd": 2.02,
+      "entryBook": "soft",
+      "processVerdict": "UNLUCKY",
+      "clvFairPP": 0.23,
+      "clvBasis": "fair"
+    },
+    {
+      "key": "ITA-13-895-496|Unter 3.5 Tore",
+      "matchKey": "ITA-13-895-496",
+      "market": "Unter 3.5 Tore",
+      "result": "WIN",
+      "signals": [
+        {
+          "name": "injury",
+          "score": 10.0
+        },
+        {
+          "name": "h2h_pattern",
+          "score": 2.0
+        },
+        {
+          "name": "xg_strength",
+          "score": 2.4
+        },
+        {
+          "name": "lineup_signal",
+          "score": 2.12
+        },
+        {
+          "name": "chance_creation",
+          "score": -3.96
+        },
+        {
+          "name": "transfer_shift",
+          "score": 0.36
+        },
+        {
+          "name": "streak_momentum",
+          "score": 0.08
+        },
+        {
+          "name": "betfair_money",
+          "score": 1.55
+        }
+      ],
+      "resolvedAt": "2026-11-30T00:09:14Z",
+      "source": "steam",
+      "convictionScore": 6,
+      "lateEntry": true,
+      "engineVersion": "v1",
+      "clvPP": 0.0,
+      "clvResolved": false,
+      "odds": 1.4,
+      "entryOdd": 1.4,
       "entryBook": "soft",
       "processVerdict": "JUSTIFIED"
     },
@@ -18882,7 +19377,7 @@
           "score": 2.05
         }
       ],
-      "resolvedAt": "2026-11-29T16:45:30Z",
+      "resolvedAt": "2026-11-30T00:09:23Z",
       "source": "steam",
       "convictionScore": 5,
       "lateEntry": true,
