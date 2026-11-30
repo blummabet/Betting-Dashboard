@@ -1,14 +1,14 @@
 {
   "slug": "liga-aufstellungen",
   "workflow": "📋 Liga Aufstellungen (T-1h)",
-  "updatedAt": "2026-11-30T19:52:44.091853+00:00",
+  "updatedAt": "2026-11-30T22:23:45.981361+00:00",
   "ok": true,
   "kadenz": {
     "nLaeufe": 20,
-    "spanneH": 25.8,
-    "proTag": 17.7,
+    "spanneH": 28.1,
+    "proTag": 16.2,
     "lueckeMinMin": 14.7,
-    "lueckeMedianMin": 15.1,
+    "lueckeMedianMin": 15.2,
     "lueckeMaxMin": 1020.8,
     "sollProTag": null,
     "liefergradPct": null,
@@ -16,14 +16,29 @@
     "fensterUrteil": null
   },
   "erzeugung": {
-    "erzeugt": 66,
-    "gelaufen": 66,
+    "erzeugt": 67,
+    "gelaufen": 67,
     "verdraengt": 0,
-    "spanneH": 703.0,
-    "erzeugtProTag": 2.3,
-    "widerspruch": "erzeugtProTag 2.3 gegen eine gemessene Kadenz von 17.7/Tag (Faktor 7.7) — die Kadenz ist gegen betfair und poly-global auf ein Prozent geprueft, diese Zahl nicht. NICHT als Beleg verwenden."
+    "spanneH": 726.0,
+    "erzeugtProTag": 2.2,
+    "widerspruch": "erzeugtProTag 2.2 gegen eine gemessene Kadenz von 16.2/Tag (Faktor 7.4) — die Kadenz ist gegen betfair und poly-global auf ein Prozent geprueft, diese Zahl nicht. NICHT als Beleg verwenden."
   },
   "runs": [
+    {
+      "ts": "2026-11-30T22:23:45.981361+00:00",
+      "workflow": "📋 Liga Aufstellungen (T-1h)",
+      "runId": "46526541590",
+      "runUrl": "https://github.com/blummabet/Betting-Dashboard/actions/runs/46526541590",
+      "nSteps": 13,
+      "apiError": null,
+      "ok": true,
+      "failures": [],
+      "createdAt": "2026-11-30T22:23:10Z",
+      "startedAt": "2026-11-30T22:23:10Z",
+      "wartetS": 0.0,
+      "laeuftSeitS": 36.0,
+      "event": "schedule"
+    },
     {
       "ts": "2026-11-30T19:52:44.091853+00:00",
       "workflow": "📋 Liga Aufstellungen (T-1h)",
@@ -307,21 +322,6 @@
       "startedAt": "2026-11-29T18:18:53Z",
       "wartetS": 0.0,
       "laeuftSeitS": 34.3,
-      "event": "workflow_dispatch"
-    },
-    {
-      "ts": "2026-11-29T18:04:37.330087+00:00",
-      "workflow": "📋 Liga Aufstellungen (T-1h)",
-      "runId": "46293081163",
-      "runUrl": "https://github.com/blummabet/Betting-Dashboard/actions/runs/46293081163",
-      "nSteps": 13,
-      "apiError": null,
-      "ok": true,
-      "failures": [],
-      "createdAt": "2026-11-29T18:03:56Z",
-      "startedAt": "2026-11-29T18:03:56Z",
-      "wartetS": 0.0,
-      "laeuftSeitS": 41.3,
       "event": "workflow_dispatch"
     }
   ]
