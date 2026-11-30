@@ -38,7 +38,7 @@
       "failures": [],
       "nFail": 0,
       "ok": true,
-      "hinweis": "Fall liegt aktuell vor: 🔒 Fade-Unter · Ganzspiel-Torlinie, ABWÄGEN · gepusht, 🔒 Bücher-Score ≥7 von 10 nehmen die ROI-Huerde und scheitern an CLV — der Satz auf Ebene 1 muss das sagen"
+      "hinweis": "Fall liegt aktuell vor: 🔒 Fade-Unter · Ganzspiel-Torlinie, ABWÄGEN · gepusht, Konjunktion · gehalten (Haltepreis) nehmen die ROI-Huerde und scheitern an CLV — der Satz auf Ebene 1 muss das sagen"
     },
     {
       "label": "Poly-Kachel gibt sich nicht als Kanal-Bilanz aus",
@@ -106,12 +106,10 @@
     },
     {
       "label": "Money Map meldet ihre Luecken",
-      "severity": "error",
-      "failures": [
-        "Deportivo v Barcelona: Money Map ohne Poly, aber ein Poly-Markt mit BEIDEN Teams existiert — stille Luecke, nicht Abwesenheit"
-      ],
-      "nFail": 1,
-      "ok": false,
+      "severity": "warn",
+      "failures": [],
+      "nFail": 0,
+      "ok": true,
       "hinweis": ""
     },
     {
@@ -173,41 +171,41 @@
       "failures": [],
       "nFail": 0,
       "ok": true,
-      "hinweis": "65 Picks im Fenster, 18 % ohne Preis-Signal."
+      "hinweis": "64 Picks im Fenster, 20 % ohne Preis-Signal."
     },
     {
       "label": "Stumme Signale: wer hat nie gefeuert?",
       "severity": "warn",
       "failures": [
-        "polymarket_sharp: 0 Feuerungen in 575 abgerechneten Picks — entweder ohne Zustaendigkeit in diesem Datensatz oder stumm defekt (wie polymarket_sharp bis 06.09.)",
+        "polymarket_sharp: 0 Feuerungen in 585 abgerechneten Picks — entweder ohne Zustaendigkeit in diesem Datensatz oder stumm defekt (wie polymarket_sharp bis 06.09.)",
         "betfair_coherence: stumm, aber erklaert — 07.09.2026 gemessen: seit der Fit-Schranke (MAX_RMSE 0,02 + Leave-one-out, 06.09.) feuert es fast nie — richtigerweise. Ueber 633 Sprossen aus 150 Spielen blieben 8 echte Kanten >= 4 pp, alle in duennen Ligen (Kasachstan, Litauen, Norwegen 2, Estland), keine einzige in den Top 5. Die Betfair-Tormarkt-Leiter ist auf unserer Aufloesung arbitragefrei.",
         "game_state_openness: stumm, aber erklaert — 07.09.2026 gemessen: braucht asymmetrische Verzweiflung spaet in der Saison. Aktuell Spieltag 3-4 von 34-38, also 34 Runden offen — der Tabellendruck ist per Konstruktion nahe null. Vor dem Winter ist Stille hier der richtige Zustand."
       ],
       "nFail": 3,
       "ok": false,
-      "hinweis": "9 von 33 Signalen schweigen ueber 575 Picks — davon 6 bewusst abgeschaltet (altitude_signal, incentive_signal, pressure_index, steam_lag, travel_burden, weather_signal), 3 an und trotzdem stumm."
+      "hinweis": "9 von 33 Signalen schweigen ueber 585 Picks — davon 6 bewusst abgeschaltet (altitude_signal, incentive_signal, pressure_index, steam_lag, travel_burden, weather_signal), 3 an und trotzdem stumm."
     },
     {
       "label": "Signal-Bilanz: schadet ein Signal belegt?",
       "severity": "warn",
       "failures": [
-        "apif_predictions schadet belegt: Ausgang -0.048 schlechter als ohne (OG -0.003, n=64/337) — abwerten oder nur noch beobachten",
-        "injury schadet belegt: Ausgang -0.046 schlechter als ohne (OG -0.013, n=209/192) — abwerten oder nur noch beobachten",
-        "opener_move schadet belegt: CLV -0.84 pp schlechter als ohne dieses Signal (OG -0.32, n=98/221) — abwerten oder nur noch beobachten"
+        "apif_predictions schadet belegt: Ausgang -0.054 schlechter als ohne (OG -0.010, n=64/347) — abwerten oder nur noch beobachten",
+        "injury schadet belegt: Ausgang -0.046 schlechter als ohne (OG -0.014, n=214/197) — abwerten oder nur noch beobachten",
+        "opener_move schadet belegt: CLV -0.84 pp schlechter als ohne dieses Signal (OG -0.33, n=99/226) — abwerten oder nur noch beobachten"
       ],
       "nFail": 3,
       "ok": false,
-      "hinweis": "11 Signale belegt beitragend, 3 belegt schaedlich. ~30 Signale gleichzeitig geprueft — 1-2 falsche Treffer sind zu erwarten. Nur was ueber mehrere Wochen haelt, ist ein Befund."
+      "hinweis": "12 Signale belegt beitragend, 3 belegt schaedlich. ~30 Signale gleichzeitig geprueft — 1-2 falsche Treffer sind zu erwarten. Nur was ueber mehrere Wochen haelt, ist ein Befund."
     },
     {
       "label": "Fade-Unter: haelt die Kontrollgruppe?",
       "severity": "error",
       "failures": [
-        "Match Odds H: der Fade gewinnt hier BELEGT (+8.9 %, UG +4.7 %, Geldseite +1.1 pp) — die Rechnung misst sich selbst, der Befund traegt nicht"
+        "Match Odds H: der Fade gewinnt hier BELEGT (+9.0 %, UG +4.8 %, Geldseite +1.1 pp) — die Rechnung misst sich selbst, der Befund traegt nicht"
       ],
       "nFail": 1,
       "ok": false,
-      "hinweis": "seit Vorregistrierung n=6791 (UG +45.6 %) · Rueckblick n=0, nicht Teil des Urteils."
+      "hinweis": "seit Vorregistrierung n=6791 (UG +46.2 %) · Rueckblick n=0, nicht Teil des Urteils."
     },
     {
       "label": "CLV-Urteil passt zur CLV-Zahl",
@@ -258,8 +256,8 @@
       "label": "Positionswert ist frisch",
       "severity": "warn",
       "failures": [
-        "liga_poly_balance.json: Positionswert $14.81 stammt aus einem Lauf vor 858 h — die Datei selbst ist 858 h alt — der Produzent laeuft nicht, das ist kein API-Problem",
-        "mls_poly_balance.json: Positionswert $0.00 stammt aus einem Lauf vor 848 h — die Datei selbst ist 848 h alt — der Produzent laeuft nicht, das ist kein API-Problem"
+        "liga_poly_balance.json: Positionswert $14.81 stammt aus einem Lauf vor 866 h — die Datei selbst ist 866 h alt — der Produzent laeuft nicht, das ist kein API-Problem",
+        "mls_poly_balance.json: Positionswert $0.00 stammt aus einem Lauf vor 856 h — die Datei selbst ist 856 h alt — der Produzent laeuft nicht, das ist kein API-Problem"
       ],
       "nFail": 2,
       "ok": false,
@@ -281,7 +279,7 @@
       "failures": [],
       "nFail": 0,
       "ok": true,
-      "hinweis": "1802 Zeilen · 1777 abgerechnet · 11 offen"
+      "hinweis": "1820 Zeilen · 1802 abgerechnet · 4 offen"
     },
     {
       "label": "Artefakte sind lesbar",
@@ -337,13 +335,13 @@
       "label": "Serien-Buch zeigt beide Buecher",
       "severity": "warn",
       "failures": [
-        "die beiden Serien-Buecher sind 7.6 h auseinander (Liga 1144.0 h, MLS 1151.6 h) — ein gemeinsamer Stempel unterschlaegt den aelteren"
+        "die beiden Serien-Buecher sind 7.6 h auseinander (Liga 1151.4 h, MLS 1159.0 h) — ein gemeinsamer Stempel unterschlaegt den aelteren"
       ],
       "nFail": 1,
       "ok": false,
       "hinweis": "Liga n=95 · MLS n=82 · Urteil beide 'Erwartung zu duenn'"
     }
   ],
-  "nFail": 12,
-  "generatedAt": "2026-11-29T16:45:33.315956+00:00"
+  "nFail": 11,
+  "generatedAt": "2026-11-30T00:09:25.799788+00:00"
 }
