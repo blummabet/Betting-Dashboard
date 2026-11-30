@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T01:20:46.265030+00:00",
+ "generatedAt": "2026-11-30T01:35:14.785225+00:00",
  "engine": "2026-09-01",
  "engineGefiltert": true,
  "regeln": {
@@ -29,9 +29,9 @@
    "noetigNClv": null,
    "noetigGrund": null,
    "entfernung": {
-    "median": 250,
-    "lo": 202,
-    "hi": 318,
+    "median": 251,
+    "lo": 203,
+    "hi": 319,
     "nieAnteil": 0.0,
     "schaetzbar": true
    },
@@ -82,7 +82,7 @@
     "nieAnteil": 0.01,
     "schaetzbar": false
    },
-   "alterTage": 0.0,
+   "alterTage": 0.1,
    "art": "push_filter",
    "quelle": "pick_push_ledger.py",
    "seitFreigabe": {
@@ -129,53 +129,6 @@
     "nNeu": 308,
     "roiNeu": 0.0561
    }
-  },
-  {
-   "schublade": "🔒 Bücher-Score ≥7 von 10",
-   "strom": "betfair",
-   "n": 49,
-   "status": "freigegeben",
-   "grund": "ROI belegt (Untergrenze +0.2 %) — für diese Schublade wird gar kein CLV erhoben. Unbekannt ist kein Nein, aber auch kein Ja.",
-   "roi": 0.1543,
-   "pl": 7.56,
-   "roiLb": 0.0025,
-   "clv": null,
-   "clvLb": null,
-   "clvUrteil": "nicht erhoben",
-   "clvOg": null,
-   "fehltN": 0,
-   "noetigNRoi": 48,
-   "noetigNClv": null,
-   "noetigGrund": null,
-   "entfernung": {
-    "median": 40,
-    "lo": 9,
-    "hi": 917,
-    "nieAnteil": 0.055,
-    "schaetzbar": false
-   },
-   "alterTage": 7.1,
-   "art": "vorangemeldet",
-   "angemeldet": "2026-09-01T20:41:52.601081+00:00",
-   "zielN": 40,
-   "warum": "Lucas' These: wenn Betfair, Polymarket und Pinnacle sich EINIG sind, ist das eine gute Wette. Gestuetzt durch die Messung „mehr Buecher traegt (+11,5%), mehr Signale aus einem Buch nicht (-1,1%)\" — aber nie am Score selbst geprueft, den es vorher nicht gab. Verlangt volle 10 moegliche Punkte: eine 7 aus 7 ist eine andere Aussage als eine 7 aus 10 und darf den Test nicht verwaessern.",
-   "quelle": "punkte_ledger.json (killer.punkte_bilanz)",
-   "nDavor": 0,
-   "rueckblick": {
-    "n": 0,
-    "roi": null,
-    "roiLb": null,
-    "clv": null,
-    "hinweis": "Anlass der Anmeldung — NICHT Teil des Urteils (rueckwaerts geschnitten)"
-   },
-   "seitFreigabe": {
-    "ab": "2026-11-22T18:15:44.651106+00:00",
-    "nBei": 100,
-    "roiBei": 0.1329,
-    "rausgefallen": 1,
-    "nNeu": -51,
-    "roiNeu": null
-   }
   }
  ],
  "kandidaten": [
@@ -184,7 +137,7 @@
    "strom": "betfair",
    "n": 41,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +37.2 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +37.2 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.661,
    "pl": 27.1,
    "roiLb": 0.3719,
@@ -203,7 +156,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 60,
@@ -218,7 +171,7 @@
    "strom": "betfair",
    "n": 44,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +30.3 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +30.3 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.5139,
    "pl": 22.61,
    "roiLb": 0.3028,
@@ -237,7 +190,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 72,
@@ -252,7 +205,7 @@
    "strom": "betfair",
    "n": 44,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +17.2 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +17.2 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.4116,
    "pl": 18.11,
    "roiLb": 0.1721,
@@ -271,7 +224,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 82,
@@ -286,7 +239,7 @@
    "strom": "betfair",
    "n": 34,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +16.1 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +16.1 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.47,
    "pl": 15.98,
    "roiLb": 0.1609,
@@ -305,7 +258,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 60,
@@ -320,7 +273,7 @@
    "strom": "betfair",
    "n": 39,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +13.5 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +13.5 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.3697,
    "pl": 14.42,
    "roiLb": 0.1354,
@@ -339,7 +292,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 63,
@@ -354,7 +307,7 @@
    "strom": "betfair",
    "n": 33,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +13.4 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +13.4 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.8273,
    "pl": 27.3,
    "roiLb": 0.1339,
@@ -373,7 +326,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 64,
@@ -388,7 +341,7 @@
    "strom": "betfair",
    "n": 57,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +10.3 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +10.3 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.2904,
    "pl": 16.55,
    "roiLb": 0.1034,
@@ -407,7 +360,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 78,
@@ -422,7 +375,7 @@
    "strom": "betfair",
    "n": 50,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +7.2 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +7.2 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.2768,
    "pl": 13.84,
    "roiLb": 0.0724,
@@ -441,7 +394,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 61,
@@ -456,7 +409,7 @@
    "strom": "betfair",
    "n": 45,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +6.9 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +6.9 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.3431,
    "pl": 15.44,
    "roiLb": 0.0694,
@@ -475,7 +428,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 61,
@@ -490,7 +443,7 @@
    "strom": "betfair",
    "n": 38,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +5.9 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +5.9 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.3447,
    "pl": 13.1,
    "roiLb": 0.0588,
@@ -509,7 +462,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 76,
@@ -524,7 +477,7 @@
    "strom": "betfair",
    "n": 80,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +5.3 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +5.3 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.2826,
    "pl": 22.61,
    "roiLb": 0.0526,
@@ -543,7 +496,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 92,
@@ -558,7 +511,7 @@
    "strom": "betfair",
    "n": 33,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +5.2 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +5.2 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.4797,
    "pl": 15.83,
    "roiLb": 0.0518,
@@ -577,7 +530,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 63,
@@ -592,7 +545,7 @@
    "strom": "betfair",
    "n": 58,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +5.1 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +5.1 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.2522,
    "pl": 14.63,
    "roiLb": 0.051,
@@ -611,7 +564,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 60,
@@ -626,7 +579,7 @@
    "strom": "betfair",
    "n": 36,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +5.1 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +5.1 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.3364,
    "pl": 12.11,
    "roiLb": 0.0508,
@@ -645,7 +598,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 81,
@@ -660,7 +613,7 @@
    "strom": "betfair",
    "n": 40,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +4.8 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +4.8 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.26,
    "pl": 10.4,
    "roiLb": 0.048,
@@ -679,7 +632,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 62,
@@ -694,7 +647,7 @@
    "strom": "betfair",
    "n": 31,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +4.6 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +4.6 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.3271,
    "pl": 10.14,
    "roiLb": 0.0459,
@@ -713,7 +666,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 60,
@@ -728,7 +681,7 @@
    "strom": "betfair",
    "n": 138,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +3.7 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +3.7 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.1793,
    "pl": 24.74,
    "roiLb": 0.0369,
@@ -747,7 +700,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 158,
@@ -762,7 +715,7 @@
    "strom": "betfair",
    "n": 36,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +3.6 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +3.6 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.2653,
    "pl": 9.55,
    "roiLb": 0.0363,
@@ -781,7 +734,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 81,
@@ -796,7 +749,7 @@
    "strom": "betfair",
    "n": 30,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +3.3 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +3.3 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.4257,
    "pl": 12.77,
    "roiLb": 0.0334,
@@ -815,7 +768,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 60,
@@ -830,7 +783,7 @@
    "strom": "betfair",
    "n": 31,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +2.7 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +2.7 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.3026,
    "pl": 9.38,
    "roiLb": 0.0269,
@@ -849,7 +802,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 74,
@@ -864,7 +817,7 @@
    "strom": "betfair",
    "n": 63,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +2.4 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +2.4 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.2213,
    "pl": 13.94,
    "roiLb": 0.0243,
@@ -883,7 +836,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 88,
@@ -898,7 +851,7 @@
    "strom": "betfair",
    "n": 54,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +1.7 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +1.7 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.3135,
    "pl": 16.93,
    "roiLb": 0.0168,
@@ -917,7 +870,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 66,
@@ -932,7 +885,7 @@
    "strom": "betfair",
    "n": 30,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +1.6 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +1.6 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.3907,
    "pl": 11.72,
    "roiLb": 0.0156,
@@ -951,7 +904,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 60,
@@ -966,7 +919,7 @@
    "strom": "betfair",
    "n": 31,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +1.5 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +1.5 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.3881,
    "pl": 12.03,
    "roiLb": 0.0146,
@@ -985,7 +938,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 60,
@@ -998,7 +951,7 @@
  ],
  "ausbeute": {
   "nTests": 464,
-  "nUeber": 28,
+  "nUeber": 27,
   "erwartet": 23.2,
   "schranke": 37.6,
   "ueberschuss": false,
@@ -1029,7 +982,6 @@
    "UEFA Champions League · Match Odds",
    "UEFA Conference League · First Half Goals 0.5",
    "UEFA Youth League · First Half Goals 1.5",
-   "🔒 Bücher-Score ≥7 von 10",
    "🔒 Fade-Unter · Ganzspiel-Torlinie"
   ]
  },
@@ -1053,10 +1005,10 @@
    "gruppen": 7,
    "basis": null,
    "n": 40000,
-   "pl": 248.99,
-   "roi": 0.0062,
+   "pl": 252.67,
+   "roi": 0.0063,
    "clv": null,
-   "belegte": 27
+   "belegte": 26
   }
  ],
  "spiele": [
@@ -1086,17 +1038,6 @@
    "schublade": "Konjunktion · gehalten (Haltepreis)",
    "strom": "betfair",
    "roiLb": 0.0075,
-   "clvUrteil": "nicht erhoben",
-   "aufloesbar": false,
-   "grund": "für diesen Schnitt gibt es keine Liste offener Plays — die Schublade rechnet auf Aggregaten, nicht auf einzelnen Zeilen",
-   "laufend": 0,
-   "n": 0,
-   "plays": []
-  },
-  {
-   "schublade": "🔒 Bücher-Score ≥7 von 10",
-   "strom": "betfair",
-   "roiLb": 0.0025,
    "clvUrteil": "nicht erhoben",
    "aufloesbar": false,
    "grund": "für diesen Schnitt gibt es keine Liste offener Plays — die Schublade rechnet auf Aggregaten, nicht auf einzelnen Zeilen",
@@ -1623,18 +1564,6 @@
    "belegt": false
   },
   {
-   "liga": "Spanish Primera Federación - Group 1",
-   "n": 237,
-   "wins": 128,
-   "hit": 0.5401,
-   "hitLb": 0.4867,
-   "roi": 0.0654,
-   "roiLb": -0.0563,
-   "pl": 15.5,
-   "clv": 0.129,
-   "belegt": false
-  },
-  {
    "liga": "Vietnamese V-League",
    "n": 156,
    "wins": 85,
@@ -1656,6 +1585,18 @@
    "roiLb": -0.0568,
    "pl": 13.92,
    "clv": 0.06,
+   "belegt": false
+  },
+  {
+   "liga": "Spanish Primera Federación - Group 1",
+   "n": 235,
+   "wins": 127,
+   "hit": 0.5404,
+   "hitLb": 0.4868,
+   "roi": 0.0643,
+   "roiLb": -0.0579,
+   "pl": 15.1,
+   "clv": 0.119,
    "belegt": false
   },
   {
@@ -2676,6 +2617,18 @@
    "roiLb": -0.1481,
    "pl": 5.77,
    "clv": -0.565,
+   "belegt": false
+  },
+  {
+   "liga": "Friendlies Women's International",
+   "n": 39,
+   "wins": 24,
+   "hit": 0.6154,
+   "hitLb": 0.4837,
+   "roi": 0.1118,
+   "roiLb": -0.1482,
+   "pl": 4.36,
+   "clv": 0.926,
    "belegt": false
   },
   {
@@ -3735,18 +3688,6 @@
    "belegt": false
   },
   {
-   "liga": "Friendlies Women's International",
-   "n": 32,
-   "wins": 18,
-   "hit": 0.5625,
-   "hitLb": 0.419,
-   "roi": -0.0172,
-   "roiLb": -0.2875,
-   "pl": -0.55,
-   "clv": 0.826,
-   "belegt": false
-  },
-  {
    "liga": "Czech Cup",
    "n": 46,
    "wins": 24,
@@ -4460,9 +4401,9 @@
    "noetigNClv": null,
    "noetigGrund": null,
    "entfernung": {
-    "median": 250,
-    "lo": 202,
-    "hi": 318,
+    "median": 251,
+    "lo": 203,
+    "hi": 319,
     "nieAnteil": 0.0,
     "schaetzbar": true
    },
@@ -4513,7 +4454,7 @@
     "nieAnteil": 0.01,
     "schaetzbar": false
    },
-   "alterTage": 0.0,
+   "alterTage": 0.1,
    "art": "push_filter",
    "quelle": "pick_push_ledger.py",
    "seitFreigabe": {
@@ -4562,58 +4503,11 @@
    }
   },
   {
-   "schublade": "🔒 Bücher-Score ≥7 von 10",
-   "strom": "betfair",
-   "n": 49,
-   "status": "freigegeben",
-   "grund": "ROI belegt (Untergrenze +0.2 %) — für diese Schublade wird gar kein CLV erhoben. Unbekannt ist kein Nein, aber auch kein Ja.",
-   "roi": 0.1543,
-   "pl": 7.56,
-   "roiLb": 0.0025,
-   "clv": null,
-   "clvLb": null,
-   "clvUrteil": "nicht erhoben",
-   "clvOg": null,
-   "fehltN": 0,
-   "noetigNRoi": 48,
-   "noetigNClv": null,
-   "noetigGrund": null,
-   "entfernung": {
-    "median": 40,
-    "lo": 9,
-    "hi": 917,
-    "nieAnteil": 0.055,
-    "schaetzbar": false
-   },
-   "alterTage": 7.1,
-   "art": "vorangemeldet",
-   "angemeldet": "2026-09-01T20:41:52.601081+00:00",
-   "zielN": 40,
-   "warum": "Lucas' These: wenn Betfair, Polymarket und Pinnacle sich EINIG sind, ist das eine gute Wette. Gestuetzt durch die Messung „mehr Buecher traegt (+11,5%), mehr Signale aus einem Buch nicht (-1,1%)\" — aber nie am Score selbst geprueft, den es vorher nicht gab. Verlangt volle 10 moegliche Punkte: eine 7 aus 7 ist eine andere Aussage als eine 7 aus 10 und darf den Test nicht verwaessern.",
-   "quelle": "punkte_ledger.json (killer.punkte_bilanz)",
-   "nDavor": 0,
-   "rueckblick": {
-    "n": 0,
-    "roi": null,
-    "roiLb": null,
-    "clv": null,
-    "hinweis": "Anlass der Anmeldung — NICHT Teil des Urteils (rueckwaerts geschnitten)"
-   },
-   "seitFreigabe": {
-    "ab": "2026-11-22T18:15:44.651106+00:00",
-    "nBei": 100,
-    "roiBei": 0.1329,
-    "rausgefallen": 1,
-    "nNeu": -51,
-    "roiNeu": null
-   }
-  },
-  {
    "schublade": "AFC Champions League Two · Match Odds",
    "strom": "betfair",
    "n": 41,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +37.2 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +37.2 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.661,
    "pl": 27.1,
    "roiLb": 0.3719,
@@ -4632,7 +4526,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 60,
@@ -4647,7 +4541,7 @@
    "strom": "betfair",
    "n": 44,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +30.3 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +30.3 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.5139,
    "pl": 22.61,
    "roiLb": 0.3028,
@@ -4666,7 +4560,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 72,
@@ -4681,7 +4575,7 @@
    "strom": "betfair",
    "n": 44,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +17.2 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +17.2 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.4116,
    "pl": 18.11,
    "roiLb": 0.1721,
@@ -4700,7 +4594,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 82,
@@ -4715,7 +4609,7 @@
    "strom": "betfair",
    "n": 34,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +16.1 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +16.1 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.47,
    "pl": 15.98,
    "roiLb": 0.1609,
@@ -4734,7 +4628,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 60,
@@ -4749,7 +4643,7 @@
    "strom": "betfair",
    "n": 39,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +13.5 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +13.5 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.3697,
    "pl": 14.42,
    "roiLb": 0.1354,
@@ -4768,7 +4662,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 63,
@@ -4783,7 +4677,7 @@
    "strom": "betfair",
    "n": 33,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +13.4 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +13.4 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.8273,
    "pl": 27.3,
    "roiLb": 0.1339,
@@ -4802,7 +4696,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 64,
@@ -4817,7 +4711,7 @@
    "strom": "betfair",
    "n": 57,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +10.3 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +10.3 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.2904,
    "pl": 16.55,
    "roiLb": 0.1034,
@@ -4836,7 +4730,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 78,
@@ -4851,7 +4745,7 @@
    "strom": "betfair",
    "n": 50,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +7.2 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +7.2 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.2768,
    "pl": 13.84,
    "roiLb": 0.0724,
@@ -4870,7 +4764,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 61,
@@ -4885,7 +4779,7 @@
    "strom": "betfair",
    "n": 45,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +6.9 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +6.9 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.3431,
    "pl": 15.44,
    "roiLb": 0.0694,
@@ -4904,7 +4798,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 61,
@@ -4919,7 +4813,7 @@
    "strom": "betfair",
    "n": 38,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +5.9 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +5.9 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.3447,
    "pl": 13.1,
    "roiLb": 0.0588,
@@ -4938,7 +4832,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 76,
@@ -4953,7 +4847,7 @@
    "strom": "betfair",
    "n": 80,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +5.3 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +5.3 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.2826,
    "pl": 22.61,
    "roiLb": 0.0526,
@@ -4972,7 +4866,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 92,
@@ -4987,7 +4881,7 @@
    "strom": "betfair",
    "n": 33,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +5.2 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +5.2 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.4797,
    "pl": 15.83,
    "roiLb": 0.0518,
@@ -5006,7 +4900,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 63,
@@ -5021,7 +4915,7 @@
    "strom": "betfair",
    "n": 58,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +5.1 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +5.1 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.2522,
    "pl": 14.63,
    "roiLb": 0.051,
@@ -5040,7 +4934,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 60,
@@ -5055,7 +4949,7 @@
    "strom": "betfair",
    "n": 36,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +5.1 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +5.1 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.3364,
    "pl": 12.11,
    "roiLb": 0.0508,
@@ -5074,7 +4968,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 81,
@@ -5089,7 +4983,7 @@
    "strom": "betfair",
    "n": 40,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +4.8 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +4.8 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.26,
    "pl": 10.4,
    "roiLb": 0.048,
@@ -5108,7 +5002,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 62,
@@ -5123,7 +5017,7 @@
    "strom": "betfair",
    "n": 31,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +4.6 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +4.6 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.3271,
    "pl": 10.14,
    "roiLb": 0.0459,
@@ -5142,7 +5036,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 60,
@@ -5157,7 +5051,7 @@
    "strom": "betfair",
    "n": 138,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +3.7 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +3.7 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.1793,
    "pl": 24.74,
    "roiLb": 0.0369,
@@ -5176,7 +5070,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 158,
@@ -5191,7 +5085,7 @@
    "strom": "betfair",
    "n": 36,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +3.6 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +3.6 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.2653,
    "pl": 9.55,
    "roiLb": 0.0363,
@@ -5210,7 +5104,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 81,
@@ -5225,7 +5119,7 @@
    "strom": "betfair",
    "n": 30,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +3.3 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +3.3 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.4257,
    "pl": 12.77,
    "roiLb": 0.0334,
@@ -5244,7 +5138,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 60,
@@ -5259,7 +5153,7 @@
    "strom": "betfair",
    "n": 31,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +2.7 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +2.7 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.3026,
    "pl": 9.38,
    "roiLb": 0.0269,
@@ -5278,7 +5172,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 74,
@@ -5293,7 +5187,7 @@
    "strom": "betfair",
    "n": 63,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +2.4 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +2.4 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.2213,
    "pl": 13.94,
    "roiLb": 0.0243,
@@ -5312,7 +5206,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 88,
@@ -5327,7 +5221,7 @@
    "strom": "betfair",
    "n": 54,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +1.7 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +1.7 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.3135,
    "pl": 16.93,
    "roiLb": 0.0168,
@@ -5346,7 +5240,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 66,
@@ -5361,7 +5255,7 @@
    "strom": "betfair",
    "n": 30,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +1.6 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +1.6 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.3907,
    "pl": 11.72,
    "roiLb": 0.0156,
@@ -5380,7 +5274,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 60,
@@ -5395,7 +5289,7 @@
    "strom": "betfair",
    "n": 31,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +1.5 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "grund": "ROI belegt (Untergrenze +1.5 %) — aber von 464 gleichzeitig geprüften Schubladen legt der Zufall allein 23.2 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
    "roi": 0.3881,
    "pl": 12.03,
    "roiLb": 0.0146,
@@ -5414,7 +5308,7 @@
    "mehrfachtest": {
     "nTests": 464,
     "erwartet": 23.2,
-    "nUeber": 28,
+    "nUeber": 27,
     "ueberschuss": false
    },
    "zielN": 60,
@@ -5449,12 +5343,12 @@
   {
    "schublade": "Match Odds",
    "strom": "betfair",
-   "n": 6450,
+   "n": 6449,
    "status": "geprueft",
    "grund": "ROI nicht belegt über null",
-   "roi": 0.0255,
-   "pl": 164.47,
-   "roiLb": -0.001,
+   "roi": 0.0253,
+   "pl": 163.16,
+   "roiLb": -0.0013,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -5474,8 +5368,8 @@
    "n": 6102,
    "status": "geprueft",
    "grund": "ROI nicht belegt über null",
-   "roi": 0.0184,
-   "pl": 112.28,
+   "roi": 0.0185,
+   "pl": 112.89,
    "roiLb": -0.0024,
    "clv": null,
    "clvLb": null,
@@ -5511,6 +5405,45 @@
    "alterTage": null,
    "art": "liga_markt",
    "naeherung": false
+  },
+  {
+   "schublade": "🔒 Bücher-Score ≥7 von 10",
+   "strom": "betfair",
+   "n": 48,
+   "status": "geprueft",
+   "grund": "ROI nicht belegt über null",
+   "roi": 0.1406,
+   "pl": 6.75,
+   "roiLb": -0.0127,
+   "clv": null,
+   "clvLb": null,
+   "clvUrteil": "nicht erhoben",
+   "clvOg": null,
+   "fehltN": 0,
+   "noetigNRoi": 58,
+   "noetigNClv": null,
+   "noetigGrund": null,
+   "entfernung": {
+    "median": 51,
+    "lo": 10,
+    "hi": 1099,
+    "nieAnteil": 0.065,
+    "schaetzbar": false
+   },
+   "alterTage": 7.1,
+   "art": "vorangemeldet",
+   "angemeldet": "2026-09-01T20:41:52.601081+00:00",
+   "zielN": 40,
+   "warum": "Lucas' These: wenn Betfair, Polymarket und Pinnacle sich EINIG sind, ist das eine gute Wette. Gestuetzt durch die Messung „mehr Buecher traegt (+11,5%), mehr Signale aus einem Buch nicht (-1,1%)\" — aber nie am Score selbst geprueft, den es vorher nicht gab. Verlangt volle 10 moegliche Punkte: eine 7 aus 7 ist eine andere Aussage als eine 7 aus 10 und darf den Test nicht verwaessern.",
+   "quelle": "punkte_ledger.json (killer.punkte_bilanz)",
+   "nDavor": 0,
+   "rueckblick": {
+    "n": 0,
+    "roi": null,
+    "roiLb": null,
+    "clv": null,
+    "hinweis": "Anlass der Anmeldung — NICHT Teil des Urteils (rueckwaerts geschnitten)"
+   }
   },
   {
    "schublade": "Colombian Primera A · Match Odds",
@@ -5562,9 +5495,9 @@
    "n": 5418,
    "status": "geprueft",
    "grund": "ROI nicht belegt über null",
-   "roi": 0.0017,
-   "pl": 9.21,
-   "roiLb": -0.02,
+   "roi": 0.0019,
+   "pl": 10.29,
+   "roiLb": -0.0198,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -5628,9 +5561,9 @@
    "n": 5972,
    "status": "geprueft",
    "grund": "ROI nicht belegt über null",
-   "roi": -0.0062,
-   "pl": -37.03,
-   "roiLb": -0.0283,
+   "roi": -0.0063,
+   "pl": -37.62,
+   "roiLb": -0.0284,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -5672,9 +5605,9 @@
    "n": 4860,
    "status": "geprueft",
    "grund": "ROI nicht belegt über null",
-   "roi": 0.0033,
-   "pl": 16.04,
-   "roiLb": -0.0299,
+   "roi": 0.004,
+   "pl": 19.44,
+   "roiLb": -0.0292,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -5691,12 +5624,12 @@
   {
    "schublade": "First Half Goals 1.5",
    "strom": "betfair",
-   "n": 4982,
+   "n": 4983,
    "status": "geprueft",
    "grund": "ROI nicht belegt über null",
-   "roi": -0.0067,
-   "pl": -33.38,
-   "roiLb": -0.0312,
+   "roi": -0.0066,
+   "pl": -32.89,
+   "roiLb": -0.0311,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -7056,7 +6989,7 @@
     "nieAnteil": 0.917,
     "schaetzbar": false
    },
-   "alterTage": 0.0,
+   "alterTage": 0.1,
    "art": "push_filter",
    "quelle": "pick_push_ledger.py"
   },
@@ -14149,28 +14082,6 @@
    "naeherung": false
   },
   {
-   "schublade": "Spanish Primera Federación - Group 1 · Match Odds",
-   "strom": "betfair",
-   "n": 40,
-   "status": "geprueft",
-   "grund": "ROI nicht belegt über null",
-   "roi": -0.2202,
-   "pl": -8.81,
-   "roiLb": -0.5319,
-   "clv": null,
-   "clvLb": null,
-   "clvUrteil": "nicht erhoben",
-   "clvOg": null,
-   "fehltN": 0,
-   "noetigNRoi": null,
-   "noetigNClv": null,
-   "noetigGrund": "keine_einzelwerte",
-   "entfernung": null,
-   "alterTage": null,
-   "art": "liga_markt",
-   "naeherung": false
-  },
-  {
    "schublade": "English Sky Bet League 2 · Over/Under 3.5 Goals",
    "strom": "betfair",
    "n": 31,
@@ -14465,6 +14376,28 @@
    "roi": -0.2992,
    "pl": -11.67,
    "roiLb": -0.5719,
+   "clv": null,
+   "clvLb": null,
+   "clvUrteil": "nicht erhoben",
+   "clvOg": null,
+   "fehltN": 0,
+   "noetigNRoi": null,
+   "noetigNClv": null,
+   "noetigGrund": "keine_einzelwerte",
+   "entfernung": null,
+   "alterTage": null,
+   "art": "liga_markt",
+   "naeherung": false
+  },
+  {
+   "schublade": "Spanish Primera Federación - Group 1 · Match Odds",
+   "strom": "betfair",
+   "n": 39,
+   "status": "geprueft",
+   "grund": "ROI nicht belegt über null",
+   "roi": -0.2618,
+   "pl": -10.21,
+   "roiLb": -0.5737,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -14803,7 +14736,7 @@
    "noetigNClv": null,
    "noetigGrund": null,
    "fehltN": 0,
-   "alterTage": 27.5,
+   "alterTage": 27.6,
    "art": "vorangemeldet",
    "angemeldet": "2026-09-07T08:15:48.444033+00:00",
    "zielN": 120,
@@ -14835,7 +14768,7 @@
    "noetigNClv": null,
    "noetigGrund": null,
    "fehltN": 0,
-   "alterTage": 27.0,
+   "alterTage": 27.1,
    "art": "mix",
    "wert": "bf+money+sharp"
   },
@@ -14877,7 +14810,7 @@
    "noetigNClv": null,
    "noetigGrund": null,
    "fehltN": 0,
-   "alterTage": 27.0,
+   "alterTage": 27.1,
    "art": "conviction",
    "wert": 7
   },
@@ -14898,7 +14831,7 @@
    "noetigNClv": null,
    "noetigGrund": null,
    "fehltN": 0,
-   "alterTage": 27.0,
+   "alterTage": 27.1,
    "art": "vorangemeldet",
    "angemeldet": "2026-09-01T18:59:52.671883+00:00",
    "zielN": 60,
@@ -14930,7 +14863,7 @@
    "noetigNClv": null,
    "noetigGrund": null,
    "fehltN": 0,
-   "alterTage": 27.0,
+   "alterTage": 27.1,
    "art": "mix",
    "wert": "money+sharp+steam"
   },
@@ -15013,7 +14946,7 @@
    "noetigNClv": null,
    "noetigGrund": "nicht_positiv",
    "fehltN": 0,
-   "alterTage": 27.1,
+   "alterTage": 27.2,
    "art": "mix",
    "wert": "money+steam"
   },
@@ -15099,7 +15032,7 @@
    "noetigNClv": null,
    "noetigGrund": "nicht_positiv",
    "fehltN": 0,
-   "alterTage": 27.0,
+   "alterTage": 27.1,
    "art": "conviction",
    "wert": 8
   },
@@ -15184,7 +15117,7 @@
    "noetigNClv": null,
    "noetigGrund": "zu_wenige",
    "fehltN": 0,
-   "alterTage": 31.9,
+   "alterTage": 32.0,
    "art": "conviction",
    "wert": 9
   },
@@ -15311,7 +15244,7 @@
    "noetigNClv": null,
    "noetigGrund": "zu_wenige",
    "fehltN": 0,
-   "alterTage": 31.9,
+   "alterTage": 32.0,
    "art": "conviction",
    "wert": 10
   },
@@ -15360,7 +15293,7 @@
  ],
  "zusammenfassung": {
   "schubladen": 477,
-  "freigegeben": 4,
+  "freigegeben": 3,
   "kandidaten": 24,
   "ruhend": 27,
   "naechsteFreigabe": 2,
