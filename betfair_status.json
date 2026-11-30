@@ -90,18 +90,19 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Kontingent: 2198697 verbraucht, 2801303 uebrig"
+      "note": "Kontingent: 2199570 verbraucht, 2800430 uebrig"
     },
     {
       "id": "anker_namensabgleich",
       "label": "Pinnacle-Anker scheitert nicht am eigenen Abgleich",
       "severity": "warn",
       "ok": false,
-      "nFail": 1,
+      "nFail": 2,
       "failures": [
-        "US Latina Calcio v Grosseto (Italian Serie C): name — bester Kandidat „US Catanzaro 1929 v Avellino“"
+        "US Latina Calcio v Grosseto (Italian Serie C): name — bester Kandidat „US Catanzaro 1929 v Avellino“",
+        "NEC U19 v Sparta Rotterdam U19 (Dutch U19): zeit — bester Kandidat „Sparta Rotterdam v NEC Nijmegen“ · 101.8h Anpfiff-Abstand"
       ],
-      "note": "ohne Anker: kein_kandidat 93 · kein_pinnacle 1 · name 1. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
+      "note": "ohne Anker: kein_kandidat 93 · kein_pinnacle 1 · name 1 · zeit 1. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
     },
     {
       "id": "pinnacle_nicht_verworfen",
@@ -110,7 +111,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Quelle ohne Pinnacle: 1 — Benfica v Famalicao (35 Buecher, ohne Pinnacle)"
+      "note": "Quelle ohne Pinnacle: 1 — Benfica v Famalicao (34 Buecher, ohne Pinnacle)"
     },
     {
       "id": "totals_vollstaendig",
@@ -186,5 +187,5 @@
     }
   ],
   "nFail": 2,
-  "generatedAt": "2026-11-30T20:38:06.972357+00:00"
+  "generatedAt": "2026-11-30T20:53:11.900419+00:00"
 }
