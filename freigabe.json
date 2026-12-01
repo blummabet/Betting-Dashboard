@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T08:24:29.518171+00:00",
+ "generatedAt": "2026-12-01T08:39:30.516054+00:00",
  "engine": "2026-09-01",
  "engineGefiltert": true,
  "regeln": {
@@ -82,7 +82,7 @@
     "nieAnteil": 0.01,
     "schaetzbar": false
    },
-   "alterTage": 1.3,
+   "alterTage": 1.4,
    "art": "push_filter",
    "quelle": "pick_push_ledger.py",
    "seitFreigabe": {
@@ -1027,10 +1027,10 @@
    "art": "verdict",
    "gruppen": 2,
    "basis": null,
-   "n": 405,
-   "pl": 13.14,
-   "roi": 0.0324,
-   "clv": -1.458,
+   "n": 406,
+   "pl": 12.14,
+   "roi": 0.0299,
+   "clv": -1.464,
    "belegte": 1
   },
   {
@@ -4512,7 +4512,7 @@
     "nieAnteil": 0.01,
     "schaetzbar": false
    },
-   "alterTage": 1.3,
+   "alterTage": 1.4,
    "art": "push_filter",
    "quelle": "pick_push_ledger.py",
    "seitFreigabe": {
@@ -5789,25 +5789,25 @@
   {
    "schublade": "🔒 Liga · Conviction ab 5",
    "strom": "cards",
-   "n": 260,
+   "n": 261,
    "status": "geprueft",
    "grund": "ROI nicht belegt über null",
-   "roi": 0.0493,
-   "pl": 12.82,
-   "roiLb": -0.0335,
-   "clv": -1.153,
-   "clvLb": -1.366,
+   "roi": 0.0453,
+   "pl": 11.82,
+   "roiLb": -0.0374,
+   "clv": -1.164,
+   "clvLb": -1.377,
    "clvUrteil": "negativ belegt",
-   "clvOg": -0.94,
+   "clvOg": -0.951,
    "fehltN": 0,
-   "noetigNRoi": 733,
+   "noetigNRoi": 871,
    "noetigNClv": null,
    "noetigGrund": null,
    "entfernung": {
-    "median": 547,
-    "lo": 86,
-    "hi": 50212,
-    "nieAnteil": 0.167,
+    "median": 520,
+    "lo": 92,
+    "hi": 26608,
+    "nieAnteil": 0.2,
     "schaetzbar": false
    },
    "alterTage": null,
@@ -5824,35 +5824,6 @@
     "clv": -0.961,
     "hinweis": "Anlass der Anmeldung — NICHT Teil des Urteils (rueckwaerts geschnitten)"
    }
-  },
-  {
-   "schublade": "Liga · ABWÄGEN",
-   "strom": "cards",
-   "n": 403,
-   "status": "geprueft",
-   "grund": "ROI nicht belegt über null",
-   "roi": 0.0286,
-   "pl": 11.52,
-   "roiLb": -0.0391,
-   "clv": -1.462,
-   "clvLb": -1.665,
-   "clvUrteil": "negativ belegt",
-   "clvOg": -1.259,
-   "fehltN": 0,
-   "noetigNRoi": 2259,
-   "noetigNClv": null,
-   "noetigGrund": null,
-   "entfernung": {
-    "median": 1077,
-    "lo": 175,
-    "hi": 66216,
-    "nieAnteil": 0.232,
-    "schaetzbar": false
-   },
-   "alterTage": 1.9,
-   "art": "verdict",
-   "wert": "ABWÄGEN",
-   "datensatz": "Liga"
   },
   {
    "schublade": "CAF African Cup of Nations Qualifiers · Over/Under 2.5 Goals",
@@ -5941,6 +5912,35 @@
    "alterTage": null,
    "art": "liga_markt",
    "naeherung": false
+  },
+  {
+   "schublade": "Liga · ABWÄGEN",
+   "strom": "cards",
+   "n": 404,
+   "status": "geprueft",
+   "grund": "ROI nicht belegt über null",
+   "roi": 0.026,
+   "pl": 10.52,
+   "roiLb": -0.0416,
+   "clv": -1.468,
+   "clvLb": -1.671,
+   "clvUrteil": "negativ belegt",
+   "clvOg": -1.265,
+   "fehltN": 0,
+   "noetigNRoi": 2726,
+   "noetigNClv": null,
+   "noetigGrund": null,
+   "entfernung": {
+    "median": 1133,
+    "lo": 176,
+    "hi": 80865,
+    "nieAnteil": 0.25,
+    "schaetzbar": false
+   },
+   "alterTage": 0.9,
+   "art": "verdict",
+   "wert": "ABWÄGEN",
+   "datensatz": "Liga"
   },
   {
    "schublade": "Italian Serie B · Over/Under 3.5 Goals",
@@ -7058,34 +7058,6 @@
    "naeherung": false
   },
   {
-   "schublade": "ABWÄGEN · aussortiert",
-   "strom": "cards",
-   "n": 524,
-   "status": "geprueft",
-   "grund": "ROI nicht belegt über null",
-   "roi": -0.0565,
-   "pl": -29.61,
-   "roiLb": -0.1166,
-   "clv": null,
-   "clvLb": null,
-   "clvUrteil": "nicht erhoben",
-   "clvOg": null,
-   "fehltN": 0,
-   "noetigNRoi": null,
-   "noetigNClv": null,
-   "noetigGrund": "nicht_positiv",
-   "entfernung": {
-    "median": 12272,
-    "lo": 613,
-    "hi": 956109,
-    "nieAnteil": 0.917,
-    "schaetzbar": false
-   },
-   "alterTage": 1.3,
-   "art": "push_filter",
-   "quelle": "pick_push_ledger.py"
-  },
-  {
    "schublade": "Italian Serie C · First Half Goals 0.5",
    "strom": "betfair",
    "n": 118,
@@ -7106,6 +7078,34 @@
    "alterTage": null,
    "art": "liga_markt",
    "naeherung": false
+  },
+  {
+   "schublade": "ABWÄGEN · aussortiert",
+   "strom": "cards",
+   "n": 525,
+   "status": "geprueft",
+   "grund": "ROI nicht belegt über null",
+   "roi": -0.0583,
+   "pl": -30.61,
+   "roiLb": -0.1184,
+   "clv": null,
+   "clvLb": null,
+   "clvUrteil": "nicht erhoben",
+   "clvOg": null,
+   "fehltN": 0,
+   "noetigNRoi": null,
+   "noetigNClv": null,
+   "noetigGrund": "nicht_positiv",
+   "entfernung": {
+    "median": 8121,
+    "lo": 594,
+    "hi": 392975,
+    "nieAnteil": 0.945,
+    "schaetzbar": false
+   },
+   "alterTage": 0.0,
+   "art": "push_filter",
+   "quelle": "pick_push_ledger.py"
   },
   {
    "schublade": "English Sky Bet Championship · Match Odds",
@@ -14697,7 +14697,7 @@
    "noetigNClv": null,
    "noetigGrund": null,
    "fehltN": 0,
-   "alterTage": 32.4,
+   "alterTage": 32.5,
    "art": "mix",
    "wert": "sharp+steam"
   },
@@ -14928,7 +14928,7 @@
    "noetigNClv": null,
    "noetigGrund": "nicht_positiv",
    "fehltN": 0,
-   "alterTage": 28.4,
+   "alterTage": 28.5,
    "art": "mix",
    "wert": "money+steam"
   },
@@ -15078,7 +15078,7 @@
    "noetigNClv": null,
    "noetigGrund": null,
    "fehltN": 0,
-   "alterTage": 29.5,
+   "alterTage": 29.6,
    "art": "mix",
    "wert": "bf+money+sharp+steam"
   },
@@ -15099,7 +15099,7 @@
    "noetigNClv": null,
    "noetigGrund": "zu_wenige",
    "fehltN": 0,
-   "alterTage": 33.2,
+   "alterTage": 33.3,
    "art": "conviction",
    "wert": 9
   },
@@ -15163,7 +15163,7 @@
    "noetigNClv": null,
    "noetigGrund": "zu_wenige",
    "fehltN": 0,
-   "alterTage": 40.4,
+   "alterTage": 40.5,
    "art": "mix",
    "wert": "bf+sharp"
   },
@@ -15226,7 +15226,7 @@
    "noetigNClv": null,
    "noetigGrund": "zu_wenige",
    "fehltN": 0,
-   "alterTage": 33.2,
+   "alterTage": 33.3,
    "art": "conviction",
    "wert": 10
   },
