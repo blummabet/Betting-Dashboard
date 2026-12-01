@@ -31,9 +31,11 @@
       "id": "nahe_spiele_im_feed",
       "label": "Bald anpfeifende Spiele sind im Feed",
       "severity": "error",
-      "ok": true,
-      "nFail": 0,
-      "failures": [],
+      "ok": false,
+      "nFail": 1,
+      "failures": [
+        "nur 73 von 92 Spielen mit Anpfiff in 6.0 h im Feed — fehlt u. a.: Numancia v Athletic Bilbao (Spanish Copa del Rey); Inter v Genoa (Italian Coppa Italia); CE Europa v Rayo Vallecano (Spanish Copa del Rey)"
+      ],
       "note": "Der Detail-Deckel darf den heutigen Abend nicht fuer die Vorschau opfern — am 12.10. fehlten alle Spiele der naechsten 6 h (Orsomarso, 11.904 € HZ)."
     },
     {
@@ -90,7 +92,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Kontingent: 52416 verbraucht, 4947584 uebrig"
+      "note": "Kontingent: 53271 verbraucht, 4946729 uebrig"
     },
     {
       "id": "anker_namensabgleich",
@@ -107,7 +109,7 @@
         "Al Khor v Al Mu Aidar SC (Qatari Stars League 2): zeit — bester Kandidat „Al-Shabab v Al-Ettifaq“ · 46.2h Anpfiff-Abstand",
         "Wycombe Wanderers U21 v Derby U21 (English U21 Premier League Cup): name — bester Kandidat „Barnsley v Wycombe Wanderers“"
       ],
-      "note": "ohne Anker: kein_kandidat 68 · name 3 · zeit 4. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
+      "note": "ohne Anker: kein_kandidat 64 · name 3 · zeit 4. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
     },
     {
       "id": "pinnacle_nicht_verworfen",
@@ -191,6 +193,6 @@
       "note": "betfair_public_eval.py wertet Treffer/ROI der oeffentlichen Moneyflow-Signale aus. Nur geprueft, wenn die Datei einen Zeitstempel fuehrt."
     }
   ],
-  "nFail": 2,
-  "generatedAt": "2026-12-01T14:55:36.420517+00:00"
+  "nFail": 3,
+  "generatedAt": "2026-12-01T15:10:56.689589+00:00"
 }
