@@ -1,11 +1,11 @@
-# 🟡 Picks Validator — 01.12.2026 08:53
+# 🟡 Picks Validator — 01.12.2026 19:18
 
-**29 Spiele geprüft** · 🔴 0 Fehler · 🟡 20 Warnungen · 🔵 85 Hinweise
+**29 Spiele geprüft** · 🔴 0 Fehler · 🟡 20 Warnungen · 🔵 84 Hinweise
 
 ```
 =================================================================
   🐕 CocoBet — Picks Logik-Check
-  01.12.2026 08:53
+  01.12.2026 19:18
   Filter: nächste 3 Tag(e)
 =================================================================
 
@@ -372,14 +372,11 @@
   🟡 WARNUNG [U25_H2H_HARD_BLOCK_MISS]
      📅 04.12.2026  Galatasaray vs Rizespor
      H2H Schnitt=3.6 Tore (≥3.5) — HARD BLOCK sollte Under 2.5 komplett blocken. Python kann Picks nicht prüfen — JS-Inline-Validator zeigt ERROR falls Pick trotzdem erscheint.
-  🔵 HINWEIS [TEAM_OVER_AWAY_LOW_FV]
-     📅 04.12.2026  Galatasaray vs Rizespor
-     Rizespor expA≈1.30 (statischer Proxy) → FV über 1.5 = 37.3%. JS-expA aus xG/Att-Strength typischerweise höher — Gate greift dort zuverlässiger.
 
 ═════════════════════════════════════════════════════════════════
   Geprüft: 29 Spiele
   🟡 20 Warnungen — manuelle Prüfung empfohlen
-  🔵 85 Hinweise — Pick-Richtung kontrollieren
+  🔵 84 Hinweise — Pick-Richtung kontrollieren
 ═════════════════════════════════════════════════════════════════
 
 ```
