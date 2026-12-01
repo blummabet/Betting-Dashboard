@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T01:08:32.883300+00:00",
+ "generatedAt": "2026-12-01T01:23:41.123152+00:00",
  "engine": "2026-09-01",
  "engineGefiltert": true,
  "regeln": {
@@ -14,12 +14,12 @@
   {
    "schublade": "🔒 Fade-Unter · Ganzspiel-Torlinie",
    "strom": "betfair",
-   "n": 6801,
+   "n": 6799,
    "status": "freigegeben",
    "grund": "ROI belegt (Untergrenze +46.6 %) — für diese Schublade wird gar kein CLV erhoben. Unbekannt ist kein Nein, aber auch kein Ja.",
-   "roi": 0.5757,
-   "pl": 3915.43,
-   "roiLb": 0.4658,
+   "roi": 0.5759,
+   "pl": 3915.57,
+   "roiLb": 0.466,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -29,9 +29,9 @@
    "noetigNClv": null,
    "noetigGrund": null,
    "entfernung": {
-    "median": 246,
-    "lo": 202,
-    "hi": 306,
+    "median": 248,
+    "lo": 200,
+    "hi": 311,
     "nieAnteil": 0.0,
     "schaetzbar": true
    },
@@ -54,8 +54,8 @@
     "nBei": 6494,
     "roiBei": 0.0529,
     "rausgefallen": 0,
-    "nNeu": 307,
-    "roiNeu": 11.6345
+    "nNeu": 305,
+    "roiNeu": 11.7115
    }
   },
   {
@@ -82,7 +82,7 @@
     "nieAnteil": 0.01,
     "schaetzbar": false
    },
-   "alterTage": 1.0,
+   "alterTage": 1.1,
    "art": "push_filter",
    "quelle": "pick_push_ledger.py",
    "seitFreigabe": {
@@ -951,12 +951,12 @@
   {
    "schublade": "Match Odds",
    "strom": "betfair",
-   "n": 6459,
+   "n": 6460,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +0.3 %) — aber von 460 gleichzeitig geprüften Schubladen legt der Zufall allein 23.0 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
-   "roi": 0.0297,
-   "pl": 191.83,
-   "roiLb": 0.0032,
+   "grund": "ROI belegt (Untergrenze +0.4 %) — aber von 460 gleichzeitig geprüften Schubladen legt der Zufall allein 23.0 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "roi": 0.0302,
+   "pl": 195.09,
+   "roiLb": 0.0037,
    "clv": 0.32,
    "clvLb": null,
    "clvUrteil": "gemessen, nicht belegt",
@@ -979,7 +979,7 @@
    "seitKandidat": {
     "ab": "2026-10-18T01:30:25.357275+00:00",
     "nBei": 6337,
-    "nNeu": 122
+    "nNeu": 123
    }
   }
  ],
@@ -1040,8 +1040,8 @@
    "gruppen": 7,
    "basis": null,
    "n": 40000,
-   "pl": 319.59,
-   "roi": 0.008,
+   "pl": 323.35,
+   "roi": 0.0081,
    "clv": 0.32,
    "belegte": 27
   }
@@ -1050,7 +1050,7 @@
   {
    "schublade": "🔒 Fade-Unter · Ganzspiel-Torlinie",
    "strom": "betfair",
-   "roiLb": 0.4658,
+   "roiLb": 0.466,
    "clvUrteil": "nicht erhoben",
    "aufloesbar": false,
    "grund": "für diesen Schnitt gibt es keine Liste offener Plays — die Schublade rechnet auf Aggregaten, nicht auf einzelnen Zeilen",
@@ -1575,18 +1575,6 @@
    "belegt": false
   },
   {
-   "liga": "South Korean K1 League",
-   "n": 200,
-   "wins": 109,
-   "hit": 0.545,
-   "hitLb": 0.4869,
-   "roi": 0.0774,
-   "roiLb": -0.0535,
-   "pl": 15.48,
-   "clv": -0.432,
-   "belegt": false
-  },
-  {
    "liga": "English National League South",
    "n": 327,
    "wins": 172,
@@ -1656,6 +1644,18 @@
    "roiLb": -0.0576,
    "pl": 12.06,
    "clv": 0.093,
+   "belegt": false
+  },
+  {
+   "liga": "South Korean K1 League",
+   "n": 193,
+   "wins": 105,
+   "hit": 0.544,
+   "hitLb": 0.4849,
+   "roi": 0.0732,
+   "roiLb": -0.0598,
+   "pl": 14.13,
+   "clv": -0.433,
    "belegt": false
   },
   {
@@ -1827,6 +1827,18 @@
    "belegt": false
   },
   {
+   "liga": "Friendlies Women's International",
+   "n": 52,
+   "wins": 34,
+   "hit": 0.6538,
+   "hitLb": 0.5402,
+   "roi": 0.134,
+   "roiLb": -0.0785,
+   "pl": 6.97,
+   "clv": 0.167,
+   "belegt": false
+  },
+  {
    "liga": "Georgian Umaglesi Liga",
    "n": 99,
    "wins": 55,
@@ -1944,18 +1956,6 @@
    "roiLb": -0.0934,
    "pl": 6.96,
    "clv": 0.135,
-   "belegt": false
-  },
-  {
-   "liga": "Friendlies Women's International",
-   "n": 49,
-   "wins": 31,
-   "hit": 0.6327,
-   "hitLb": 0.5152,
-   "roi": 0.1322,
-   "roiLb": -0.0934,
-   "pl": 6.48,
-   "clv": 0.07,
    "belegt": false
   },
   {
@@ -2331,6 +2331,18 @@
    "belegt": false
   },
   {
+   "liga": "Japanese J League",
+   "n": 379,
+   "wins": 193,
+   "hit": 0.5092,
+   "hitLb": 0.4671,
+   "roi": -0.0347,
+   "roiLb": -0.1257,
+   "pl": -13.14,
+   "clv": -0.047,
+   "belegt": false
+  },
+  {
    "liga": "Austrian Bundesliga",
    "n": 155,
    "wins": 80,
@@ -2403,30 +2415,6 @@
    "belegt": false
   },
   {
-   "liga": "Japanese Football League",
-   "n": 106,
-   "wins": 54,
-   "hit": 0.5094,
-   "hitLb": 0.4303,
-   "roi": 0.0594,
-   "roiLb": -0.1327,
-   "pl": 6.3,
-   "clv": 0.218,
-   "belegt": false
-  },
-  {
-   "liga": "Japanese J League",
-   "n": 382,
-   "wins": 193,
-   "hit": 0.5052,
-   "hitLb": 0.4633,
-   "roi": -0.0423,
-   "roiLb": -0.1329,
-   "pl": -16.14,
-   "clv": -0.055,
-   "belegt": false
-  },
-  {
    "liga": "Mexican Liga de Ascenso",
    "n": 67,
    "wins": 38,
@@ -2496,6 +2484,18 @@
    "roiLb": -0.1403,
    "pl": 1.8,
    "clv": 0.806,
+   "belegt": false
+  },
+  {
+   "liga": "Japanese Football League",
+   "n": 100,
+   "wins": 51,
+   "hit": 0.51,
+   "hitLb": 0.4286,
+   "roi": 0.057,
+   "roiLb": -0.1407,
+   "pl": 5.7,
+   "clv": 0.225,
    "belegt": false
   },
   {
@@ -4444,12 +4444,12 @@
   {
    "schublade": "🔒 Fade-Unter · Ganzspiel-Torlinie",
    "strom": "betfair",
-   "n": 6801,
+   "n": 6799,
    "status": "freigegeben",
    "grund": "ROI belegt (Untergrenze +46.6 %) — für diese Schublade wird gar kein CLV erhoben. Unbekannt ist kein Nein, aber auch kein Ja.",
-   "roi": 0.5757,
-   "pl": 3915.43,
-   "roiLb": 0.4658,
+   "roi": 0.5759,
+   "pl": 3915.57,
+   "roiLb": 0.466,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -4459,9 +4459,9 @@
    "noetigNClv": null,
    "noetigGrund": null,
    "entfernung": {
-    "median": 246,
-    "lo": 202,
-    "hi": 306,
+    "median": 248,
+    "lo": 200,
+    "hi": 311,
     "nieAnteil": 0.0,
     "schaetzbar": true
    },
@@ -4484,8 +4484,8 @@
     "nBei": 6494,
     "roiBei": 0.0529,
     "rausgefallen": 0,
-    "nNeu": 307,
-    "roiNeu": 11.6345
+    "nNeu": 305,
+    "roiNeu": 11.7115
    }
   },
   {
@@ -4512,7 +4512,7 @@
     "nieAnteil": 0.01,
     "schaetzbar": false
    },
-   "alterTage": 1.0,
+   "alterTage": 1.1,
    "art": "push_filter",
    "quelle": "pick_push_ledger.py",
    "seitFreigabe": {
@@ -5379,12 +5379,12 @@
   {
    "schublade": "Match Odds",
    "strom": "betfair",
-   "n": 6459,
+   "n": 6460,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +0.3 %) — aber von 460 gleichzeitig geprüften Schubladen legt der Zufall allein 23.0 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
-   "roi": 0.0297,
-   "pl": 191.83,
-   "roiLb": 0.0032,
+   "grund": "ROI belegt (Untergrenze +0.4 %) — aber von 460 gleichzeitig geprüften Schubladen legt der Zufall allein 23.0 über diese Hürde, und drüber liegen 28. Freigabe erst nach Bestätigung nach vorn.",
+   "roi": 0.0302,
+   "pl": 195.09,
+   "roiLb": 0.0037,
    "clv": 0.32,
    "clvLb": null,
    "clvUrteil": "gemessen, nicht belegt",
@@ -5407,18 +5407,18 @@
    "seitKandidat": {
     "ab": "2026-10-18T01:30:25.357275+00:00",
     "nBei": 6337,
-    "nNeu": 122
+    "nNeu": 123
    }
   },
   {
    "schublade": "Over/Under 3.5 Goals",
    "strom": "betfair",
-   "n": 6113,
+   "n": 6114,
    "status": "geprueft",
    "grund": "ROI nicht belegt über null",
-   "roi": 0.0193,
-   "pl": 117.98,
-   "roiLb": -0.0016,
+   "roi": 0.0192,
+   "pl": 117.39,
+   "roiLb": -0.0018,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -5560,14 +5560,14 @@
    "naeherung": false
   },
   {
-   "schublade": "First Half Goals 0.5",
+   "schublade": "Over/Under 2.5 Goals",
    "strom": "betfair",
-   "n": 5393,
+   "n": 6222,
    "status": "geprueft",
    "grund": "ROI nicht belegt über null",
-   "roi": 0.004,
-   "pl": 21.57,
-   "roiLb": -0.0179,
+   "roi": 0.0022,
+   "pl": 13.69,
+   "roiLb": -0.0184,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -5582,14 +5582,14 @@
    "naeherung": false
   },
   {
-   "schublade": "Over/Under 2.5 Goals",
+   "schublade": "First Half Goals 0.5",
    "strom": "betfair",
-   "n": 6220,
+   "n": 5392,
    "status": "geprueft",
    "grund": "ROI nicht belegt über null",
-   "roi": 0.0018,
-   "pl": 11.2,
-   "roiLb": -0.0188,
+   "roi": 0.0032,
+   "pl": 17.25,
+   "roiLb": -0.0186,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -5699,14 +5699,14 @@
    "naeherung": false
   },
   {
-   "schublade": "Both teams to Score?",
+   "schublade": "Half Time",
    "strom": "betfair",
-   "n": 5958,
+   "n": 4857,
    "status": "geprueft",
    "grund": "ROI nicht belegt über null",
-   "roi": -0.0042,
-   "pl": -25.02,
-   "roiLb": -0.0264,
+   "roi": 0.0074,
+   "pl": 35.94,
+   "roiLb": -0.0259,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -5721,13 +5721,13 @@
    "naeherung": false
   },
   {
-   "schublade": "Half Time",
+   "schublade": "Both teams to Score?",
    "strom": "betfair",
-   "n": 4857,
+   "n": 5956,
    "status": "geprueft",
    "grund": "ROI nicht belegt über null",
-   "roi": 0.0068,
-   "pl": 33.03,
+   "roi": -0.0042,
+   "pl": -25.02,
    "roiLb": -0.0265,
    "clv": null,
    "clvLb": null,
@@ -5767,11 +5767,11 @@
   {
    "schublade": "First Half Goals 1.5",
    "strom": "betfair",
-   "n": 5000,
+   "n": 4999,
    "status": "geprueft",
    "grund": "ROI nicht belegt über null",
    "roi": -0.0062,
-   "pl": -31.0,
+   "pl": -30.99,
    "roiLb": -0.0307,
    "clv": null,
    "clvLb": null,
@@ -5849,7 +5849,7 @@
     "nieAnteil": 0.232,
     "schaetzbar": false
    },
-   "alterTage": 1.5,
+   "alterTage": 1.6,
    "art": "verdict",
    "wert": "ABWÄGEN",
    "datensatz": "Liga"
@@ -7081,7 +7081,7 @@
     "nieAnteil": 0.917,
     "schaetzbar": false
    },
-   "alterTage": 1.0,
+   "alterTage": 1.1,
    "art": "push_filter",
    "quelle": "pick_push_ledger.py"
   },
@@ -8274,6 +8274,28 @@
    "naeherung": false
   },
   {
+   "schublade": "Japanese J League · First Half Goals 1.5",
+   "strom": "betfair",
+   "n": 55,
+   "status": "geprueft",
+   "grund": "ROI nicht belegt über null",
+   "roi": 0.0047,
+   "pl": 0.26,
+   "roiLb": -0.1788,
+   "clv": null,
+   "clvLb": null,
+   "clvUrteil": "nicht erhoben",
+   "clvOg": null,
+   "fehltN": 0,
+   "noetigNRoi": null,
+   "noetigNClv": null,
+   "noetigGrund": "keine_einzelwerte",
+   "entfernung": null,
+   "alterTage": null,
+   "art": "liga_markt",
+   "naeherung": false
+  },
+  {
    "schublade": "Bolivian Liga de Futbol Profesional · Over/Under 3.5 Goals",
    "strom": "betfair",
    "n": 31,
@@ -8480,28 +8502,6 @@
    "roi": 0.0241,
    "pl": 1.59,
    "roiLb": -0.1957,
-   "clv": null,
-   "clvLb": null,
-   "clvUrteil": "nicht erhoben",
-   "clvOg": null,
-   "fehltN": 0,
-   "noetigNRoi": null,
-   "noetigNClv": null,
-   "noetigGrund": "keine_einzelwerte",
-   "entfernung": null,
-   "alterTage": null,
-   "art": "liga_markt",
-   "naeherung": false
-  },
-  {
-   "schublade": "Japanese J League · First Half Goals 1.5",
-   "strom": "betfair",
-   "n": 56,
-   "status": "geprueft",
-   "grund": "ROI nicht belegt über null",
-   "roi": -0.0132,
-   "pl": -0.74,
-   "roiLb": -0.1959,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -10210,6 +10210,28 @@
    "naeherung": false
   },
   {
+   "schublade": "Japanese J League · Both teams to Score?",
+   "strom": "betfair",
+   "n": 55,
+   "status": "geprueft",
+   "grund": "ROI nicht belegt über null",
+   "roi": -0.056,
+   "pl": -3.08,
+   "roiLb": -0.2741,
+   "clv": null,
+   "clvLb": null,
+   "clvUrteil": "nicht erhoben",
+   "clvOg": null,
+   "fehltN": 0,
+   "noetigNRoi": null,
+   "noetigNClv": null,
+   "noetigGrund": "keine_einzelwerte",
+   "entfernung": null,
+   "alterTage": null,
+   "art": "liga_markt",
+   "naeherung": false
+  },
+  {
    "schublade": "UEFA U19 Euro Qualifiers · Over/Under 2.5 Goals",
    "strom": "betfair",
    "n": 59,
@@ -10460,28 +10482,6 @@
    "roi": 0.036,
    "pl": 1.08,
    "roiLb": -0.2884,
-   "clv": null,
-   "clvLb": null,
-   "clvUrteil": "nicht erhoben",
-   "clvOg": null,
-   "fehltN": 0,
-   "noetigNRoi": null,
-   "noetigNClv": null,
-   "noetigGrund": "keine_einzelwerte",
-   "entfernung": null,
-   "alterTage": null,
-   "art": "liga_markt",
-   "naeherung": false
-  },
-  {
-   "schublade": "Japanese J League · Both teams to Score?",
-   "strom": "betfair",
-   "n": 56,
-   "status": "geprueft",
-   "grund": "ROI nicht belegt über null",
-   "roi": -0.0729,
-   "pl": -4.08,
-   "roiLb": -0.2888,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -11244,6 +11244,28 @@
    "naeherung": false
   },
   {
+   "schublade": "Japanese J League · First Half Goals 0.5",
+   "strom": "betfair",
+   "n": 51,
+   "status": "geprueft",
+   "grund": "ROI nicht belegt über null",
+   "roi": -0.1102,
+   "pl": -5.62,
+   "roiLb": -0.3225,
+   "clv": null,
+   "clvLb": null,
+   "clvUrteil": "nicht erhoben",
+   "clvOg": null,
+   "fehltN": 0,
+   "noetigNRoi": null,
+   "noetigNClv": null,
+   "noetigGrund": "keine_einzelwerte",
+   "entfernung": null,
+   "alterTage": null,
+   "art": "liga_markt",
+   "naeherung": false
+  },
+  {
    "schublade": "Colombian Primera A · Both teams to Score?",
    "strom": "betfair",
    "n": 40,
@@ -11494,28 +11516,6 @@
    "roi": -0.1058,
    "pl": -3.49,
    "roiLb": -0.3372,
-   "clv": null,
-   "clvLb": null,
-   "clvUrteil": "nicht erhoben",
-   "clvOg": null,
-   "fehltN": 0,
-   "noetigNRoi": null,
-   "noetigNClv": null,
-   "noetigGrund": "keine_einzelwerte",
-   "entfernung": null,
-   "alterTage": null,
-   "art": "liga_markt",
-   "naeherung": false
-  },
-  {
-   "schublade": "Japanese J League · First Half Goals 0.5",
-   "strom": "betfair",
-   "n": 52,
-   "status": "geprueft",
-   "grund": "ROI nicht belegt über null",
-   "roi": -0.1273,
-   "pl": -6.62,
-   "roiLb": -0.3374,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -14697,7 +14697,7 @@
    "noetigNClv": null,
    "noetigGrund": null,
    "fehltN": 0,
-   "alterTage": 32.1,
+   "alterTage": 32.2,
    "art": "mix",
    "wert": "sharp+steam"
   },
@@ -14970,7 +14970,7 @@
    "noetigNClv": null,
    "noetigGrund": "nicht_positiv",
    "fehltN": 0,
-   "alterTage": 28.5,
+   "alterTage": 28.6,
    "art": "verdict",
    "wert": "ABWÄGEN",
    "datensatz": "MLS"
@@ -14992,7 +14992,7 @@
    "noetigNClv": null,
    "noetigGrund": "nicht_positiv",
    "fehltN": 0,
-   "alterTage": 134.5,
+   "alterTage": 134.6,
    "art": "verdict",
    "wert": "ABWÄGEN",
    "datensatz": "WM"
@@ -15035,7 +15035,7 @@
    "noetigNClv": null,
    "noetigGrund": null,
    "fehltN": 0,
-   "alterTage": 149.5,
+   "alterTage": 149.6,
    "art": "verdict",
    "wert": "BET",
    "datensatz": "WM"
@@ -15057,7 +15057,7 @@
    "noetigNClv": null,
    "noetigGrund": null,
    "fehltN": 0,
-   "alterTage": 29.3,
+   "alterTage": 29.4,
    "art": "mix",
    "wert": "bf+money+steam"
   },
@@ -15078,7 +15078,7 @@
    "noetigNClv": null,
    "noetigGrund": null,
    "fehltN": 0,
-   "alterTage": 29.2,
+   "alterTage": 29.3,
    "art": "mix",
    "wert": "bf+money+sharp+steam"
   },
@@ -15120,7 +15120,7 @@
    "noetigNClv": null,
    "noetigGrund": "zu_wenige",
    "fehltN": 0,
-   "alterTage": 32.5,
+   "alterTage": 32.6,
    "art": "verdict",
    "wert": "BET",
    "datensatz": "MLS"
@@ -15163,7 +15163,7 @@
    "noetigNClv": null,
    "noetigGrund": "zu_wenige",
    "fehltN": 0,
-   "alterTage": 40.1,
+   "alterTage": 40.2,
    "art": "mix",
    "wert": "bf+sharp"
   },
