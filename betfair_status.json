@@ -48,12 +48,10 @@
     {
       "id": "live_minute_sane",
       "label": "Live-Minute plausibel (Zufluss-Fenster)",
-      "severity": "error",
-      "ok": false,
-      "nFail": 1,
-      "failures": [
-        "36365272: min=149 ausserhalb 0–130"
-      ],
+      "severity": "warn",
+      "ok": true,
+      "nFail": 0,
+      "failures": [],
       "note": "Feld 'min' speist die Spielminuten-Spanne der Frisch-Push. Korrupte Werte verfaelschen sie, fehlende degradieren still auf die Zeit-Dauer."
     },
     {
@@ -90,21 +88,23 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Kontingent: 72294 verbraucht, 4927706 uebrig"
+      "note": "Kontingent: 73095 verbraucht, 4926905 uebrig"
     },
     {
       "id": "anker_namensabgleich",
       "label": "Pinnacle-Anker scheitert nicht am eigenen Abgleich",
       "severity": "warn",
       "ok": false,
-      "nFail": 4,
+      "nFail": 6,
       "failures": [
-        "Harborough Town v Radcliffe Borough (English National League North): name — bester Kandidat „Coventry City v Ipswich Town“",
         "Marine FC v Bedford Town (English National League North): name — bester Kandidat „Coventry City v Ipswich Town“",
+        "Harborough Town v Radcliffe Borough (English National League North): name — bester Kandidat „Coventry City v Ipswich Town“",
         "Almere City v VVSB (Dutch Cup): name — bester Kandidat „Coventry City v Ipswich Town“",
-        "Wycombe Wanderers U21 v Derby U21 (English U21 Premier League Cup): name — bester Kandidat „Barnsley v Wycombe Wanderers“"
+        "Wycombe Wanderers U21 v Derby U21 (English U21 Premier League Cup): name — bester Kandidat „Barnsley v Wycombe Wanderers“",
+        "Sunderland U21 v Anderlecht (Res) (Other Competitions Soccer): name — bester Kandidat „Liverpool v Sunderland“",
+        "Man Utd U21 v Juventus Turin U21 (Other Competitions Soccer): name — bester Kandidat „Newcastle United v Manchester United“"
       ],
-      "note": "ohne Anker: kein_kandidat 45 · kein_pinnacle 4 · name 4. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
+      "note": "ohne Anker: kein_kandidat 44 · kein_pinnacle 5 · name 6. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
     },
     {
       "id": "pinnacle_nicht_verworfen",
@@ -113,7 +113,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Quelle ohne Pinnacle: 4 — Bayern Munich v Hertha Berlin (6 Buecher, ohne Pinnacle); Blackpool v Luton (32 Buecher, ohne Pinnacle); Plymouth v Bromley (27 Buecher, ohne Pinnacle); CE Europa v Rayo Vallecano (23 Buecher, ohne Pinnacle)"
+      "note": "Quelle ohne Pinnacle: 5 — Bayern Munich v Hertha Berlin (16 Buecher, ohne Pinnacle); Albacete v Las Palmas (19 Buecher, ohne Pinnacle); Blackpool v Luton (30 Buecher, ohne Pinnacle); Plymouth v Bromley (27 Buecher, ohne Pinnacle); CE Europa v Rayo Vallecano (21 Buecher, ohne Pinnacle)"
     },
     {
       "id": "totals_vollstaendig",
@@ -188,6 +188,6 @@
       "note": "betfair_public_eval.py wertet Treffer/ROI der oeffentlichen Moneyflow-Signale aus. Nur geprueft, wenn die Datei einen Zeitstempel fuehrt."
     }
   ],
-  "nFail": 2,
-  "generatedAt": "2026-12-01T20:25:57.119302+00:00"
+  "nFail": 1,
+  "generatedAt": "2026-12-01T20:41:10.750036+00:00"
 }
