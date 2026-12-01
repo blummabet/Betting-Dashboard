@@ -2,8 +2,8 @@
   "_meta": {
     "description": "Append-only Lern-Gedächtnis: je aufgelöster Card-Pick ein Snapshot der gefeuerten Signale + Outcome. Quelle für update_signal_weights.py (Bayesian-Loop). Dedup nach matchKey|market.",
     "version": "1.0",
-    "updated_at": "2026-11-30T20:34:56Z",
-    "total_records": 413,
+    "updated_at": "2026-12-01T08:36:11Z",
+    "total_records": 414,
     "oddsBackfilled": "2026-09-06 — Quote/entryOdd aus den Pick-Dateien nachgetragen; der Ledger trug sie nie (0 von 318)."
   },
   "records": [
@@ -628,7 +628,7 @@
           "score": 0.66
         }
       ],
-      "resolvedAt": "2026-11-30T20:34:55Z",
+      "resolvedAt": "2026-12-01T08:36:11Z",
       "source": "steam",
       "convictionScore": 6,
       "lateEntry": true,
@@ -6057,6 +6057,59 @@
       "entryOdd": 1.38,
       "entryBook": "soft",
       "processVerdict": "JUSTIFIED"
+    },
+    {
+      "key": "ESP-14-540-546|Heimsieg",
+      "matchKey": "ESP-14-540-546",
+      "market": "Heimsieg",
+      "result": "LOSS",
+      "signals": [
+        {
+          "name": "lead_lag_bias",
+          "score": -2.42
+        },
+        {
+          "name": "form_trend",
+          "score": 2.17
+        },
+        {
+          "name": "lineup_signal",
+          "score": -1.81
+        },
+        {
+          "name": "form_rating",
+          "score": 1.4
+        },
+        {
+          "name": "topscorer_momentum",
+          "score": 0.92
+        },
+        {
+          "name": "transfer_shift",
+          "score": 0.48
+        },
+        {
+          "name": "venue_form",
+          "score": 2.86
+        },
+        {
+          "name": "betfair_money",
+          "score": 3.56
+        }
+      ],
+      "resolvedAt": "2026-12-01T08:36:08Z",
+      "source": "steam",
+      "convictionScore": 5,
+      "lateEntry": true,
+      "engineVersion": "v1",
+      "clvPP": -4.1,
+      "clvResolved": true,
+      "odds": 2.0,
+      "entryOdd": 2.0,
+      "entryBook": "soft",
+      "processVerdict": "UNLUCKY",
+      "clvFairPP": -1.54,
+      "clvBasis": "fair"
     },
     {
       "key": "ESP-14-541-542|Beide Teams treffen — Ja",
@@ -19377,7 +19430,7 @@
           "score": 2.05
         }
       ],
-      "resolvedAt": "2026-11-30T20:34:55Z",
+      "resolvedAt": "2026-12-01T08:36:11Z",
       "source": "steam",
       "convictionScore": 5,
       "lateEntry": true,
