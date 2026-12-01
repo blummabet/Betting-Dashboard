@@ -7,7 +7,7 @@
       "ok": false,
       "nFail": 1,
       "failures": [
-        "Close-Feed: jüngster Stand vor 449.6 h (> 12 h → Feed steht) · 1235 Märkte im File"
+        "Close-Feed: jüngster Stand vor 450.6 h (> 12 h → Feed steht) · 1233 Märkte im File"
       ],
       "note": "Jüngster erfasster Markt. Scan alle 30 Min — steht der Feed, sind Preise/CLV/Volumen alt."
     },
@@ -18,7 +18,7 @@
       "ok": false,
       "nFail": 1,
       "failures": [
-        "Auflösungs-Feed: jüngster Stand vor 442.6 h (> 12 h → Feed steht) · 27559 Auflösungen gesamt"
+        "Auflösungs-Feed: jüngster Stand vor 443.6 h (> 12 h → Feed steht) · 27559 Auflösungen gesamt"
       ],
       "note": "Jüngste Markt-Auflösung. Friert er ein, bleiben alle Positionen ewig offen."
     },
@@ -29,7 +29,7 @@
       "ok": false,
       "nFail": 1,
       "failures": [
-        "Wallet-Track: jüngster Stand vor 442.6 h (> 12 h → Feed steht) · 10389 Wallets bewertet"
+        "Wallet-Track: jüngster Stand vor 443.6 h (> 12 h → Feed steht) · 10389 Wallets bewertet"
       ],
       "note": "Grundlage der 'bewiesene Wallet'-Pushes — veraltet = Pushes auf alten Bilanzen."
     },
@@ -49,7 +49,7 @@
       "ok": false,
       "nFail": 1,
       "failures": [
-        "Juengster Kandidat ist 681 h alt (Grenze 24 h) — seit einem Tag kein Nachschub in Fußball, E-Sport, Tennis, Motorsport"
+        "Juengster Kandidat ist 682 h alt (Grenze 24 h) — seit einem Tag kein Nachschub in Fußball, E-Sport, Tennis, Motorsport"
       ],
       "note": "Misst den ZUFLUSS, nicht das Schreiben: die Datei kann stuendlich aktualisiert werden und trotzdem seit Tagen keinen neuen Kandidaten enthalten. Gesperrte Kategorien sind ausgenommen."
     },
@@ -96,9 +96,9 @@
       "ok": false,
       "nFail": 1,
       "failures": [
-        "39 von 116 Mehrweg-Splits abgeschnitten (34% > 30%) — das Blaettern kommt nicht durch. Jede Seiten-Aussage darauf waere unvollstaendig."
+        "39 von 115 Mehrweg-Splits abgeschnitten (34% > 30%) — das Blaettern kommt nicht durch. Jede Seiten-Aussage darauf waere unvollstaendig."
       ],
-      "note": "116 geprueft, davon 39 abgeschnitten"
+      "note": "115 geprueft, davon 39 abgeschnitten"
     },
     {
       "id": "settlement_alive",
@@ -134,7 +134,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "1235 Close-Zeilen mit absolutem Anpfiff geprueft."
+      "note": "1233 Close-Zeilen mit absolutem Anpfiff geprueft."
     },
     {
       "id": "resolutions_match_open_keys",
@@ -178,7 +178,7 @@
       "ok": false,
       "nFail": 2,
       "failures": [
-        "Backtest: jüngster Stand vor 442.6 h (> 12 h → Feed steht)",
+        "Backtest: jüngster Stand vor 443.6 h (> 12 h → Feed steht)",
         "Stichprobe auf n=0 geschrumpft (< 30) — Trefferquoten nicht belastbar"
       ],
       "note": "poly_money_broad muss frisch sein und n groß genug, sonst ist 'folgt dem Geld' Zufall."
@@ -212,5 +212,5 @@
     }
   ],
   "nFail": 8,
-  "generatedAt": "2026-12-01T06:11:46.874565+00:00"
+  "generatedAt": "2026-12-01T07:12:25.354879+00:00"
 }
