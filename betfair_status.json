@@ -31,11 +31,9 @@
       "id": "nahe_spiele_im_feed",
       "label": "Bald anpfeifende Spiele sind im Feed",
       "severity": "error",
-      "ok": false,
-      "nFail": 1,
-      "failures": [
-        "nur 74 von 93 Spielen mit Anpfiff in 6.0 h im Feed — fehlt u. a.: Real Tomayapo v Guabira (Bolivian Liga de Futbol Profesional); RS Gimnastica v Alaves (Spanish Copa del Rey); CE Europa v Rayo Vallecano (Spanish Copa del Rey)"
-      ],
+      "ok": true,
+      "nFail": 0,
+      "failures": [],
       "note": "Der Detail-Deckel darf den heutigen Abend nicht fuer die Vorschau opfern — am 12.10. fehlten alle Spiele der naechsten 6 h (Orsomarso, 11.904 € HZ)."
     },
     {
@@ -92,24 +90,25 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Kontingent: 55833 verbraucht, 4944167 uebrig"
+      "note": "Kontingent: 56700 verbraucht, 4943300 uebrig"
     },
     {
       "id": "anker_namensabgleich",
       "label": "Pinnacle-Anker scheitert nicht am eigenen Abgleich",
       "severity": "warn",
       "ok": false,
-      "nFail": 7,
+      "nFail": 8,
       "failures": [
-        "Al-Adalh v Al-Raed (KSA) (Saudi 1st Division): zeit — bester Kandidat „Al-Ahli v Al-Faisaly KSA FC“ · 72.8h Anpfiff-Abstand",
         "Al Tadhamon v Al Arabi Kuwait (Kuwaiti Premier League): zeit — bester Kandidat „Al-Shabab v Al-Ettifaq“ · 48.3h Anpfiff-Abstand",
         "Harborough Town v Radcliffe Borough (English National League North): name — bester Kandidat „Coventry City v Ipswich Town“",
         "Almere City v VVSB (Dutch Cup): name — bester Kandidat „Coventry City v Ipswich Town“",
         "Cardiff City U21 v Colchester United U21 (English U21 Pro Development League): zeit — bester Kandidat „Manchester City v Leeds United“ · 26.5h Anpfiff-Abstand",
         "Al Khor v Al Mu Aidar SC (Qatari Stars League 2): zeit — bester Kandidat „Al-Shabab v Al-Ettifaq“ · 46.2h Anpfiff-Abstand",
-        "Wycombe Wanderers U21 v Derby U21 (English U21 Premier League Cup): name — bester Kandidat „Barnsley v Wycombe Wanderers“"
+        "Wycombe Wanderers U21 v Derby U21 (English U21 Premier League Cup): name — bester Kandidat „Barnsley v Wycombe Wanderers“",
+        "Marine FC v Bedford Town (English National League North): name — bester Kandidat „Coventry City v Ipswich Town“",
+        "Al-Adalh v Al-Raed (KSA) (Saudi 1st Division): zeit — bester Kandidat „Al-Ahli v Al-Faisaly KSA FC“ · 72.8h Anpfiff-Abstand"
       ],
-      "note": "ohne Anker: kein_kandidat 61 · name 3 · zeit 4. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
+      "note": "ohne Anker: kein_kandidat 60 · name 4 · zeit 4. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
     },
     {
       "id": "pinnacle_nicht_verworfen",
@@ -193,6 +192,6 @@
       "note": "betfair_public_eval.py wertet Treffer/ROI der oeffentlichen Moneyflow-Signale aus. Nur geprueft, wenn die Datei einen Zeitstempel fuehrt."
     }
   ],
-  "nFail": 3,
-  "generatedAt": "2026-12-01T15:55:52.284921+00:00"
+  "nFail": 2,
+  "generatedAt": "2026-12-01T16:10:53.665462+00:00"
 }
