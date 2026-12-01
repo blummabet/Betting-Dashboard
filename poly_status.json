@@ -7,7 +7,7 @@
       "ok": false,
       "nFail": 1,
       "failures": [
-        "Close-Feed: jüngster Stand vor 454.6 h (> 12 h → Feed steht) · 1219 Märkte im File"
+        "Close-Feed: jüngster Stand vor 455.1 h (> 12 h → Feed steht) · 1216 Märkte im File"
       ],
       "note": "Jüngster erfasster Markt. Scan alle 30 Min — steht der Feed, sind Preise/CLV/Volumen alt."
     },
@@ -18,7 +18,7 @@
       "ok": false,
       "nFail": 1,
       "failures": [
-        "Auflösungs-Feed: jüngster Stand vor 447.6 h (> 12 h → Feed steht) · 27559 Auflösungen gesamt"
+        "Auflösungs-Feed: jüngster Stand vor 448.1 h (> 12 h → Feed steht) · 27559 Auflösungen gesamt"
       ],
       "note": "Jüngste Markt-Auflösung. Friert er ein, bleiben alle Positionen ewig offen."
     },
@@ -29,7 +29,7 @@
       "ok": false,
       "nFail": 1,
       "failures": [
-        "Wallet-Track: jüngster Stand vor 447.6 h (> 12 h → Feed steht) · 10389 Wallets bewertet"
+        "Wallet-Track: jüngster Stand vor 448.1 h (> 12 h → Feed steht) · 10389 Wallets bewertet"
       ],
       "note": "Grundlage der 'bewiesene Wallet'-Pushes — veraltet = Pushes auf alten Bilanzen."
     },
@@ -96,9 +96,9 @@
       "ok": false,
       "nFail": 1,
       "failures": [
-        "37 von 110 Mehrweg-Splits abgeschnitten (34% > 30%) — das Blaettern kommt nicht durch. Jede Seiten-Aussage darauf waere unvollstaendig."
+        "37 von 108 Mehrweg-Splits abgeschnitten (34% > 30%) — das Blaettern kommt nicht durch. Jede Seiten-Aussage darauf waere unvollstaendig."
       ],
-      "note": "110 geprueft, davon 37 abgeschnitten"
+      "note": "108 geprueft, davon 37 abgeschnitten"
     },
     {
       "id": "settlement_alive",
@@ -134,7 +134,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "1219 Close-Zeilen mit absolutem Anpfiff geprueft."
+      "note": "1216 Close-Zeilen mit absolutem Anpfiff geprueft."
     },
     {
       "id": "resolutions_match_open_keys",
@@ -178,7 +178,7 @@
       "ok": false,
       "nFail": 2,
       "failures": [
-        "Backtest: jüngster Stand vor 447.6 h (> 12 h → Feed steht)",
+        "Backtest: jüngster Stand vor 448.1 h (> 12 h → Feed steht)",
         "Stichprobe auf n=0 geschrumpft (< 30) — Trefferquoten nicht belastbar"
       ],
       "note": "poly_money_broad muss frisch sein und n groß genug, sonst ist 'folgt dem Geld' Zufall."
@@ -212,5 +212,5 @@
     }
   ],
   "nFail": 8,
-  "generatedAt": "2026-12-01T11:12:18.694393+00:00"
+  "generatedAt": "2026-12-01T11:42:40.884316+00:00"
 }
