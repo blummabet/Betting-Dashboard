@@ -88,19 +88,20 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Kontingent: 89044 verbraucht, 4910956 uebrig"
+      "note": "Kontingent: 89842 verbraucht, 4910158 uebrig"
     },
     {
       "id": "anker_namensabgleich",
       "label": "Pinnacle-Anker scheitert nicht am eigenen Abgleich",
       "severity": "warn",
       "ok": false,
-      "nFail": 2,
+      "nFail": 3,
       "failures": [
         "Sunderland U21 v Anderlecht (Res) (Other Competitions Soccer): name — bester Kandidat „Liverpool v Sunderland“",
-        "Man Utd U21 v Juventus Turin U21 (Other Competitions Soccer): name — bester Kandidat „Newcastle United v Manchester United“"
+        "Man Utd U21 v Juventus Turin U21 (Other Competitions Soccer): name — bester Kandidat „Newcastle United v Manchester United“",
+        "Stade Lausanne-Ouchy v Sion (Swiss Cup): zeit — bester Kandidat „FC Lausanne-Sport v FC Sion“ · 93.5h Anpfiff-Abstand"
       ],
-      "note": "ohne Anker: kein_kandidat 87 · name 2. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
+      "note": "ohne Anker: kein_kandidat 100 · kein_pinnacle 1 · name 2 · zeit 1. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
     },
     {
       "id": "pinnacle_nicht_verworfen",
@@ -118,7 +119,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Totals: 3 gewollt, 3 abgerufen, 0 mit Daten"
+      "note": "Totals: 4 gewollt, 4 abgerufen, 0 mit Daten"
     },
     {
       "id": "consensus_anchor_coverage",
@@ -185,5 +186,5 @@
     }
   ],
   "nFail": 1,
-  "generatedAt": "2026-12-02T01:41:40.270067+00:00"
+  "generatedAt": "2026-12-02T01:56:55.138317+00:00"
 }
