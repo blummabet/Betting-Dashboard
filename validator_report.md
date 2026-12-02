@@ -1,11 +1,11 @@
-# 🟡 Picks Validator — 02.12.2026 07:51
+# 🟡 Picks Validator — 02.12.2026 15:26
 
 **78 Spiele geprüft** · 🔴 0 Fehler · 🟡 52 Warnungen · 🔵 231 Hinweise
 
 ```
 =================================================================
   🐕 CocoBet — Picks Logik-Check
-  02.12.2026 07:51
+  02.12.2026 15:26
   Filter: nächste 3 Tag(e)
 =================================================================
 
@@ -93,7 +93,7 @@
      Liga-Baserate=3.5 → Poisson FV für Über 4.5 Karten = 27.5%. JS-FV-Gate blockt falls Bookie-Quote zu kurz — aber refAvg kann das Bild drehen. Kein refAvg im Validator — JS-Ergebnis zählt, dieser Check ist nur Hinweis.
   🔵 HINWEIS [TEAM_OVER_HOME_LOW_FV]
      📅 05.12.2026  NK Slaven Belupo vs HNK Hajduk Split
-     NK Slaven Belupo expH≈1.15 (statischer Proxy) → FV über 1.5 = 31.9%. JS-expH aus xG/Att-Strength typischerweise höher — Gate greift dort zuverlässiger.
+     NK Slaven Belupo expH≈1.05 (statischer Proxy) → FV über 1.5 = 28.3%. JS-expH aus xG/Att-Strength typischerweise höher — Gate greift dort zuverlässiger.
 
 ─────────────────────────────────────────────────────────────────
   🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League  (rl=25)
