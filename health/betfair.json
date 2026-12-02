@@ -1,15 +1,15 @@
 {
   "slug": "betfair",
   "workflow": "🟡 Betfair Radar (Betwatch)",
-  "updatedAt": "2026-12-02T18:28:59.260544+00:00",
+  "updatedAt": "2026-12-02T18:58:58.972273+00:00",
   "ok": true,
   "kadenz": {
     "nLaeufe": 20,
-    "spanneH": 4.8,
-    "proTag": 95.7,
+    "spanneH": 5.0,
+    "proTag": 91.0,
     "lueckeMinMin": 14.3,
     "lueckeMedianMin": 15.2,
-    "lueckeMaxMin": 15.6,
+    "lueckeMaxMin": 30.0,
     "sollProTag": null,
     "liefergradPct": null,
     "fensterMin": null,
@@ -21,9 +21,24 @@
     "verdraengt": 0,
     "spanneH": 696.8,
     "erzeugtProTag": 3.4,
-    "widerspruch": "erzeugtProTag 3.4 gegen eine gemessene Kadenz von 95.7/Tag (Faktor 28.1) — die Kadenz ist gegen betfair und poly-global auf ein Prozent geprueft, diese Zahl nicht. NICHT als Beleg verwenden."
+    "widerspruch": "erzeugtProTag 3.4 gegen eine gemessene Kadenz von 91.0/Tag (Faktor 26.8) — die Kadenz ist gegen betfair und poly-global auf ein Prozent geprueft, diese Zahl nicht. NICHT als Beleg verwenden."
   },
   "runs": [
+    {
+      "ts": "2026-12-02T18:58:58.972273+00:00",
+      "workflow": "🟡 Betfair Radar (Betwatch)",
+      "runId": "46945645650",
+      "runUrl": "https://github.com/blummabet/Betting-Dashboard/actions/runs/46945645650",
+      "nSteps": 43,
+      "apiError": null,
+      "ok": true,
+      "failures": [],
+      "createdAt": "2026-12-02T18:57:22Z",
+      "startedAt": "2026-12-02T18:57:22Z",
+      "wartetS": 0.0,
+      "laeuftSeitS": 97.0,
+      "event": "workflow_dispatch"
+    },
     {
       "ts": "2026-12-02T18:28:59.260544+00:00",
       "workflow": "🟡 Betfair Radar (Betwatch)",
@@ -307,21 +322,6 @@
       "startedAt": "2026-12-02T13:56:43Z",
       "wartetS": 0.0,
       "laeuftSeitS": 94.9,
-      "event": "workflow_dispatch"
-    },
-    {
-      "ts": "2026-12-02T13:43:06.635382+00:00",
-      "workflow": "🟡 Betfair Radar (Betwatch)",
-      "runId": "46894225872",
-      "runUrl": "https://github.com/blummabet/Betting-Dashboard/actions/runs/46894225872",
-      "nSteps": 43,
-      "apiError": null,
-      "ok": true,
-      "failures": [],
-      "createdAt": "2026-12-02T13:41:41Z",
-      "startedAt": "2026-12-02T13:41:41Z",
-      "wartetS": 0.0,
-      "laeuftSeitS": 85.6,
       "event": "workflow_dispatch"
     }
   ]
