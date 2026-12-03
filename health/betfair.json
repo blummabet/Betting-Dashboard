@@ -1,14 +1,14 @@
 {
   "slug": "betfair",
   "workflow": "🟡 Betfair Radar (Betwatch)",
-  "updatedAt": "2026-12-03T18:16:55.749055+00:00",
+  "updatedAt": "2026-12-03T18:32:21.074563+00:00",
   "ok": true,
   "kadenz": {
     "nLaeufe": 20,
     "spanneH": 4.8,
-    "proTag": 95.8,
+    "proTag": 95.6,
     "lueckeMinMin": 14.6,
-    "lueckeMedianMin": 14.9,
+    "lueckeMedianMin": 15.0,
     "lueckeMaxMin": 15.7,
     "sollProTag": null,
     "liefergradPct": null,
@@ -21,9 +21,24 @@
     "verdraengt": 0,
     "spanneH": 712.3,
     "erzeugtProTag": 3.4,
-    "widerspruch": "erzeugtProTag 3.4 gegen eine gemessene Kadenz von 95.8/Tag (Faktor 28.2) — die Kadenz ist gegen betfair und poly-global auf ein Prozent geprueft, diese Zahl nicht. NICHT als Beleg verwenden."
+    "widerspruch": "erzeugtProTag 3.4 gegen eine gemessene Kadenz von 95.6/Tag (Faktor 28.1) — die Kadenz ist gegen betfair und poly-global auf ein Prozent geprueft, diese Zahl nicht. NICHT als Beleg verwenden."
   },
   "runs": [
+    {
+      "ts": "2026-12-03T18:32:21.074563+00:00",
+      "workflow": "🟡 Betfair Radar (Betwatch)",
+      "runId": "47174525094",
+      "runUrl": "https://github.com/blummabet/Betting-Dashboard/actions/runs/47174525094",
+      "nSteps": 43,
+      "apiError": null,
+      "ok": true,
+      "failures": [],
+      "createdAt": "2026-12-03T18:30:16Z",
+      "startedAt": "2026-12-03T18:30:16Z",
+      "wartetS": 0.0,
+      "laeuftSeitS": 125.1,
+      "event": "workflow_dispatch"
+    },
     {
       "ts": "2026-12-03T18:16:55.749055+00:00",
       "workflow": "🟡 Betfair Radar (Betwatch)",
@@ -307,21 +322,6 @@
       "startedAt": "2026-12-03T13:44:39Z",
       "wartetS": 0.0,
       "laeuftSeitS": 90.7,
-      "event": "workflow_dispatch"
-    },
-    {
-      "ts": "2026-12-03T13:31:28.397664+00:00",
-      "workflow": "🟡 Betfair Radar (Betwatch)",
-      "runId": "47116257274",
-      "runUrl": "https://github.com/blummabet/Betting-Dashboard/actions/runs/47116257274",
-      "nSteps": 43,
-      "apiError": null,
-      "ok": true,
-      "failures": [],
-      "createdAt": "2026-12-03T13:29:38Z",
-      "startedAt": "2026-12-03T13:29:38Z",
-      "wartetS": 0.0,
-      "laeuftSeitS": 110.4,
       "event": "workflow_dispatch"
     }
   ]
