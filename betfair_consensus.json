@@ -1,5 +1,5 @@
 {
-"generatedAt": "2026-12-03T21:31:43.385100+00:00",
+"generatedAt": "2026-12-03T21:46:51.640260+00:00",
 "count": 17,
 "covered": 16,
 "leaguesKuratiert": [
@@ -51,9 +51,7 @@
 "English Premier League",
 "French Ligue 1",
 "German Bundesliga",
-"Italian Coppa Italia",
 "Italian Serie A",
-"Spanish Copa del Rey",
 "Spanish La Liga"
 ],
 "leaguesMitTotals": [],
@@ -61,20 +59,20 @@
 "oddsKeysMitDaten": 42,
 "oddsEvents": 438,
 "oddsTotals": {
-"versucht": 7,
+"versucht": 6,
 "mitDaten": 0,
 "events": 0,
-"gewollt": 7,
+"gewollt": 6,
 "ausgelassen": 0
 },
 "oddsKontingent": {
-"used": 232322,
-"remaining": 4767678,
+"used": 233122,
+"remaining": 4766878,
 "letzterFehler": null,
 "netzFehler": 0,
 "letzterNetzfehler": null
 },
-"ankerQuote": 0.966,
+"ankerQuote": 0.949,
 "games": [
 {
 "matchId": "36348361",
@@ -86,24 +84,24 @@
 "live": true,
 "moneySide": "home",
 "moneyName": "Tottenham",
-"moneySharePct": 58,
-"moneyOdd": 3.6,
-"moneyDir": "in",
-"totVol": 5304217,
-"pinnOdd": 2.93,
-"softOdd": 3.2,
+"moneySharePct": 55,
+"moneyOdd": 8.2,
+"moneyDir": "out",
+"totVol": 5722624,
+"pinnOdd": 3.87,
+"softOdd": 6.45,
 "softN": 40,
 "poly": null,
 "pinn": {
-"home": 0.3247,
-"draw": 0.4733,
-"away": 0.202,
+"home": 0.2458,
+"draw": 0.5837,
+"away": 0.1705,
 "fav": "draw"
 },
 "soft": {
-"home": 0.2851,
-"draw": 0.5294,
-"away": 0.1855,
+"home": 0.1491,
+"draw": 0.7415,
+"away": 0.1094,
 "fav": "draw",
 "n": 40
 },
@@ -123,32 +121,36 @@
 "live": true,
 "moneySide": "home",
 "moneyName": "Juventus",
-"moneySharePct": 92,
-"moneyOdd": 1.2,
+"moneySharePct": 93,
+"moneyOdd": 1.09,
 "moneyDir": "in",
-"totVol": 934098,
-"pinnOdd": 1.17,
-"softOdd": 1.15,
-"softN": 26,
+"totVol": 1075967,
+"pinnOdd": null,
+"softOdd": 1.07,
+"softN": 25,
 "poly": null,
-"pinn": {
-"home": 0.8145,
-"draw": 0.1544,
-"away": 0.0311,
-"fav": "home"
-},
+"pinn": null,
 "soft": {
-"home": 0.8095,
-"draw": 0.1571,
-"away": 0.0334,
+"home": 0.8794,
+"draw": 0.1081,
+"away": 0.0126,
 "fav": "home",
-"n": 26
+"n": 25
 },
 "pinnMovePP": null,
 "pinnMove": null,
 "verdict": "konsens",
 "agree": true,
-"pinnTotals": null
+"pinnTotals": null,
+"ankerGrund": {
+"spiel": "Juventus v Sassuolo",
+"grund": "kein_pinnacle",
+"kandidat": "Juventus v Sassuolo",
+"key": "soccer_italy_coppa_italia",
+"nSoft": 25,
+"pinnacleImEvent": false,
+"nBuecher": 25
+}
 },
 {
 "matchId": "36381213",
@@ -160,32 +162,77 @@
 "live": true,
 "moneySide": "away",
 "moneyName": "Valencia",
-"moneySharePct": 86,
-"moneyOdd": 1.04,
+"moneySharePct": 88,
+"moneyOdd": 1.01,
 "moneyDir": "in",
-"totVol": 214093,
-"pinnOdd": 1.23,
-"softOdd": 1.02,
-"softN": 18,
+"totVol": 241118,
+"pinnOdd": null,
+"softOdd": 1.0,
+"softN": 12,
 "poly": null,
-"pinn": {
-"home": 0.0493,
-"draw": 0.192,
-"away": 0.7587,
-"fav": "away"
-},
+"pinn": null,
 "soft": {
-"home": 0.0249,
-"draw": 0.0646,
-"away": 0.9104,
+"home": 0.0039,
+"draw": 0.0184,
+"away": 0.9777,
 "fav": "away",
-"n": 18
+"n": 12
 },
 "pinnMovePP": null,
 "pinnMove": null,
 "verdict": "konsens",
 "agree": true,
-"pinnTotals": null
+"pinnTotals": null,
+"ankerGrund": {
+"spiel": "Real Jaen v Valencia",
+"grund": "kein_pinnacle",
+"kandidat": "Real Jaen v Valencia",
+"key": "soccer_spain_copa_del_rey",
+"nSoft": 12,
+"pinnacleImEvent": false,
+"nBuecher": 12
+}
+},
+{
+"matchId": "36381354",
+"home": "CD Coria",
+"away": "Malaga",
+"league": "Spanish Copa del Rey",
+"country": "ES",
+"kickoff": "2026-12-03T20:00:00Z",
+"live": true,
+"moneySide": "away",
+"moneyName": "Malaga",
+"moneySharePct": 83,
+"moneyOdd": 1.01,
+"moneyDir": "in",
+"totVol": 160556,
+"pinnOdd": null,
+"softOdd": 1.06,
+"softN": 13,
+"poly": null,
+"pinn": null,
+"soft": {
+"home": 0.0279,
+"draw": 0.0906,
+"away": 0.8815,
+"fav": "away",
+"n": 13
+},
+"pinnMovePP": null,
+"pinnMove": null,
+"verdict": "konsens",
+"agree": true,
+"pinnTotals": null,
+"ankerGrund": {
+"spiel": "CD Coria v Malaga",
+"grund": "kein_pinnacle",
+"kandidat": "CD Coria v Málaga",
+"key": "soccer_spain_copa_del_rey",
+"nSoft": 13,
+"pinnacleImEvent": false,
+"nBuecher": 13
+}
 },
 {
 "matchId": "36352788",
@@ -231,43 +278,6 @@
 "pinnTotals": null
 },
 {
-"matchId": "36381354",
-"home": "CD Coria",
-"away": "Malaga",
-"league": "Spanish Copa del Rey",
-"country": "ES",
-"kickoff": "2026-12-03T20:00:00Z",
-"live": true,
-"moneySide": "away",
-"moneyName": "Malaga",
-"moneySharePct": 84,
-"moneyOdd": 1.19,
-"moneyDir": "in",
-"totVol": 136089,
-"pinnOdd": 1.17,
-"softOdd": 1.14,
-"softN": 21,
-"poly": null,
-"pinn": {
-"home": 0.0391,
-"draw": 0.1646,
-"away": 0.7963,
-"fav": "away"
-},
-"soft": {
-"home": 0.0306,
-"draw": 0.1586,
-"away": 0.8108,
-"fav": "away",
-"n": 21
-},
-"pinnMovePP": null,
-"pinnMove": null,
-"verdict": "konsens",
-"agree": true,
-"pinnTotals": null
-},
-{
 "matchId": "36353370",
 "home": "Barcelona",
 "away": "Celta Vigo",
@@ -280,7 +290,7 @@
 "moneySharePct": 98,
 "moneyOdd": 1.18,
 "moneyDir": "flat",
-"totVol": 124919,
+"totVol": 128382,
 "pinnOdd": 1.16,
 "softOdd": 1.15,
 "softN": 45,
@@ -292,8 +302,8 @@
 "fav": "home"
 },
 "soft": {
-"home": 0.8186,
-"draw": 0.1081,
+"home": 0.819,
+"draw": 0.1077,
 "away": 0.0733,
 "fav": "home",
 "n": 45
@@ -323,16 +333,16 @@
 "moneySharePct": 86,
 "moneyOdd": 1.01,
 "moneyDir": "flat",
-"totVol": 109731,
+"totVol": 110273,
 "pinnOdd": null,
-"softOdd": 1.0,
+"softOdd": 1.01,
 "softN": 4,
 "poly": null,
 "pinn": null,
 "soft": {
-"home": 0.7468,
-"draw": 0.0048,
-"away": 0.2483,
+"home": 0.6643,
+"draw": 0.1678,
+"away": 0.1678,
 "fav": "home",
 "n": 4
 },
@@ -361,10 +371,10 @@
 "live": false,
 "moneySide": "home",
 "moneyName": "Alaves",
-"moneySharePct": 80,
-"moneyOdd": 1.98,
+"moneySharePct": 79,
+"moneyOdd": 1.97,
 "moneyDir": "in",
-"totVol": 106487,
+"totVol": 107672,
 "pinnOdd": 1.94,
 "softOdd": 1.92,
 "softN": 45,
@@ -407,16 +417,16 @@
 "moneySharePct": 93,
 "moneyOdd": 1.01,
 "moneyDir": "flat",
-"totVol": 81910,
+"totVol": 81925,
 "pinnOdd": null,
 "softOdd": 1.0,
 "softN": 4,
 "poly": null,
 "pinn": null,
 "soft": {
-"home": 0.248,
-"draw": 0.0085,
-"away": 0.7435,
+"home": 0.2485,
+"draw": 0.0015,
+"away": 0.75,
 "fav": "away",
 "n": 4
 },
@@ -446,11 +456,11 @@
 "moneySide": "away",
 "moneyName": "Roma",
 "moneySharePct": 80,
-"moneyOdd": 1.76,
-"moneyDir": "in",
-"totVol": 62557,
+"moneyOdd": 1.77,
+"moneyDir": "out",
+"totVol": 62705,
 "pinnOdd": 1.74,
-"softOdd": 1.69,
+"softOdd": 1.68,
 "softN": 50,
 "poly": null,
 "pinn": {
@@ -460,9 +470,9 @@
 "fav": "away"
 },
 "soft": {
-"home": 0.2038,
-"draw": 0.2373,
-"away": 0.5589,
+"home": 0.2032,
+"draw": 0.237,
+"away": 0.5598,
 "fav": "away",
 "n": 50
 },
@@ -491,7 +501,7 @@
 "moneySharePct": 67,
 "moneyOdd": 1.6,
 "moneyDir": "flat",
-"totVol": 50347,
+"totVol": 51051,
 "pinnOdd": 1.56,
 "softOdd": 1.52,
 "softN": 50,
@@ -503,9 +513,9 @@
 "fav": "home"
 },
 "soft": {
-"home": 0.6234,
-"draw": 0.204,
-"away": 0.1726,
+"home": 0.6226,
+"draw": 0.2042,
+"away": 0.1732,
 "fav": "home",
 "n": 50
 },
@@ -531,10 +541,10 @@
 "live": false,
 "moneySide": "home",
 "moneyName": "Freiburg",
-"moneySharePct": 86,
+"moneySharePct": 87,
 "moneyOdd": 1.89,
-"moneyDir": "in",
-"totVol": 39783,
+"moneyDir": "flat",
+"totVol": 40633,
 "pinnOdd": 1.88,
 "softOdd": 1.83,
 "softN": 48,
@@ -546,9 +556,9 @@
 "fav": "home"
 },
 "soft": {
-"home": 0.5134,
-"draw": 0.2364,
-"away": 0.2501,
+"home": 0.5135,
+"draw": 0.2365,
+"away": 0.25,
 "fav": "home",
 "n": 48
 },
@@ -577,7 +587,7 @@
 "moneySharePct": 47,
 "moneyOdd": 4.4,
 "moneyDir": "flat",
-"totVol": 35457,
+"totVol": 35575,
 "pinnOdd": 3.97,
 "softOdd": 3.75,
 "softN": 49,
@@ -608,6 +618,49 @@
 "pinnTotals": null
 },
 {
+"matchId": "36352791",
+"home": "Lille",
+"away": "Auxerre",
+"league": "French Ligue 1",
+"country": "FR",
+"kickoff": "2026-12-05T16:15:00Z",
+"live": false,
+"moneySide": "home",
+"moneyName": "Lille",
+"moneySharePct": 95,
+"moneyOdd": 1.49,
+"moneyDir": "out",
+"totVol": 28256,
+"pinnOdd": 1.48,
+"softOdd": 1.47,
+"softN": 47,
+"poly": null,
+"pinn": {
+"home": 0.6537,
+"draw": 0.2094,
+"away": 0.1368,
+"fav": "home"
+},
+"soft": {
+"home": 0.6404,
+"draw": 0.2146,
+"away": 0.145,
+"fav": "home",
+"n": 47
+},
+"pinnMovePP": 0.2,
+"pinnMove": {
+"movePP": 0.2,
+"stepPP": 0.0,
+"n": 8,
+"move": false,
+"laeuft": false
+},
+"verdict": "konsens",
+"agree": true,
+"pinnTotals": null
+},
+{
 "matchId": "36352795",
 "home": "Toulouse",
 "away": "Paris St-G",
@@ -620,7 +673,7 @@
 "moneySharePct": 89,
 "moneyOdd": 1.5,
 "moneyDir": "flat",
-"totVol": 27981,
+"totVol": 28129,
 "pinnOdd": 1.46,
 "softOdd": 1.44,
 "softN": 47,
@@ -632,9 +685,9 @@
 "fav": "away"
 },
 "soft": {
-"home": 0.159,
+"home": 0.1584,
 "draw": 0.1913,
-"away": 0.6497,
+"away": 0.6503,
 "fav": "away",
 "n": 47
 },
@@ -642,50 +695,7 @@
 "pinnMove": {
 "movePP": 0.4,
 "stepPP": 0.0,
-"n": 9,
-"move": false,
-"laeuft": false
-},
-"verdict": "konsens",
-"agree": true,
-"pinnTotals": null
-},
-{
-"matchId": "36352791",
-"home": "Lille",
-"away": "Auxerre",
-"league": "French Ligue 1",
-"country": "FR",
-"kickoff": "2026-12-05T16:15:00Z",
-"live": false,
-"moneySide": "home",
-"moneyName": "Lille",
-"moneySharePct": 95,
-"moneyOdd": 1.48,
-"moneyDir": "flat",
-"totVol": 27960,
-"pinnOdd": 1.48,
-"softOdd": 1.47,
-"softN": 47,
-"poly": null,
-"pinn": {
-"home": 0.6537,
-"draw": 0.2094,
-"away": 0.1368,
-"fav": "home"
-},
-"soft": {
-"home": 0.6403,
-"draw": 0.2146,
-"away": 0.1451,
-"fav": "home",
-"n": 47
-},
-"pinnMovePP": 0.2,
-"pinnMove": {
-"movePP": 0.2,
-"stepPP": 0.0,
-"n": 7,
+"n": 10,
 "move": false,
 "laeuft": false
 },
@@ -718,7 +728,7 @@
 "fav": "home"
 },
 "soft": {
-"home": 0.5327,
+"home": 0.5326,
 "draw": 0.2524,
 "away": 0.2149,
 "fav": "home",
@@ -728,7 +738,7 @@
 "pinnMove": {
 "movePP": -1.7,
 "stepPP": -0.0,
-"n": 11,
+"n": 12,
 "move": true,
 "laeuft": false
 },
@@ -747,9 +757,9 @@
 "moneySide": "home",
 "moneyName": "Ajax",
 "moneySharePct": 97,
-"moneyOdd": 1.02,
-"moneyDir": "out",
-"totVol": 121304,
+"moneyOdd": 1.01,
+"moneyDir": "in",
+"totVol": 121535,
 "pinnOdd": null,
 "softOdd": null,
 "softN": null,
@@ -770,12 +780,12 @@
 ],
 "ankerN": 59,
 "ankerNOffen": 117,
-"ankerMit": 57,
+"ankerMit": 56,
 "ankerDiagnose": {
 "nach": {
 "kein_kandidat": 54,
 "name": 2,
-"kein_pinnacle": 2
+"kein_pinnacle": 5
 },
 "beispiele": [
 {
@@ -795,6 +805,39 @@
 "grund": "name",
 "matchId": "36353372",
 "liga": "German Bundesliga"
+},
+{
+"spiel": "Juventus v Sassuolo",
+"grund": "kein_pinnacle",
+"kandidat": "Juventus v Sassuolo",
+"key": "soccer_italy_coppa_italia",
+"nSoft": 25,
+"pinnacleImEvent": false,
+"nBuecher": 25,
+"matchId": "36358395",
+"liga": "Italian Coppa Italia"
+},
+{
+"spiel": "Real Jaen v Valencia",
+"grund": "kein_pinnacle",
+"kandidat": "Real Jaen v Valencia",
+"key": "soccer_spain_copa_del_rey",
+"nSoft": 12,
+"pinnacleImEvent": false,
+"nBuecher": 12,
+"matchId": "36381213",
+"liga": "Spanish Copa del Rey"
+},
+{
+"spiel": "CD Coria v Malaga",
+"grund": "kein_pinnacle",
+"kandidat": "CD Coria v Málaga",
+"key": "soccer_spain_copa_del_rey",
+"nSoft": 13,
+"pinnacleImEvent": false,
+"nBuecher": 13,
+"matchId": "36381354",
+"liga": "Spanish Copa del Rey"
 },
 {
 "spiel": "Zaragoza v Burgos",
