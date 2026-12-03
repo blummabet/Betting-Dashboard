@@ -2,8 +2,8 @@
   "_meta": {
     "description": "Append-only Lern-Gedächtnis: je aufgelöster Card-Pick ein Snapshot der gefeuerten Signale + Outcome. Quelle für update_signal_weights.py (Bayesian-Loop). Dedup nach matchKey|market.",
     "version": "1.0",
-    "updated_at": "2026-12-02T15:09:48Z",
-    "total_records": 414,
+    "updated_at": "2026-12-03T07:19:30Z",
+    "total_records": 417,
     "oddsBackfilled": "2026-09-06 — Quote/entryOdd aus den Pick-Dateien nachgetragen; der Ledger trug sie nie (0 von 318)."
   },
   "records": [
@@ -628,7 +628,7 @@
           "score": 0.66
         }
       ],
-      "resolvedAt": "2026-12-02T15:09:47Z",
+      "resolvedAt": "2026-12-03T07:19:29Z",
       "source": "steam",
       "convictionScore": 6,
       "lateEntry": true,
@@ -1474,6 +1474,157 @@
       "entryBook": "soft",
       "processVerdict": "JUSTIFIED",
       "clvFairPP": 0.17,
+      "clvBasis": "fair"
+    },
+    {
+      "key": "ENG-13-34-33|Doppelte Chance — 1X",
+      "matchKey": "ENG-13-34-33",
+      "market": "Doppelte Chance — 1X",
+      "result": "WIN",
+      "signals": [
+        {
+          "name": "form_trend",
+          "score": 2.23
+        },
+        {
+          "name": "h2h_pattern",
+          "score": 0.6
+        },
+        {
+          "name": "xg_strength",
+          "score": 1.1
+        },
+        {
+          "name": "lineup_signal",
+          "score": -1.05
+        },
+        {
+          "name": "chance_creation",
+          "score": -0.87
+        },
+        {
+          "name": "form_rating",
+          "score": 2.0
+        },
+        {
+          "name": "fixture_congestion",
+          "score": -0.52
+        },
+        {
+          "name": "move_following",
+          "score": 1.2
+        }
+      ],
+      "resolvedAt": "2026-12-03T07:19:21Z",
+      "source": "steam",
+      "convictionScore": 6,
+      "lateEntry": true,
+      "engineVersion": "v1",
+      "clvPP": -2.64,
+      "clvResolved": true,
+      "odds": 1.47,
+      "entryOdd": 1.47,
+      "entryBook": "soft",
+      "processVerdict": "JUSTIFIED",
+      "clvBasis": "roh"
+    },
+    {
+      "key": "ENG-13-40-746|AH Heim −1",
+      "matchKey": "ENG-13-40-746",
+      "market": "AH Heim −1",
+      "result": "VOID",
+      "signals": [
+        {
+          "name": "form_trend",
+          "score": 4.83
+        },
+        {
+          "name": "h2h_pattern",
+          "score": 1.2
+        },
+        {
+          "name": "xg_strength",
+          "score": 1.16
+        },
+        {
+          "name": "chance_creation",
+          "score": 5.59
+        },
+        {
+          "name": "form_rating",
+          "score": 2.29
+        },
+        {
+          "name": "topscorer_momentum",
+          "score": 0.36
+        },
+        {
+          "name": "transfer_shift",
+          "score": 1.2
+        },
+        {
+          "name": "move_following",
+          "score": 2.0
+        },
+        {
+          "name": "betfair_money",
+          "score": 3.02
+        }
+      ],
+      "resolvedAt": "2026-12-03T07:19:21Z",
+      "source": "steam",
+      "convictionScore": 5,
+      "lateEntry": true,
+      "engineVersion": "v1",
+      "clvPP": 0.0,
+      "clvResolved": false,
+      "odds": 1.75,
+      "entryOdd": 1.75,
+      "entryBook": "pini"
+    },
+    {
+      "key": "ENG-13-49-52|Unter 3.5 Tore",
+      "matchKey": "ENG-13-49-52",
+      "market": "Unter 3.5 Tore",
+      "result": "WIN",
+      "signals": [
+        {
+          "name": "injury",
+          "score": 1.75
+        },
+        {
+          "name": "h2h_pattern",
+          "score": 2.6
+        },
+        {
+          "name": "lineup_signal",
+          "score": 3.75
+        },
+        {
+          "name": "fixture_congestion",
+          "score": 0.45
+        },
+        {
+          "name": "topscorer_momentum",
+          "score": -0.42
+        },
+        {
+          "name": "transfer_shift",
+          "score": 0.6
+        }
+      ],
+      "resolvedAt": "2026-12-03T07:19:21Z",
+      "source": "steam",
+      "convictionScore": 6,
+      "lateEntry": true,
+      "engineVersion": "v1",
+      "clvPP": -2.46,
+      "clvResolved": true,
+      "odds": 1.65,
+      "entryOdd": 1.65,
+      "entryBook": "soft",
+      "processVerdict": "JUSTIFIED",
+      "clvFairPP": 0.34,
       "clvBasis": "fair"
     },
     {
@@ -19430,7 +19581,7 @@
           "score": 2.05
         }
       ],
-      "resolvedAt": "2026-12-02T15:09:47Z",
+      "resolvedAt": "2026-12-03T07:19:29Z",
       "source": "steam",
       "convictionScore": 5,
       "lateEntry": true,

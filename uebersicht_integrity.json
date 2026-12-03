@@ -171,41 +171,41 @@
       "failures": [],
       "nFail": 0,
       "ok": true,
-      "hinweis": "65 Picks im Fenster, 20 % ohne Preis-Signal."
+      "hinweis": "68 Picks im Fenster, 21 % ohne Preis-Signal."
     },
     {
       "label": "Stumme Signale: wer hat nie gefeuert?",
       "severity": "warn",
       "failures": [
-        "polymarket_sharp: 0 Feuerungen in 586 abgerechneten Picks — entweder ohne Zustaendigkeit in diesem Datensatz oder stumm defekt (wie polymarket_sharp bis 06.09.)",
+        "polymarket_sharp: 0 Feuerungen in 589 abgerechneten Picks — entweder ohne Zustaendigkeit in diesem Datensatz oder stumm defekt (wie polymarket_sharp bis 06.09.)",
         "betfair_coherence: stumm, aber erklaert — 07.09.2026 gemessen: seit der Fit-Schranke (MAX_RMSE 0,02 + Leave-one-out, 06.09.) feuert es fast nie — richtigerweise. Ueber 633 Sprossen aus 150 Spielen blieben 8 echte Kanten >= 4 pp, alle in duennen Ligen (Kasachstan, Litauen, Norwegen 2, Estland), keine einzige in den Top 5. Die Betfair-Tormarkt-Leiter ist auf unserer Aufloesung arbitragefrei.",
         "game_state_openness: stumm, aber erklaert — 07.09.2026 gemessen: braucht asymmetrische Verzweiflung spaet in der Saison. Aktuell Spieltag 3-4 von 34-38, also 34 Runden offen — der Tabellendruck ist per Konstruktion nahe null. Vor dem Winter ist Stille hier der richtige Zustand."
       ],
       "nFail": 3,
       "ok": false,
-      "hinweis": "9 von 33 Signalen schweigen ueber 586 Picks — davon 6 bewusst abgeschaltet (altitude_signal, incentive_signal, pressure_index, steam_lag, travel_burden, weather_signal), 3 an und trotzdem stumm."
+      "hinweis": "9 von 33 Signalen schweigen ueber 589 Picks — davon 6 bewusst abgeschaltet (altitude_signal, incentive_signal, pressure_index, steam_lag, travel_burden, weather_signal), 3 an und trotzdem stumm."
     },
     {
       "label": "Signal-Bilanz: schadet ein Signal belegt?",
       "severity": "warn",
       "failures": [
-        "apif_predictions schadet belegt: Ausgang -0.054 schlechter als ohne (OG -0.010, n=64/348) — abwerten oder nur noch beobachten",
-        "injury schadet belegt: Ausgang -0.046 schlechter als ohne (OG -0.013, n=214/198) — abwerten oder nur noch beobachten",
-        "opener_move schadet belegt: CLV -0.84 pp schlechter als ohne dieses Signal (OG -0.32, n=99/227) — abwerten oder nur noch beobachten"
+        "apif_predictions schadet belegt: Ausgang -0.055 schlechter als ohne (OG -0.010, n=64/350) — abwerten oder nur noch beobachten",
+        "injury schadet belegt: Ausgang -0.046 schlechter als ohne (OG -0.013, n=215/199) — abwerten oder nur noch beobachten",
+        "opener_move schadet belegt: CLV -0.83 pp schlechter als ohne dieses Signal (OG -0.32, n=99/229) — abwerten oder nur noch beobachten"
       ],
       "nFail": 3,
       "ok": false,
-      "hinweis": "11 Signale belegt beitragend, 3 belegt schaedlich. ~30 Signale gleichzeitig geprueft — 1-2 falsche Treffer sind zu erwarten. Nur was ueber mehrere Wochen haelt, ist ein Befund."
+      "hinweis": "12 Signale belegt beitragend, 3 belegt schaedlich. ~30 Signale gleichzeitig geprueft — 1-2 falsche Treffer sind zu erwarten. Nur was ueber mehrere Wochen haelt, ist ein Befund."
     },
     {
       "label": "Fade-Unter: haelt die Kontrollgruppe?",
       "severity": "error",
       "failures": [
-        "Match Odds H: der Fade gewinnt hier BELEGT (+8.5 %, UG +4.3 %, Geldseite +1.4 pp) — die Rechnung misst sich selbst, der Befund traegt nicht"
+        "Match Odds H: der Fade gewinnt hier BELEGT (+8.4 %, UG +4.2 %, Geldseite +1.6 pp) — die Rechnung misst sich selbst, der Befund traegt nicht"
       ],
       "nFail": 1,
       "ok": false,
-      "hinweis": "seit Vorregistrierung n=6817 (UG +46.6 %) · Rueckblick n=0, nicht Teil des Urteils."
+      "hinweis": "seit Vorregistrierung n=6816 (UG +46.8 %) · Rueckblick n=0, nicht Teil des Urteils."
     },
     {
       "label": "CLV-Urteil passt zur CLV-Zahl",
@@ -256,8 +256,8 @@
       "label": "Positionswert ist frisch",
       "severity": "warn",
       "failures": [
-        "liga_poly_balance.json: Positionswert $14.81 stammt aus einem Lauf vor 929 h — die Datei selbst ist 929 h alt — der Produzent laeuft nicht, das ist kein API-Problem",
-        "mls_poly_balance.json: Positionswert $0.00 stammt aus einem Lauf vor 919 h — die Datei selbst ist 919 h alt — der Produzent laeuft nicht, das ist kein API-Problem"
+        "liga_poly_balance.json: Positionswert $14.81 stammt aus einem Lauf vor 945 h — die Datei selbst ist 945 h alt — der Produzent laeuft nicht, das ist kein API-Problem",
+        "mls_poly_balance.json: Positionswert $0.00 stammt aus einem Lauf vor 935 h — die Datei selbst ist 935 h alt — der Produzent laeuft nicht, das ist kein API-Problem"
       ],
       "nFail": 2,
       "ok": false,
@@ -267,7 +267,7 @@
       "label": "Public-Stille ist erklaert",
       "severity": "warn",
       "failures": [
-        "Betfair-Public schweigt seit 29 Tagen (2026-11-03), obwohl Alarme ankamen — sie bleiben haengen an: einseitig (610), fix (304), drift (293)"
+        "Betfair-Public schweigt seit 29 Tagen (2026-11-04), obwohl Alarme ankamen — sie bleiben haengen an: einseitig (612), fix (302), drift (299)"
       ],
       "nFail": 1,
       "ok": false,
@@ -279,7 +279,7 @@
       "failures": [],
       "nFail": 0,
       "ok": true,
-      "hinweis": "1856 Zeilen · 1839 abgerechnet · 3 offen"
+      "hinweis": "1884 Zeilen · 1870 abgerechnet · 0 offen"
     },
     {
       "label": "Artefakte sind lesbar",
@@ -319,7 +319,7 @@
       "label": "Ergebnisse kommen an",
       "severity": "error",
       "failures": [
-        "liga_ergebnis_nachlauf.json: juengster Nachlauf ist 19 h alt — es sieht niemand mehr nach"
+        "liga_ergebnis_nachlauf.json: juengster Nachlauf ist 15 h alt — es sieht niemand mehr nach"
       ],
       "nFail": 1,
       "ok": false,
@@ -328,24 +328,22 @@
     {
       "label": "Datenbau ist nicht stehengeblieben",
       "severity": "error",
-      "failures": [
-        "liga-data.json: der Datenbau hat zuletzt vor 30 h geschrieben — entweder ist der Cron ausgefallen oder ein anderer Workflow hat einen aelteren Stand darueber committet"
-      ],
-      "nFail": 1,
-      "ok": false,
+      "failures": [],
+      "nFail": 0,
+      "ok": true,
       "hinweis": ""
     },
     {
       "label": "Serien-Buch zeigt beide Buecher",
       "severity": "warn",
       "failures": [
-        "die beiden Serien-Buecher sind 7.6 h auseinander (Liga 1214.4 h, MLS 1222.0 h) — ein gemeinsamer Stempel unterschlaegt den aelteren"
+        "die beiden Serien-Buecher sind 7.6 h auseinander (Liga 1230.6 h, MLS 1238.2 h) — ein gemeinsamer Stempel unterschlaegt den aelteren"
       ],
       "nFail": 1,
       "ok": false,
       "hinweis": "Liga n=95 · MLS n=82 · Urteil beide 'Erwartung zu duenn'"
     }
   ],
-  "nFail": 13,
-  "generatedAt": "2026-12-02T15:09:50.766381+00:00"
+  "nFail": 12,
+  "generatedAt": "2026-12-03T07:19:32.561226+00:00"
 }
