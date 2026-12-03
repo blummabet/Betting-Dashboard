@@ -32,10 +32,9 @@
       "label": "Workflow-Laeufe fehlerfrei",
       "severity": "error",
       "ok": false,
-      "nFail": 2,
+      "nFail": 1,
       "failures": [
-        "🔒 Liga Closing-Capture (nah am Anpfiff): seit 27 h kein Lauf mehr verzeichnet",
-        "💹 Liga (Top-5) Poly Positionen überwachen: seit 947 h kein Lauf mehr verzeichnet"
+        "💹 Liga (Top-5) Poly Positionen überwachen: seit 957 h kein Lauf mehr verzeichnet"
       ],
       "note": "Quelle: health/*.json (run_health.py). Leere Liste heisst hier wirklich 'nichts gescheitert' — ein nicht abfragbarer Lauf steht oben als UNBEKANNT."
     },
@@ -557,7 +556,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "40000/40000 Zeilen · 39.4 Tage Fenster (2026-10-24 bis 2026-12-03). Kurzes Fenster bei freiem Deckel ist normal (der Track fuellt sich); kurzes Fenster AM Deckel ist der Fehler."
+      "note": "40000/40000 Zeilen · 39.7 Tage Fenster (2026-10-25 bis 2026-12-03). Kurzes Fenster bei freiem Deckel ist normal (der Track fuellt sich); kurzes Fenster AM Deckel ist der Fehler."
     },
     {
       "id": "betfair_liefert",
@@ -566,7 +565,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Job vor 0.2h · jüngste Daten vor 0.2h. Ein alter Job mit alten Daten ist ein Ausfall (das meldet der Lauf-Wächter); ein FRISCHER Job mit alten Daten ist ein stiller Schreibfehler."
+      "note": "Job vor 0.3h · jüngste Daten vor 0.3h. Ein alter Job mit alten Daten ist ein Ausfall (das meldet der Lauf-Wächter); ein FRISCHER Job mit alten Daten ist ein stiller Schreibfehler."
     },
     {
       "id": "poly_global_liefert",
@@ -575,9 +574,9 @@
       "ok": false,
       "nFail": 1,
       "failures": [
-        "Der Job lief vor 0.2h, aber die jüngste Poly-Global-Scan-Datei ist 493.9h alt (poly_wallet_track 493.9h, poly_money_broad 493.9h). Der Workflow läuft und liefert NICHTS — am 02.09.2026 zweimal passiert: morgens scheiterte `git add` an einem fehlenden Pfad (staged dann gar nichts), abends beim Poly-Scan aus anderer Ursache."
+        "Der Job lief vor 0.8h, aber die jüngste Poly-Global-Scan-Datei ist 504.0h alt (poly_wallet_track 504.0h, poly_money_broad 504.0h). Der Workflow läuft und liefert NICHTS — am 02.09.2026 zweimal passiert: morgens scheiterte `git add` an einem fehlenden Pfad (staged dann gar nichts), abends beim Poly-Scan aus anderer Ursache."
       ],
-      "note": "Job vor 0.2h · jüngste Daten vor 493.9h. Ein alter Job mit alten Daten ist ein Ausfall (das meldet der Lauf-Wächter); ein FRISCHER Job mit alten Daten ist ein stiller Schreibfehler."
+      "note": "Job vor 0.8h · jüngste Daten vor 504.0h. Ein alter Job mit alten Daten ist ein Ausfall (das meldet der Lauf-Wächter); ein FRISCHER Job mit alten Daten ist ein stiller Schreibfehler."
     },
     {
       "id": "pinn_anker",
@@ -586,7 +585,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "43 von 43 Ankern der Handliste treffen den Feed · 429 Ligastrings gesehen · Anker liegt auf 95% von 43 offenen Spielen (aus 42 geholten Wettbewerben). Eine niedrige Abdeckung der HANDLISTE ist kein Fehler mehr (der globale Pool faengt den Rest); ein toter Eintrag schon."
+      "note": "43 von 43 Ankern der Handliste treffen den Feed · 429 Ligastrings gesehen · Anker liegt auf 97% von 58 offenen Spielen (aus 42 geholten Wettbewerben). Eine niedrige Abdeckung der HANDLISTE ist kein Fehler mehr (der globale Pool faengt den Rest); ein toter Eintrag schon."
     },
     {
       "id": "buecher_punkte",
@@ -595,7 +594,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "116 Spiele bewertet · 44 mit mindestens einem fremden Buch · beste Punktzahl 6. Ein leeres Fenster ist kein Fehler; ein dauerhaft einsamer Betfair-Score schon."
+      "note": "78 Spiele bewertet · 56 mit mindestens einem fremden Buch · beste Punktzahl 7. Ein leeres Fenster ist kein Fehler; ein dauerhaft einsamer Betfair-Score schon."
     },
     {
       "id": "vorregistrierung",
@@ -604,7 +603,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "🔒 Fade-Unter · Ganzspiel-Torlinie: 6816/200 seit 87d · 🔒 Bücher-Score ≥7 von 10: 32/69 seit 93d · 🔒 Liga · Conviction ab 5: 263/80 seit 83d · 🔒 E-Sport ohne Wallet-Nachweis: 443/120 seit 87d · 🔒 Poly-Auswahl · von Betfair bestätigt: 631/60 seit 93d"
+      "note": "🔒 Fade-Unter · Ganzspiel-Torlinie: 6800/200 seit 88d · 🔒 Bücher-Score ≥7 von 10: 32/69 seit 93d · 🔒 Liga · Conviction ab 5: 263/80 seit 83d · 🔒 E-Sport ohne Wallet-Nachweis: 443/120 seit 87d · 🔒 Poly-Auswahl · von Betfair bestätigt: 631/60 seit 93d"
     },
     {
       "id": "killer_push_buch",
@@ -626,5 +625,5 @@
     }
   ],
   "nFail": 4,
-  "generatedAt": "2026-12-03T09:27:32.240843+00:00"
+  "generatedAt": "2026-12-03T19:36:05.137268+00:00"
 }
