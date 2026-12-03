@@ -1,21 +1,21 @@
 {
-"generatedAt": "2026-12-03T02:14:18.231192+00:00",
+"generatedAt": "2026-12-03T02:29:16.380471+00:00",
 "byVerdict": {
 "konsens": {
-"n": 1049,
-"wins": 624,
-"hitRate": 0.5949,
+"n": 1053,
+"wins": 626,
+"hitRate": 0.5945,
 "polyN": 942,
 "polyWins": 552,
 "polyHitRate": 0.586,
-"pinnN": 952,
-"pinnHitRate": 0.5977,
-"nRoi": 1049,
-"roi": 0.0732,
-"roiLb": 0.0251,
-"nClv": 1049,
+"pinnN": 956,
+"pinnHitRate": 0.5973,
+"nRoi": 1053,
+"roi": 0.0733,
+"roiLb": 0.0253,
+"nClv": 1053,
 "clv": 0.13,
-"clvLb": 0.0002
+"clvLb": -0.0045
 },
 "uneinig": {
 "n": 51,
@@ -51,15 +51,15 @@
 }
 },
 "byLeague": {
+"English Premier League": {
+"n": 78,
+"wins": 41,
+"hitRate": 0.5256
+},
 "Italian Serie A": {
 "n": 78,
 "wins": 53,
 "hitRate": 0.6795
-},
-"English Premier League": {
-"n": 74,
-"wins": 39,
-"hitRate": 0.527
 },
 "UEFA Champions League": {
 "n": 72,
@@ -455,15 +455,15 @@
 "clvLb": 0.0177
 },
 "weak": {
-"n": 465,
-"wins": 242,
-"hitRate": 0.5204,
-"nRoi": 465,
+"n": 469,
+"wins": 244,
+"hitRate": 0.5203,
+"nRoi": 469,
 "roi": 0.1187,
-"roiLb": 0.0328,
-"nClv": 465,
-"clv": 0.01,
-"clvLb": -0.165
+"roiLb": 0.0331,
+"nClv": 469,
+"clv": 0.0,
+"clvLb": -0.1745
 }
 },
 "divergence": {
@@ -475,6 +475,82 @@
 "polyRate": 0.3958
 },
 "recent": [
+{
+"matchId": "36348480",
+"home": "Newcastle",
+"away": "Man Utd",
+"league": "English Premier League",
+"verdict": "konsens",
+"moneySide": "home",
+"moneyName": "Newcastle",
+"polySide": null,
+"winner": "home",
+"moneyWin": true,
+"polyWin": null,
+"ftScore": [
+2,
+1
+],
+"kickoff": "2026-12-02T20:15:00Z",
+"settledAt": "2026-12-03T02:29:16.125259+00:00"
+},
+{
+"matchId": "36348353",
+"home": "Bournemouth",
+"away": "Brighton",
+"league": "English Premier League",
+"verdict": "konsens",
+"moneySide": "home",
+"moneyName": "Bournemouth",
+"polySide": null,
+"winner": "draw",
+"moneyWin": false,
+"polyWin": null,
+"ftScore": [
+0,
+0
+],
+"kickoff": "2026-12-02T20:15:00Z",
+"settledAt": "2026-12-03T02:29:16.125259+00:00"
+},
+{
+"matchId": "36348362",
+"home": "Brentford",
+"away": "Arsenal",
+"league": "English Premier League",
+"verdict": "konsens",
+"moneySide": "away",
+"moneyName": "Arsenal",
+"polySide": null,
+"winner": "draw",
+"moneyWin": false,
+"polyWin": null,
+"ftScore": [
+1,
+1
+],
+"kickoff": "2026-12-02T20:15:00Z",
+"settledAt": "2026-12-03T02:29:16.125259+00:00"
+},
+{
+"matchId": "36348363",
+"home": "Aston Villa",
+"away": "Everton",
+"league": "English Premier League",
+"verdict": "konsens",
+"moneySide": "home",
+"moneyName": "Aston Villa",
+"polySide": null,
+"winner": "home",
+"moneyWin": true,
+"polyWin": null,
+"ftScore": [
+2,
+1
+],
+"kickoff": "2026-12-02T20:15:00Z",
+"settledAt": "2026-12-03T02:29:16.125259+00:00"
+},
 {
 "matchId": "36348550",
 "home": "Man City",
@@ -1158,95 +1234,19 @@
 ],
 "kickoff": "2026-11-28T17:00:00Z",
 "settledAt": "2026-11-28T19:02:19.523379+00:00"
-},
-{
-"matchId": "36321507",
-"home": "Venezia",
-"away": "Bologna",
-"league": "Italian Serie A",
-"verdict": "konsens",
-"moneySide": "away",
-"moneyName": "Bologna",
-"polySide": null,
-"winner": "draw",
-"moneyWin": false,
-"polyWin": null,
-"ftScore": [
-0,
-0
-],
-"kickoff": "2026-11-27T19:45:00Z",
-"settledAt": "2026-11-28T02:00:39.430939+00:00"
-},
-{
-"matchId": "36320347",
-"home": "Nottm Forest",
-"away": "Chelsea",
-"league": "English Premier League",
-"verdict": "konsens",
-"moneySide": "home",
-"moneyName": "Nottm Forest",
-"polySide": null,
-"winner": "home",
-"moneyWin": true,
-"polyWin": null,
-"ftScore": [
-3,
-2
-],
-"kickoff": "2026-11-27T20:00:00Z",
-"settledAt": "2026-11-27T21:59:58.682780+00:00"
-},
-{
-"matchId": "36320796",
-"home": "Levante",
-"away": "Racing Santander",
-"league": "Spanish La Liga",
-"verdict": "konsens",
-"moneySide": "home",
-"moneyName": "Levante",
-"polySide": null,
-"winner": "away",
-"moneyWin": false,
-"polyWin": null,
-"ftScore": [
-1,
-3
-],
-"kickoff": "2026-11-27T20:00:00Z",
-"settledAt": "2026-11-27T21:59:58.682780+00:00"
-},
-{
-"matchId": "36348166",
-"home": "Southampton",
-"away": "Middlesbrough",
-"league": "English Sky Bet Championship",
-"verdict": "konsens",
-"moneySide": "away",
-"moneyName": "Middlesbrough",
-"polySide": null,
-"winner": "home",
-"moneyWin": false,
-"polyWin": null,
-"ftScore": [
-2,
-0
-],
-"kickoff": "2026-11-27T20:00:00Z",
-"settledAt": "2026-11-27T21:59:58.682780+00:00"
 }
 ],
 "global": {
-"n": 1102,
-"wins": 642,
-"hitRate": 0.5826,
-"nRoi": 1102,
-"roi": 0.069,
-"roiLb": 0.0207,
-"nClv": 1102,
-"clv": 0.12,
-"clvLb": -0.0093
+"n": 1106,
+"wins": 644,
+"hitRate": 0.5823,
+"nRoi": 1106,
+"roi": 0.0691,
+"roiLb": 0.0209,
+"nClv": 1106,
+"clv": 0.11,
+"clvLb": -0.0138
 },
-"pending": 13,
+"pending": 9,
 "ausgeschlossenLive": 885
 }
