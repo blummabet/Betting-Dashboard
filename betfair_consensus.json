@@ -1,5 +1,5 @@
 {
-"generatedAt": "2026-12-03T06:44:44.830082+00:00",
+"generatedAt": "2026-12-03T06:59:46.795615+00:00",
 "count": 7,
 "covered": 7,
 "leaguesKuratiert": [
@@ -66,8 +66,8 @@
 "ausgelassen": 0
 },
 "oddsKontingent": {
-"used": 185294,
-"remaining": 4814706,
+"used": 186053,
+"remaining": 4813947,
 "letzterFehler": null,
 "netzFehler": 0,
 "letzterNetzfehler": null
@@ -86,8 +86,8 @@
 "moneyName": "Tottenham",
 "moneySharePct": 71,
 "moneyOdd": 1.83,
-"moneyDir": "out",
-"totVol": 178887,
+"moneyDir": "flat",
+"totVol": 180221,
 "pinnOdd": 1.8,
 "softOdd": 1.75,
 "softN": 48,
@@ -99,19 +99,19 @@
 "fav": "home"
 },
 "soft": {
-"home": 0.5413,
-"draw": 0.254,
-"away": 0.2047,
+"home": 0.5411,
+"draw": 0.2541,
+"away": 0.2048,
 "fav": "home",
 "n": 48
 },
 "pinnMovePP": -1.2,
 "pinnMove": {
 "movePP": -1.2,
-"stepPP": -0.6,
+"stepPP": -0.0,
 "n": 25,
 "move": true,
-"laeuft": true
+"laeuft": false
 },
 "verdict": "konsens",
 "agree": true,
@@ -142,9 +142,9 @@
 "fav": "home"
 },
 "soft": {
-"home": 0.8104,
+"home": 0.8103,
 "draw": 0.1109,
-"away": 0.0787,
+"away": 0.0788,
 "fav": "home",
 "n": 49
 },
@@ -195,7 +195,7 @@
 "pinnMove": {
 "movePP": -0.8,
 "stepPP": 0.0,
-"n": 19,
+"n": 20,
 "move": false,
 "laeuft": false
 },
@@ -216,7 +216,7 @@
 "moneySharePct": 94,
 "moneyOdd": 2.04,
 "moneyDir": "flat",
-"totVol": 44132,
+"totVol": 44231,
 "pinnOdd": 1.98,
 "softOdd": 1.95,
 "softN": 46,
@@ -229,8 +229,8 @@
 },
 "soft": {
 "home": 0.486,
-"draw": 0.2772,
-"away": 0.2368,
+"draw": 0.2773,
+"away": 0.2367,
 "fav": "home",
 "n": 46
 },
@@ -257,9 +257,9 @@
 "moneySide": "away",
 "moneyName": "Roma",
 "moneySharePct": 91,
-"moneyOdd": 1.72,
-"moneyDir": "flat",
-"totVol": 33886,
+"moneyOdd": 1.71,
+"moneyDir": "in",
+"totVol": 33974,
 "pinnOdd": 1.7,
 "softOdd": 1.67,
 "softN": 51,
@@ -320,9 +320,9 @@
 "fav": "home",
 "n": 49
 },
-"pinnMovePP": 0.6,
+"pinnMovePP": -0.0,
 "pinnMove": {
-"movePP": 0.6,
+"movePP": -0.0,
 "stepPP": -0.0,
 "n": 25,
 "move": false,
@@ -344,8 +344,8 @@
 "moneyName": "Al-Hilal",
 "moneySharePct": 97,
 "moneyOdd": 1.23,
-"moneyDir": "out",
-"totVol": 16934,
+"moneyDir": "flat",
+"totVol": 17347,
 "pinnOdd": 1.85,
 "softOdd": 1.8,
 "softN": 26,
@@ -358,13 +358,19 @@
 },
 "soft": {
 "home": 0.5038,
-"draw": 0.2403,
-"away": 0.2558,
+"draw": 0.2405,
+"away": 0.2557,
 "fav": "home",
 "n": 26
 },
-"pinnMovePP": null,
-"pinnMove": null,
+"pinnMovePP": -0.0,
+"pinnMove": {
+"movePP": -0.0,
+"stepPP": -0.0,
+"n": 2,
+"move": false,
+"laeuft": false
+},
 "verdict": "konsens",
 "agree": true,
 "pinnTotals": null
@@ -377,8 +383,8 @@
 "nach": {
 "kein_kandidat": 68,
 "zeit": 4,
-"name": 7,
-"unerklaert": 5
+"unerklaert": 5,
+"name": 7
 },
 "beispiele": [
 {
@@ -390,6 +396,24 @@
 "abstandH": 2.2,
 "matchId": "36393323",
 "liga": "Jordan 1st Division"
+},
+{
+"spiel": "Al Wahda (Abu Dhabi) v Al Wasl",
+"kandidat": "Al-Shabab v Al-Ettifaq",
+"key": "soccer_saudi_arabia_pro_league",
+"score": 0.75,
+"grund": "unerklaert",
+"matchId": "36373980",
+"liga": "UAE Arabian Gulf League"
+},
+{
+"spiel": "Al-Ansar v Jwaya SC",
+"kandidat": "Al-Shabab v Al-Ettifaq",
+"key": "soccer_saudi_arabia_pro_league",
+"score": 0.5,
+"grund": "name",
+"matchId": "36391148",
+"liga": "Lebanese Premier League"
 },
 {
 "spiel": "Karlsruhe v Holstein Kiel",
@@ -457,15 +481,6 @@
 "liga": "Qatari Stars League"
 },
 {
-"spiel": "Al Wahda (Abu Dhabi) v Al Wasl",
-"kandidat": "Al-Shabab v Al-Ettifaq",
-"key": "soccer_saudi_arabia_pro_league",
-"score": 0.75,
-"grund": "unerklaert",
-"matchId": "36373980",
-"liga": "UAE Arabian Gulf League"
-},
-{
 "spiel": "Fanja v Al Seeb",
 "kandidat": "Al-Shabab v Al-Ettifaq",
 "key": "soccer_saudi_arabia_pro_league",
@@ -491,15 +506,6 @@
 "grund": "unerklaert",
 "matchId": "36366561",
 "liga": "UAE Arabian Gulf League"
-},
-{
-"spiel": "Al-Ansar v Jwaya SC",
-"kandidat": "Al-Shabab v Al-Ettifaq",
-"key": "soccer_saudi_arabia_pro_league",
-"score": 0.5,
-"grund": "name",
-"matchId": "36391148",
-"liga": "Lebanese Premier League"
 },
 {
 "spiel": "Lyngby v FC Nordsjaelland",
