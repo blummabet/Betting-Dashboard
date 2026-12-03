@@ -1,11 +1,11 @@
-# 🟡 Picks Validator — 03.12.2026 12:35
+# 🟡 Picks Validator — 03.12.2026 19:51
 
-**102 Spiele geprüft** · 🔴 0 Fehler · 🟡 75 Warnungen · 🔵 334 Hinweise
+**100 Spiele geprüft** · 🔴 0 Fehler · 🟡 74 Warnungen · 🔵 325 Hinweise
 
 ```
 =================================================================
   🐕 CocoBet — Picks Logik-Check
-  03.12.2026 12:35
+  03.12.2026 19:51
   Filter: nächste 3 Tag(e)
 =================================================================
 
@@ -101,18 +101,6 @@
   🇭🇷 HNL  (rl=21)
 ─────────────────────────────────────────────────────────────────
   🔵 HINWEIS [LOW_MOTIV_CARDS_CHECK]
-     📅 03.12.2026  HNK Rijeka vs Dinamo Zagreb
-     HNK Rijeka: motivationLevel='low' (fast gerettet) — Karten-Pick nur mit Schiedsrichter-Evidenz sinnvoll. Kein Fehler — manuell prüfen.
-  🔵 HINWEIS [CARDS35_LOW_FV]
-     📅 03.12.2026  HNK Rijeka vs Dinamo Zagreb
-     Liga-Baserate=3.5 → Poisson FV für Über 3.5 Karten = 46.3% (typische Quote ~1.80 → impl.Prob ~55.6%; Lücke ~+9.3%). FV-Gate (GOALS_REAL=0.05 → flaggt unter 50.6%) sollte Karten-3.5-Pick blocken. Kein refAvg im Validator — JS-Ergebnis kann durch hohen refAvg abweichen.
-  🔵 HINWEIS [CARDS45_LOW_FV]
-     📅 03.12.2026  HNK Rijeka vs Dinamo Zagreb
-     Liga-Baserate=3.5 → Poisson FV für Über 4.5 Karten = 27.5%. JS-FV-Gate blockt falls Bookie-Quote zu kurz — aber refAvg kann das Bild drehen. Kein refAvg im Validator — JS-Ergebnis zählt, dieser Check ist nur Hinweis.
-  🔵 HINWEIS [TEAM_OVER_HOME_LOW_FV]
-     📅 03.12.2026  HNK Rijeka vs Dinamo Zagreb
-     HNK Rijeka expH≈1.25 (statischer Proxy) → FV über 1.5 = 35.5%. JS-expH aus xG/Att-Strength typischerweise höher — Gate greift dort zuverlässiger.
-  🔵 HINWEIS [LOW_MOTIV_CARDS_CHECK]
      📅 05.12.2026  Rudes vs Istra 1961
      Rudes: motivationLevel='low' (fast gerettet) — Karten-Pick nur mit Schiedsrichter-Evidenz sinnvoll. Kein Fehler — manuell prüfen.
   🔵 HINWEIS [CARDS35_LOW_FV]
@@ -172,9 +160,6 @@
   🟡 WARNUNG [H2H_HIGH_AVG_UNDER_RISK]
      📅 06.12.2026  Dinamo Zagreb vs NK Osijek
      H2H Schnitt=3.0 Tore (3.0–3.5). Starke Dämpfung aktiv (sc -= 0.35). Falls Under 2.5 [medium] erscheint: Guard nicht stark genug.
-  🔵 HINWEIS [TEAM_OVER_HOME_LOW_FV]
-     📅 06.12.2026  Dinamo Zagreb vs NK Osijek
-     Dinamo Zagreb expH≈1.30 (statischer Proxy) → FV über 1.5 = 37.3%. JS-expH aus xG/Att-Strength typischerweise höher — Gate greift dort zuverlässiger.
   🔵 HINWEIS [TEAM_OVER_AWAY_LOW_FV]
      📅 06.12.2026  Dinamo Zagreb vs NK Osijek
      NK Osijek expA≈0.90 (statischer Proxy) → FV über 1.5 = 22.8%. JS-expA aus xG/Att-Strength typischerweise höher — Gate greift dort zuverlässiger.
@@ -648,24 +633,6 @@
 ─────────────────────────────────────────────────────────────────
   🇭🇺 NB I  (rl=18)
 ─────────────────────────────────────────────────────────────────
-  🟡 WARNUNG [H2H_DOMINATED_HIGH_SCORE]
-     📅 03.12.2026  Ferencvarosi TC vs Budapest Honved
-     Ferencvarosi TC dominiert H2H 15W/3X/2L in 20 Spielen. matchScore=7.5 — Pick-Richtung sollte klar sein, Angle-Text darf den Underdog nicht überbewerten.
-  🔵 HINWEIS [H2H_DOM_GOLD_RED]
-     📅 03.12.2026  Ferencvarosi TC vs Budapest Honved
-     Ferencvarosi TC dominiert H2H 15W/3X/2L in 20 Spielen. Gold vs Rot, aber H2H-Favorit klar — Angle sollte Pick-Richtung bestätigen, nicht dramatisieren.
-  🔵 HINWEIS [LOW_MOTIV_CARDS_CHECK]
-     📅 03.12.2026  Ferencvarosi TC vs Budapest Honved
-     Budapest Honved: motivationLevel='low' (fast gerettet) — Karten-Pick nur mit Schiedsrichter-Evidenz sinnvoll. Kein Fehler — manuell prüfen.
-  🔵 HINWEIS [CARDS35_LOW_FV]
-     📅 03.12.2026  Ferencvarosi TC vs Budapest Honved
-     Liga-Baserate=3.5 → Poisson FV für Über 3.5 Karten = 46.3% (typische Quote ~1.80 → impl.Prob ~55.6%; Lücke ~+9.3%). FV-Gate (GOALS_REAL=0.05 → flaggt unter 50.6%) sollte Karten-3.5-Pick blocken. Kein refAvg im Validator — JS-Ergebnis kann durch hohen refAvg abweichen.
-  🔵 HINWEIS [CARDS45_LOW_FV]
-     📅 03.12.2026  Ferencvarosi TC vs Budapest Honved
-     Liga-Baserate=3.5 → Poisson FV für Über 4.5 Karten = 27.5%. JS-FV-Gate blockt falls Bookie-Quote zu kurz — aber refAvg kann das Bild drehen. Kein refAvg im Validator — JS-Ergebnis zählt, dieser Check ist nur Hinweis.
-  🔵 HINWEIS [TEAM_OVER_AWAY_LOW_FV]
-     📅 03.12.2026  Ferencvarosi TC vs Budapest Honved
-     Budapest Honved expA≈0.85 (statischer Proxy) → FV über 1.5 = 20.9%. JS-expA aus xG/Att-Strength typischerweise höher — Gate greift dort zuverlässiger.
   🔵 HINWEIS [LOW_MOTIV_CARDS_CHECK]
      📅 05.12.2026  Debreceni VSC vs Kisvarda FC
      Kisvarda FC: motivationLevel='low' (fast gerettet) — Karten-Pick nur mit Schiedsrichter-Evidenz sinnvoll. Kein Fehler — manuell prüfen.
@@ -726,6 +693,9 @@
   🔵 HINWEIS [TEAM_OVER_HOME_LOW_FV]
      📅 06.12.2026  Budapest Honved vs Ferencvarosi TC
      Budapest Honved expH≈0.85 (statischer Proxy) → FV über 1.5 = 20.9%. JS-expH aus xG/Att-Strength typischerweise höher — Gate greift dort zuverlässiger.
+  🔵 HINWEIS [TEAM_OVER_AWAY_LOW_FV]
+     📅 06.12.2026  Budapest Honved vs Ferencvarosi TC
+     Ferencvarosi TC expA≈1.35 (statischer Proxy) → FV über 1.5 = 39.1%. JS-expA aus xG/Att-Strength typischerweise höher — Gate greift dort zuverlässiger.
 
 ─────────────────────────────────────────────────────────────────
   🇮🇹 Serie A  (rl=25)
@@ -1278,10 +1248,10 @@
      Samsunspor: motivationLevel='low' (fast gerettet) — Karten-Pick nur mit Schiedsrichter-Evidenz sinnvoll. Kein Fehler — manuell prüfen.
   🔵 HINWEIS [LOW_SCORING_PROFILE]
      📅 06.12.2026  Gençlerbirliği S.K. vs Eyüpspor
-     Ø gpg=1.00, H2H Ø=2.4 Tore — Niedrig-Scoring-Profil, Over-Pick durch Hard Gate automatisch unterdrückt
+     Ø gpg=1.20, H2H Ø=2.4 Tore — Niedrig-Scoring-Profil, Over-Pick durch Hard Gate automatisch unterdrückt
   🔵 HINWEIS [OVER35_LOW_FV]
      📅 06.12.2026  Gençlerbirliği S.K. vs Eyüpspor
-     Ø gpg=1.00 (statischer Proxy) → Poisson FV für Over 3.5 = 2.0%. JS nutzt expGoals aus xG/Att-Strength — FV-Gate greift dort zuverlässiger als dieser Proxy.
+     Ø gpg=1.20 (statischer Proxy) → Poisson FV für Over 3.5 = 3.4%. JS nutzt expGoals aus xG/Att-Strength — FV-Gate greift dort zuverlässiger als dieser Proxy.
   🟡 WARNUNG [U25_H2H_HARD_BLOCK_MISS]
      📅 06.12.2026  Trabzonspor vs Çorum FK
      H2H Schnitt=4.3 Tore (≥3.5) — HARD BLOCK sollte Under 2.5 komplett blocken. Python kann Picks nicht prüfen — JS-Inline-Validator zeigt ERROR falls Pick trotzdem erscheint.
@@ -1293,9 +1263,9 @@
      Ø gpg=1.00 (statischer Proxy) → Poisson FV für Over 3.5 = 2.0%. JS nutzt expGoals aus xG/Att-Strength — FV-Gate greift dort zuverlässiger als dieser Proxy.
 
 ═════════════════════════════════════════════════════════════════
-  Geprüft: 102 Spiele
-  🟡 75 Warnungen — manuelle Prüfung empfohlen
-  🔵 334 Hinweise — Pick-Richtung kontrollieren
+  Geprüft: 100 Spiele
+  🟡 74 Warnungen — manuelle Prüfung empfohlen
+  🔵 325 Hinweise — Pick-Richtung kontrollieren
 ═════════════════════════════════════════════════════════════════
 
 ```
