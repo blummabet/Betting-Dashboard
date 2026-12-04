@@ -1,12 +1,12 @@
 {
   "slug": "liga-aufstellungen",
   "workflow": "📋 Liga Aufstellungen (T-1h)",
-  "updatedAt": "2026-12-04T07:22:03.525331+00:00",
+  "updatedAt": "2026-12-04T17:53:45.610843+00:00",
   "ok": true,
   "kadenz": {
     "nLaeufe": 20,
-    "spanneH": 48.6,
-    "proTag": 9.4,
+    "spanneH": 48.9,
+    "proTag": 9.3,
     "lueckeMinMin": 13.3,
     "lueckeMedianMin": 15.3,
     "lueckeMaxMin": 907.3,
@@ -16,14 +16,29 @@
     "fensterUrteil": null
   },
   "erzeugung": {
-    "erzeugt": 70,
-    "gelaufen": 70,
+    "erzeugt": 71,
+    "gelaufen": 71,
     "verdraengt": 0,
-    "spanneH": 807.0,
+    "spanneH": 817.5,
     "erzeugtProTag": 2.1,
-    "widerspruch": "erzeugtProTag 2.1 gegen eine gemessene Kadenz von 9.4/Tag (Faktor 4.5) — die Kadenz ist gegen betfair und poly-global auf ein Prozent geprueft, diese Zahl nicht. NICHT als Beleg verwenden."
+    "widerspruch": "erzeugtProTag 2.1 gegen eine gemessene Kadenz von 9.3/Tag (Faktor 4.4) — die Kadenz ist gegen betfair und poly-global auf ein Prozent geprueft, diese Zahl nicht. NICHT als Beleg verwenden."
   },
   "runs": [
+    {
+      "ts": "2026-12-04T17:53:45.610843+00:00",
+      "workflow": "📋 Liga Aufstellungen (T-1h)",
+      "runId": "47391763305",
+      "runUrl": "https://github.com/blummabet/Betting-Dashboard/actions/runs/47391763305",
+      "nSteps": 13,
+      "apiError": null,
+      "ok": true,
+      "failures": [],
+      "createdAt": "2026-12-04T17:53:00Z",
+      "startedAt": "2026-12-04T17:53:00Z",
+      "wartetS": 0.0,
+      "laeuftSeitS": 45.6,
+      "event": "schedule"
+    },
     {
       "ts": "2026-12-04T07:22:03.525331+00:00",
       "workflow": "📋 Liga Aufstellungen (T-1h)",
@@ -308,21 +323,6 @@
       "wartetS": 0.0,
       "laeuftSeitS": 40.0,
       "event": "workflow_dispatch"
-    },
-    {
-      "ts": "2026-12-02T06:48:31.235047+00:00",
-      "workflow": "📋 Liga Aufstellungen (T-1h)",
-      "runId": "46827473071",
-      "runUrl": "https://github.com/blummabet/Betting-Dashboard/actions/runs/46827473071",
-      "nSteps": 13,
-      "apiError": null,
-      "ok": true,
-      "failures": [],
-      "createdAt": "2026-12-02T06:47:59Z",
-      "startedAt": "2026-12-02T06:47:59Z",
-      "wartetS": 0.0,
-      "laeuftSeitS": 32.2,
-      "event": "schedule"
     }
   ]
 }
