@@ -1,21 +1,21 @@
 {
-"generatedAt": "2026-12-04T01:46:54.822391+00:00",
+"generatedAt": "2026-12-04T02:02:07.531350+00:00",
 "byVerdict": {
 "konsens": {
-"n": 1054,
-"wins": 627,
-"hitRate": 0.5949,
+"n": 1056,
+"wins": 628,
+"hitRate": 0.5947,
 "polyN": 943,
 "polyWins": 553,
 "polyHitRate": 0.5864,
-"pinnN": 957,
-"pinnHitRate": 0.5977,
-"nRoi": 1054,
-"roi": 0.0737,
-"roiLb": 0.0257,
-"nClv": 1054,
+"pinnN": 959,
+"pinnHitRate": 0.5975,
+"nRoi": 1056,
+"roi": 0.0729,
+"roiLb": 0.0249,
+"nClv": 1056,
 "clv": 0.12,
-"clvLb": -0.0049
+"clvLb": -0.0085
 },
 "uneinig": {
 "n": 51,
@@ -52,9 +52,9 @@
 },
 "byLeague": {
 "English Premier League": {
-"n": 78,
+"n": 79,
 "wins": 41,
-"hitRate": 0.5256
+"hitRate": 0.519
 },
 "Italian Serie A": {
 "n": 78,
@@ -361,6 +361,11 @@
 "wins": 2,
 "hitRate": 1.0
 },
+"Italian Coppa Italia": {
+"n": 2,
+"wins": 2,
+"hitRate": 1.0
+},
 "South Korean K1 League": {
 "n": 2,
 "wins": 1,
@@ -390,11 +395,6 @@
 "n": 1,
 "wins": 0,
 "hitRate": 0.0
-},
-"Italian Coppa Italia": {
-"n": 1,
-"wins": 1,
-"hitRate": 1.0
 },
 "Italian Serie C": {
 "n": 1,
@@ -455,15 +455,15 @@
 "clvLb": 0.0177
 },
 "weak": {
-"n": 470,
-"wins": 245,
-"hitRate": 0.5213,
-"nRoi": 470,
-"roi": 0.1194,
-"roiLb": 0.034,
-"nClv": 470,
-"clv": 0.0,
-"clvLb": -0.1752
+"n": 472,
+"wins": 246,
+"hitRate": 0.5212,
+"nRoi": 472,
+"roi": 0.1174,
+"roiLb": 0.0323,
+"nClv": 472,
+"clv": -0.01,
+"clvLb": -0.1826
 }
 },
 "divergence": {
@@ -475,6 +475,44 @@
 "polyRate": 0.3958
 },
 "recent": [
+{
+"matchId": "36348361",
+"home": "Tottenham",
+"away": "Fulham",
+"league": "English Premier League",
+"verdict": "konsens",
+"moneySide": "home",
+"moneyName": "Tottenham",
+"polySide": null,
+"winner": "draw",
+"moneyWin": false,
+"polyWin": null,
+"ftScore": [
+1,
+1
+],
+"kickoff": "2026-12-03T20:00:00Z",
+"settledAt": "2026-12-04T02:02:07.330110+00:00"
+},
+{
+"matchId": "36358395",
+"home": "Juventus",
+"away": "Sassuolo",
+"league": "Italian Coppa Italia",
+"verdict": "konsens",
+"moneySide": "home",
+"moneyName": "Juventus",
+"polySide": null,
+"winner": "home",
+"moneyWin": true,
+"polyWin": null,
+"ftScore": [
+2,
+1
+],
+"kickoff": "2026-12-03T20:00:00Z",
+"settledAt": "2026-12-04T02:02:07.330110+00:00"
+},
 {
 "matchId": "36354231",
 "home": "Barcelona",
@@ -1196,57 +1234,19 @@
 ],
 "kickoff": "2026-11-28T14:30:00Z",
 "settledAt": "2026-11-28T20:32:41.557037+00:00"
-},
-{
-"matchId": "36322595",
-"home": "Frosinone",
-"away": "Parma",
-"league": "Italian Serie A",
-"verdict": "konsens",
-"moneySide": "home",
-"moneyName": "Frosinone",
-"polySide": null,
-"winner": "home",
-"moneyWin": true,
-"polyWin": null,
-"ftScore": [
-3,
-0
-],
-"kickoff": "2026-11-28T14:00:00Z",
-"settledAt": "2026-11-28T20:02:10.479893+00:00"
-},
-{
-"matchId": "36321513",
-"home": "Betis",
-"away": "Rayo Vallecano",
-"league": "Spanish La Liga",
-"verdict": "konsens",
-"moneySide": "home",
-"moneyName": "Betis",
-"polySide": null,
-"winner": "away",
-"moneyWin": false,
-"polyWin": null,
-"ftScore": [
-0,
-1
-],
-"kickoff": "2026-11-28T13:00:00Z",
-"settledAt": "2026-11-28T19:02:19.523379+00:00"
 }
 ],
 "global": {
-"n": 1107,
-"wins": 645,
-"hitRate": 0.5827,
-"nRoi": 1107,
-"roi": 0.0695,
-"roiLb": 0.0213,
-"nClv": 1107,
+"n": 1109,
+"wins": 646,
+"hitRate": 0.5825,
+"nRoi": 1109,
+"roi": 0.0687,
+"roiLb": 0.0206,
+"nClv": 1109,
 "clv": 0.11,
-"clvLb": -0.0142
+"clvLb": -0.0176
 },
-"pending": 10,
+"pending": 8,
 "ausgeschlossenLive": 883
 }
