@@ -201,11 +201,11 @@
       "label": "Fade-Unter: haelt die Kontrollgruppe?",
       "severity": "error",
       "failures": [
-        "Match Odds H: der Fade gewinnt hier BELEGT (+8.6 %, UG +4.3 %, Geldseite +1.7 pp) — die Rechnung misst sich selbst, der Befund traegt nicht"
+        "Match Odds H: der Fade gewinnt hier BELEGT (+9.0 %, UG +4.7 %, Geldseite +1.6 pp) — die Rechnung misst sich selbst, der Befund traegt nicht"
       ],
       "nFail": 1,
       "ok": false,
-      "hinweis": "seit Vorregistrierung n=6810 (UG +47.2 %) · Rueckblick n=0, nicht Teil des Urteils."
+      "hinweis": "seit Vorregistrierung n=6815 (UG +46.9 %) · Rueckblick n=0, nicht Teil des Urteils."
     },
     {
       "label": "CLV-Urteil passt zur CLV-Zahl",
@@ -256,8 +256,8 @@
       "label": "Positionswert ist frisch",
       "severity": "warn",
       "failures": [
-        "liga_poly_balance.json: Positionswert $14.81 stammt aus einem Lauf vor 977 h — die Datei selbst ist 977 h alt — der Produzent laeuft nicht, das ist kein API-Problem",
-        "mls_poly_balance.json: Positionswert $0.00 stammt aus einem Lauf vor 966 h — die Datei selbst ist 966 h alt — der Produzent laeuft nicht, das ist kein API-Problem"
+        "liga_poly_balance.json: Positionswert $14.81 stammt aus einem Lauf vor 978 h — die Datei selbst ist 978 h alt — der Produzent laeuft nicht, das ist kein API-Problem",
+        "mls_poly_balance.json: Positionswert $0.00 stammt aus einem Lauf vor 968 h — die Datei selbst ist 968 h alt — der Produzent laeuft nicht, das ist kein API-Problem"
       ],
       "nFail": 2,
       "ok": false,
@@ -279,7 +279,7 @@
       "failures": [],
       "nFail": 0,
       "ok": true,
-      "hinweis": "1907 Zeilen · 1890 abgerechnet · 3 offen"
+      "hinweis": "1908 Zeilen · 1891 abgerechnet · 3 offen"
     },
     {
       "label": "Artefakte sind lesbar",
@@ -327,7 +327,7 @@
       "label": "Datenbau ist nicht stehengeblieben",
       "severity": "error",
       "failures": [
-        "liga-data.json: der Datenbau hat zuletzt vor 19 h geschrieben — entweder ist der Cron ausgefallen oder ein anderer Workflow hat einen aelteren Stand darueber committet"
+        "liga-data.json: der Datenbau hat zuletzt vor 20 h geschrieben — entweder ist der Cron ausgefallen oder ein anderer Workflow hat einen aelteren Stand darueber committet"
       ],
       "nFail": 1,
       "ok": false,
@@ -337,7 +337,7 @@
       "label": "Serien-Buch zeigt beide Buecher",
       "severity": "warn",
       "failures": [
-        "die beiden Serien-Buecher sind 7.6 h auseinander (Liga 1262.3 h, MLS 1269.9 h) — ein gemeinsamer Stempel unterschlaegt den aelteren"
+        "die beiden Serien-Buecher sind 7.6 h auseinander (Liga 1263.7 h, MLS 1271.3 h) — ein gemeinsamer Stempel unterschlaegt den aelteren"
       ],
       "nFail": 1,
       "ok": false,
@@ -345,5 +345,5 @@
     }
   ],
   "nFail": 12,
-  "generatedAt": "2026-12-04T15:00:48.015815+00:00"
+  "generatedAt": "2026-12-04T16:27:11.149687+00:00"
 }
