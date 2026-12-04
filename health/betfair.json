@@ -1,14 +1,14 @@
 {
   "slug": "betfair",
   "workflow": "🟡 Betfair Radar (Betwatch)",
-  "updatedAt": "2026-12-04T01:32:48.720843+00:00",
+  "updatedAt": "2026-12-04T01:43:45.071526+00:00",
   "ok": true,
   "kadenz": {
     "nLaeufe": 20,
-    "spanneH": 5.0,
-    "proTag": 90.9,
-    "lueckeMinMin": 11.5,
-    "lueckeMedianMin": 15.1,
+    "spanneH": 4.9,
+    "proTag": 92.2,
+    "lueckeMinMin": 10.9,
+    "lueckeMedianMin": 15.0,
     "lueckeMaxMin": 30.4,
     "sollProTag": null,
     "liefergradPct": null,
@@ -19,11 +19,26 @@
     "erzeugt": 100,
     "gelaufen": 100,
     "verdraengt": 0,
-    "spanneH": 712.3,
-    "erzeugtProTag": 3.4,
-    "widerspruch": "erzeugtProTag 3.4 gegen eine gemessene Kadenz von 90.9/Tag (Faktor 26.7) — die Kadenz ist gegen betfair und poly-global auf ein Prozent geprueft, diese Zahl nicht. NICHT als Beleg verwenden."
+    "spanneH": 729.1,
+    "erzeugtProTag": 3.3,
+    "widerspruch": "erzeugtProTag 3.3 gegen eine gemessene Kadenz von 92.2/Tag (Faktor 27.9) — die Kadenz ist gegen betfair und poly-global auf ein Prozent geprueft, diese Zahl nicht. NICHT als Beleg verwenden."
   },
   "runs": [
+    {
+      "ts": "2026-12-04T01:43:45.071526+00:00",
+      "workflow": "🟡 Betfair Radar (Betwatch)",
+      "runId": "47245669642",
+      "runUrl": "https://github.com/blummabet/Betting-Dashboard/actions/runs/47245669642",
+      "nSteps": 0,
+      "apiError": null,
+      "ok": true,
+      "failures": [],
+      "createdAt": "2026-12-04T01:41:58Z",
+      "startedAt": "2026-12-04T01:41:58Z",
+      "wartetS": 0.0,
+      "laeuftSeitS": 107.1,
+      "event": "schedule"
+    },
     {
       "ts": "2026-12-04T01:32:48.720843+00:00",
       "workflow": "🟡 Betfair Radar (Betwatch)",
@@ -307,21 +322,6 @@
       "startedAt": "2026-12-03T20:45:33Z",
       "wartetS": 0.0,
       "laeuftSeitS": 87.0,
-      "event": "workflow_dispatch"
-    },
-    {
-      "ts": "2026-12-03T20:31:45.730762+00:00",
-      "workflow": "🟡 Betfair Radar (Betwatch)",
-      "runId": "47196680448",
-      "runUrl": "https://github.com/blummabet/Betting-Dashboard/actions/runs/47196680448",
-      "nSteps": 43,
-      "apiError": null,
-      "ok": true,
-      "failures": [],
-      "createdAt": "2026-12-03T20:30:31Z",
-      "startedAt": "2026-12-03T20:30:31Z",
-      "wartetS": 0.0,
-      "laeuftSeitS": 74.7,
       "event": "workflow_dispatch"
     }
   ]
