@@ -1,13 +1,13 @@
 {
   "slug": "betfair",
   "workflow": "🟡 Betfair Radar (Betwatch)",
-  "updatedAt": "2026-12-04T18:19:35.098211+00:00",
+  "updatedAt": "2026-12-04T18:50:00.953463+00:00",
   "ok": true,
   "kadenz": {
     "nLaeufe": 20,
-    "spanneH": 4.7,
-    "proTag": 97.5,
-    "lueckeMinMin": 10.0,
+    "spanneH": 4.8,
+    "proTag": 95.8,
+    "lueckeMinMin": 14.4,
     "lueckeMedianMin": 15.1,
     "lueckeMaxMin": 15.6,
     "sollProTag": null,
@@ -21,9 +21,39 @@
     "verdraengt": 0,
     "spanneH": 735.6,
     "erzeugtProTag": 3.3,
-    "widerspruch": "erzeugtProTag 3.3 gegen eine gemessene Kadenz von 97.5/Tag (Faktor 29.5) — die Kadenz ist gegen betfair und poly-global auf ein Prozent geprueft, diese Zahl nicht. NICHT als Beleg verwenden."
+    "widerspruch": "erzeugtProTag 3.3 gegen eine gemessene Kadenz von 95.8/Tag (Faktor 29.0) — die Kadenz ist gegen betfair und poly-global auf ein Prozent geprueft, diese Zahl nicht. NICHT als Beleg verwenden."
   },
   "runs": [
+    {
+      "ts": "2026-12-04T18:50:00.953463+00:00",
+      "workflow": "🟡 Betfair Radar (Betwatch)",
+      "runId": "47401583191",
+      "runUrl": "https://github.com/blummabet/Betting-Dashboard/actions/runs/47401583191",
+      "nSteps": 43,
+      "apiError": null,
+      "ok": true,
+      "failures": [],
+      "createdAt": "2026-12-04T18:48:12Z",
+      "startedAt": "2026-12-04T18:48:12Z",
+      "wartetS": 0.0,
+      "laeuftSeitS": 109.0,
+      "event": "workflow_dispatch"
+    },
+    {
+      "ts": "2026-12-04T18:34:53.646500+00:00",
+      "workflow": "🟡 Betfair Radar (Betwatch)",
+      "runId": "47398942095",
+      "runUrl": "https://github.com/blummabet/Betting-Dashboard/actions/runs/47398942095",
+      "nSteps": 43,
+      "apiError": null,
+      "ok": true,
+      "failures": [],
+      "createdAt": "2026-12-04T18:33:10Z",
+      "startedAt": "2026-12-04T18:33:10Z",
+      "wartetS": 0.0,
+      "laeuftSeitS": 103.6,
+      "event": "workflow_dispatch"
+    },
     {
       "ts": "2026-12-04T18:19:35.098211+00:00",
       "workflow": "🟡 Betfair Radar (Betwatch)",
@@ -293,36 +323,6 @@
       "wartetS": 0.0,
       "laeuftSeitS": 103.5,
       "event": "workflow_dispatch"
-    },
-    {
-      "ts": "2026-12-04T13:48:58.320041+00:00",
-      "workflow": "🟡 Betfair Radar (Betwatch)",
-      "runId": "47347245385",
-      "runUrl": "https://github.com/blummabet/Betting-Dashboard/actions/runs/47347245385",
-      "nSteps": 43,
-      "apiError": null,
-      "ok": true,
-      "failures": [],
-      "createdAt": "2026-12-04T13:47:33Z",
-      "startedAt": "2026-12-04T13:47:33Z",
-      "wartetS": 0.0,
-      "laeuftSeitS": 85.3,
-      "event": "workflow_dispatch"
-    },
-    {
-      "ts": "2026-12-04T13:38:58.076777+00:00",
-      "workflow": "🟡 Betfair Radar (Betwatch)",
-      "runId": "47345553084",
-      "runUrl": "https://github.com/blummabet/Betting-Dashboard/actions/runs/47345553084",
-      "nSteps": 43,
-      "apiError": null,
-      "ok": true,
-      "failures": [],
-      "createdAt": "2026-12-04T13:37:14Z",
-      "startedAt": "2026-12-04T13:37:14Z",
-      "wartetS": 0.0,
-      "laeuftSeitS": 104.1,
-      "event": "schedule"
     }
   ]
 }
