@@ -1,14 +1,14 @@
 {
   "slug": "betfair",
   "workflow": "🟡 Betfair Radar (Betwatch)",
-  "updatedAt": "2026-12-05T02:51:02.317454+00:00",
+  "updatedAt": "2026-12-05T03:05:50.179946+00:00",
   "ok": true,
   "kadenz": {
     "nLaeufe": 20,
     "spanneH": 4.8,
-    "proTag": 95.7,
+    "proTag": 95.8,
     "lueckeMinMin": 14.5,
-    "lueckeMedianMin": 15.1,
+    "lueckeMedianMin": 15.0,
     "lueckeMaxMin": 15.7,
     "sollProTag": null,
     "liefergradPct": null,
@@ -19,11 +19,26 @@
     "erzeugt": 100,
     "gelaufen": 100,
     "verdraengt": 0,
-    "spanneH": 739.3,
-    "erzeugtProTag": 3.2,
-    "widerspruch": "erzeugtProTag 3.2 gegen eine gemessene Kadenz von 95.7/Tag (Faktor 29.9) — die Kadenz ist gegen betfair und poly-global auf ein Prozent geprueft, diese Zahl nicht. NICHT als Beleg verwenden."
+    "spanneH": 737.5,
+    "erzeugtProTag": 3.3,
+    "widerspruch": "erzeugtProTag 3.3 gegen eine gemessene Kadenz von 95.8/Tag (Faktor 29.0) — die Kadenz ist gegen betfair und poly-global auf ein Prozent geprueft, diese Zahl nicht. NICHT als Beleg verwenden."
   },
   "runs": [
+    {
+      "ts": "2026-12-05T03:05:50.179946+00:00",
+      "workflow": "🟡 Betfair Radar (Betwatch)",
+      "runId": "47471147823",
+      "runUrl": "https://github.com/blummabet/Betting-Dashboard/actions/runs/47471147823",
+      "nSteps": 43,
+      "apiError": null,
+      "ok": true,
+      "failures": [],
+      "createdAt": "2026-12-05T03:04:07Z",
+      "startedAt": "2026-12-05T03:04:07Z",
+      "wartetS": 0.0,
+      "laeuftSeitS": 103.2,
+      "event": "workflow_dispatch"
+    },
     {
       "ts": "2026-12-05T02:51:02.317454+00:00",
       "workflow": "🟡 Betfair Radar (Betwatch)",
@@ -307,21 +322,6 @@
       "startedAt": "2026-12-04T22:18:37Z",
       "wartetS": 0.0,
       "laeuftSeitS": 96.2,
-      "event": "workflow_dispatch"
-    },
-    {
-      "ts": "2026-12-04T22:05:08.552279+00:00",
-      "workflow": "🟡 Betfair Radar (Betwatch)",
-      "runId": "47434544019",
-      "runUrl": "https://github.com/blummabet/Betting-Dashboard/actions/runs/47434544019",
-      "nSteps": 43,
-      "apiError": null,
-      "ok": true,
-      "failures": [],
-      "createdAt": "2026-12-04T22:03:35Z",
-      "startedAt": "2026-12-04T22:03:35Z",
-      "wartetS": 0.0,
-      "laeuftSeitS": 93.6,
       "event": "workflow_dispatch"
     }
   ]
