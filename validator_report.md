@@ -1,11 +1,11 @@
-# 🟡 Picks Validator — 05.12.2026 01:11
+# 🟡 Picks Validator — 05.12.2026 10:49
 
-**97 Spiele geprüft** · 🔴 0 Fehler · 🟡 71 Warnungen · 🔵 317 Hinweise
+**96 Spiele geprüft** · 🔴 0 Fehler · 🟡 70 Warnungen · 🔵 315 Hinweise
 
 ```
 =================================================================
   🐕 CocoBet — Picks Logik-Check
-  05.12.2026 01:11
+  05.12.2026 10:49
   Filter: nächste 3 Tag(e)
 =================================================================
 
@@ -1189,15 +1189,6 @@
 ─────────────────────────────────────────────────────────────────
   🇹🇷 Süper Lig  (rl=24)
 ─────────────────────────────────────────────────────────────────
-  🟡 WARNUNG [BOTRED_ASYMMETRIC_PRESSURE]
-     📅 05.12.2026  Konyaspor vs Gaziantep FK
-     Kellerduell-Narrativ aber asymmetrischer Druck: Gaziantep FK pressureRatio=0.31 vs Konyaspor pressureRatio=0.26. Nur eine Mannschaft kämpft wirklich — Angle zu vereinfacht.
-  🔵 HINWEIS [LOW_MOTIV_CARDS_CHECK]
-     📅 05.12.2026  Konyaspor vs Gaziantep FK
-     Konyaspor: motivationLevel='low' (fast gerettet) — Karten-Pick nur mit Schiedsrichter-Evidenz sinnvoll. Kein Fehler — manuell prüfen.
-  🔵 HINWEIS [TEAM_OVER_HOME_LOW_FV]
-     📅 05.12.2026  Konyaspor vs Gaziantep FK
-     Konyaspor expH≈1.25 (statischer Proxy) → FV über 1.5 = 35.5%. JS-expH aus xG/Att-Strength typischerweise höher — Gate greift dort zuverlässiger.
   🔵 HINWEIS [LOW_MOTIV_CARDS_CHECK]
      📅 05.12.2026  Amed vs Alanyaspor
      Alanyaspor: motivationLevel='low' (fast gerettet) — Karten-Pick nur mit Schiedsrichter-Evidenz sinnvoll. Kein Fehler — manuell prüfen.
@@ -1230,9 +1221,9 @@
      H2H Schnitt=3.1 Tore (3.0–3.5). Starke Dämpfung aktiv (sc -= 0.35). Falls Under 2.5 [medium] erscheint: Guard nicht stark genug.
 
 ═════════════════════════════════════════════════════════════════
-  Geprüft: 97 Spiele
-  🟡 71 Warnungen — manuelle Prüfung empfohlen
-  🔵 317 Hinweise — Pick-Richtung kontrollieren
+  Geprüft: 96 Spiele
+  🟡 70 Warnungen — manuelle Prüfung empfohlen
+  🔵 315 Hinweise — Pick-Richtung kontrollieren
 ═════════════════════════════════════════════════════════════════
 
 ```
