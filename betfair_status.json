@@ -22,9 +22,12 @@
       "id": "grosses_geld_bleibt_im_feed",
       "label": "Grosses Geld faellt nicht aus dem Feed",
       "severity": "error",
-      "ok": true,
-      "nFail": 0,
-      "failures": [],
+      "ok": false,
+      "nFail": 2,
+      "failures": [
+        "36352791: zuletzt 90.357 € und Anpfiff erst in 1.6 h — trotzdem nicht mehr im Feed",
+        "36352748: zuletzt 116.597 € und Anpfiff erst in 2.9 h — trotzdem nicht mehr im Feed"
+      ],
       "note": "Der Detail-Deckel darf nicht das teuerste Spiel schneiden — genau das ist am 08.09. passiert (alle vier CL-Spiele, Real Madrid mit 102.861 €)."
     },
     {
@@ -34,7 +37,7 @@
       "ok": false,
       "nFail": 1,
       "failures": [
-        "nur 18 von 190 Spielen mit Anpfiff in 6.0 h im Feed — fehlt u. a.: Italy (W) v Finland (W) (FIFA Women's World Cup Qualifiers); France (W) v Morocco (W) (Friendlies Women's International); Tenerife v Eldense (Spanish Segunda Division)"
+        "nur 10 von 177 Spielen mit Anpfiff in 6.0 h im Feed — fehlt u. a.: Braga v Arouca (Portuguese Primeira Liga); Italy (W) v Finland (W) (FIFA Women's World Cup Qualifiers); France (W) v Morocco (W) (Friendlies Women's International)"
       ],
       "note": "Der Detail-Deckel darf den heutigen Abend nicht fuer die Vorschau opfern — am 12.10. fehlten alle Spiele der naechsten 6 h (Orsomarso, 11.904 € HZ)."
     },
@@ -90,20 +93,23 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Kontingent: 356959 verbraucht, 4643041 uebrig"
+      "note": "Kontingent: 357982 verbraucht, 4642018 uebrig"
     },
     {
       "id": "anker_namensabgleich",
       "label": "Pinnacle-Anker scheitert nicht am eigenen Abgleich",
       "severity": "warn",
       "ok": false,
-      "nFail": 3,
+      "nFail": 6,
       "failures": [
+        "Al-Shabab v Kuwait SC (Kuwaiti Premier League): name — bester Kandidat „Al-Riyadh v Al-Hazem“",
+        "Golden Arrows v Kruger United FC (South African Premier Division): name — bester Kandidat „Manchester United v Coventry City“",
         "Red Arrows v AS Maniema Union (CAF Confederation Cup): name — bester Kandidat „USL Dunkerque v Red Star“",
-        "Qatar SC v Al-Wakra (Qatari Stars League): name — bester Kandidat „Al-Fayha v Al-Fateh“",
-        "Leverkusen v Mgladbach (German Bundesliga): name — bester Kandidat „Bayer Leverkusen v Borussia Monchengladbach“"
+        "Qatar SC v Al-Wakra (Qatari Stars League): name — bester Kandidat „Al-Riyadh v Al-Hazem“",
+        "Leverkusen v Mgladbach (German Bundesliga): name — bester Kandidat „Bayer Leverkusen v Borussia Monchengladbach“",
+        "SV Austria Salzburg v Rapid Vienna (Am) (Austrian Erste Liga): name — bester Kandidat „Union Berlin v Hamburger SV“"
       ],
-      "note": "ohne Anker: kein_kandidat 43 · kein_pinnacle 5 · name 3. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
+      "note": "ohne Anker: kein_kandidat 41 · kein_pinnacle 4 · name 6. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
     },
     {
       "id": "pinnacle_nicht_verworfen",
@@ -112,7 +118,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Quelle ohne Pinnacle: 4 — Bolton v Blackburn (26 Buecher, ohne Pinnacle); Watford v Millwall (26 Buecher, ohne Pinnacle); Bristol City v Swansea (21 Buecher, ohne Pinnacle); Sociedad B v Leganes (31 Buecher, ohne Pinnacle)"
+      "note": "Quelle ohne Pinnacle: 2 — Sociedad B v Leganes (28 Buecher, ohne Pinnacle); Stuttgart II v SG Sonnenhof (17 Buecher, ohne Pinnacle)"
     },
     {
       "id": "totals_vollstaendig",
@@ -121,7 +127,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Totals: 11 gewollt, 11 abgerufen, 0 mit Daten"
+      "note": "Totals: 10 gewollt, 10 abgerufen, 0 mit Daten"
     },
     {
       "id": "consensus_anchor_coverage",
@@ -187,6 +193,6 @@
       "note": "betfair_public_eval.py wertet Treffer/ROI der oeffentlichen Moneyflow-Signale aus. Nur geprueft, wenn die Datei einen Zeitstempel fuehrt."
     }
   ],
-  "nFail": 2,
-  "generatedAt": "2026-12-05T14:22:00.287593+00:00"
+  "nFail": 3,
+  "generatedAt": "2026-12-05T14:37:24.554616+00:00"
 }
