@@ -34,7 +34,7 @@
       "ok": false,
       "nFail": 1,
       "failures": [
-        "nur 68 von 218 Spielen mit Anpfiff in 6.0 h im Feed — fehlt u. a.: CFR Cluj v Rapid Bucharest (Romanian Liga I); Santa Clara v Porto (Portuguese Primeira Liga); Olympiakos v AEK Athens (Greek Super League)"
+        "nur 67 von 218 Spielen mit Anpfiff in 6.0 h im Feed — fehlt u. a.: Nyiregyhaza v MTK Budapest (Hungarian NB I); Olympiakos v AEK Athens (Greek Super League); Santa Clara v Porto (Portuguese Primeira Liga)"
       ],
       "note": "Der Detail-Deckel darf den heutigen Abend nicht fuer die Vorschau opfern — am 12.10. fehlten alle Spiele der naechsten 6 h (Orsomarso, 11.904 € HZ)."
     },
@@ -90,23 +90,22 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Kontingent: 349267 verbraucht, 4650733 uebrig"
+      "note": "Kontingent: 350146 verbraucht, 4649854 uebrig"
     },
     {
       "id": "anker_namensabgleich",
       "label": "Pinnacle-Anker scheitert nicht am eigenen Abgleich",
       "severity": "warn",
       "ok": false,
-      "nFail": 6,
+      "nFail": 5,
       "failures": [
         "Asteras U19 v Kifisia U19 (Greek Football League U19): zeit — bester Kandidat „Asteras Tripolis v AE Kifisia FC“ · 27.0h Anpfiff-Abstand",
-        "Panetolikos U19 v Athens FC U19 (Greek Football League U19): zeit — bester Kandidat „Panetolikos Agrinio v Atromitos Athens“ · 54.5h Anpfiff-Abstand",
         "Golden Arrows v Kruger United FC (South African Premier Division): name — bester Kandidat „Manchester United v Coventry City“",
         "Qatar SC v Al-Wakra (Qatari Stars League): name — bester Kandidat „Al-Fayha v Al-Fateh“",
         "Leverkusen v Mgladbach (German Bundesliga): name — bester Kandidat „Bayer Leverkusen v Borussia Monchengladbach“",
         "Karlsruhe v Holstein Kiel (German Bundesliga 2): name — bester Kandidat „Karlsruher SC v Holstein Kiel“"
       ],
-      "note": "ohne Anker: kein_kandidat 73 · name 4 · zeit 2. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
+      "note": "ohne Anker: kein_kandidat 73 · kein_pinnacle 1 · name 4 · zeit 1. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
     },
     {
       "id": "pinnacle_nicht_verworfen",
@@ -115,7 +114,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Quelle ohne Pinnacle: 0"
+      "note": "Quelle ohne Pinnacle: 1 — Konyaspor v Gaziantep FK (21 Buecher, ohne Pinnacle)"
     },
     {
       "id": "totals_vollstaendig",
@@ -124,7 +123,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Totals: 8 gewollt, 8 abgerufen, 0 mit Daten"
+      "note": "Totals: 9 gewollt, 9 abgerufen, 0 mit Daten"
     },
     {
       "id": "consensus_anchor_coverage",
@@ -191,5 +190,5 @@
     }
   ],
   "nFail": 2,
-  "generatedAt": "2026-12-05T12:06:26.357514+00:00"
+  "generatedAt": "2026-12-05T12:21:40.114117+00:00"
 }
