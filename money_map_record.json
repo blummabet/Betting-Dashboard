@@ -1,21 +1,21 @@
 {
-"generatedAt": "2026-12-05T20:52:32.090168+00:00",
+"generatedAt": "2026-12-05T21:07:07.181915+00:00",
 "byVerdict": {
 "konsens": {
-"n": 1065,
-"wins": 630,
-"hitRate": 0.5915,
+"n": 1068,
+"wins": 631,
+"hitRate": 0.5908,
 "polyN": 943,
 "polyWins": 553,
 "polyHitRate": 0.5864,
-"pinnN": 968,
-"pinnHitRate": 0.594,
-"nRoi": 1065,
-"roi": 0.0663,
-"roiLb": 0.0186,
-"nClv": 1065,
+"pinnN": 971,
+"pinnHitRate": 0.5932,
+"nRoi": 1068,
+"roi": 0.0647,
+"roiLb": 0.017,
+"nClv": 1068,
 "clv": 0.12,
-"clvLb": -0.0058
+"clvLb": -0.0066
 },
 "uneinig": {
 "n": 51,
@@ -52,9 +52,9 @@
 },
 "byLeague": {
 "English Premier League": {
-"n": 80,
-"wins": 41,
-"hitRate": 0.5125
+"n": 83,
+"wins": 42,
+"hitRate": 0.506
 },
 "Italian Serie A": {
 "n": 80,
@@ -455,15 +455,15 @@
 "clvLb": 0.0177
 },
 "weak": {
-"n": 481,
-"wins": 248,
-"hitRate": 0.5156,
-"nRoi": 481,
-"roi": 0.102,
-"roiLb": 0.0179,
-"nClv": 481,
+"n": 484,
+"wins": 249,
+"hitRate": 0.5145,
+"nRoi": 484,
+"roi": 0.0982,
+"roiLb": 0.0144,
+"nClv": 484,
 "clv": -0.0,
-"clvLb": -0.1744
+"clvLb": -0.1751
 }
 },
 "divergence": {
@@ -475,6 +475,63 @@
 "polyRate": 0.3958
 },
 "recent": [
+{
+"matchId": "36381682",
+"home": "Bournemouth",
+"away": "Hull",
+"league": "English Premier League",
+"verdict": "konsens",
+"moneySide": "home",
+"moneyName": "Bournemouth",
+"polySide": null,
+"winner": "away",
+"moneyWin": false,
+"polyWin": null,
+"ftScore": [
+0,
+2
+],
+"kickoff": "2026-12-05T15:00:00Z",
+"settledAt": "2026-12-05T21:07:06.954222+00:00"
+},
+{
+"matchId": "36381371",
+"home": "Aston Villa",
+"away": "Crystal Palace",
+"league": "English Premier League",
+"verdict": "konsens",
+"moneySide": "home",
+"moneyName": "Aston Villa",
+"polySide": null,
+"winner": "draw",
+"moneyWin": false,
+"polyWin": null,
+"ftScore": [
+3,
+3
+],
+"kickoff": "2026-12-05T15:00:00Z",
+"settledAt": "2026-12-05T21:07:06.954222+00:00"
+},
+{
+"matchId": "36381686",
+"home": "Leeds",
+"away": "Ipswich",
+"league": "English Premier League",
+"verdict": "konsens",
+"moneySide": "home",
+"moneyName": "Leeds",
+"polySide": null,
+"winner": "home",
+"moneyWin": true,
+"polyWin": null,
+"ftScore": [
+2,
+1
+],
+"kickoff": "2026-12-05T15:00:00Z",
+"settledAt": "2026-12-05T21:07:06.954222+00:00"
+},
 {
 "matchId": "36352747",
 "home": "Freiburg",
@@ -1177,76 +1234,19 @@
 ],
 "kickoff": "2026-11-29T14:05:00Z",
 "settledAt": "2026-11-29T20:20:04.839407+00:00"
-},
-{
-"matchId": "36327282",
-"home": "Sassuolo",
-"away": "Napoli",
-"league": "Italian Serie A",
-"verdict": "konsens",
-"moneySide": "away",
-"moneyName": "Napoli",
-"polySide": null,
-"winner": "draw",
-"moneyWin": false,
-"polyWin": null,
-"ftScore": [
-0,
-0
-],
-"kickoff": "2026-11-29T14:00:00Z",
-"settledAt": "2026-11-29T20:05:05.360642+00:00"
-},
-{
-"matchId": "36329798",
-"home": "Celta Vigo",
-"away": "Villarreal",
-"league": "Spanish La Liga",
-"verdict": "konsens",
-"moneySide": "home",
-"moneyName": "Celta Vigo",
-"polySide": null,
-"winner": "away",
-"moneyWin": false,
-"polyWin": null,
-"ftScore": [
-1,
-2
-],
-"kickoff": "2026-11-29T17:30:00Z",
-"settledAt": "2026-11-29T19:35:05.478075+00:00"
-},
-{
-"matchId": "36325606",
-"home": "Roma",
-"away": "AC Monza",
-"league": "Italian Serie A",
-"verdict": "konsens",
-"moneySide": "home",
-"moneyName": "Roma",
-"polySide": null,
-"winner": "home",
-"moneyWin": true,
-"polyWin": null,
-"ftScore": [
-4,
-0
-],
-"kickoff": "2026-11-29T17:00:00Z",
-"settledAt": "2026-11-29T19:04:52.037638+00:00"
 }
 ],
 "global": {
-"n": 1118,
-"wins": 648,
-"hitRate": 0.5796,
-"nRoi": 1118,
-"roi": 0.0625,
-"roiLb": 0.0146,
-"nClv": 1118,
+"n": 1121,
+"wins": 649,
+"hitRate": 0.5789,
+"nRoi": 1121,
+"roi": 0.0609,
+"roiLb": 0.0131,
+"nClv": 1121,
 "clv": 0.11,
-"clvLb": -0.015
+"clvLb": -0.0157
 },
-"pending": 13,
+"pending": 10,
 "ausgeschlossenLive": 869
 }
