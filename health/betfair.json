@@ -1,13 +1,13 @@
 {
   "slug": "betfair",
   "workflow": "🟡 Betfair Radar (Betwatch)",
-  "updatedAt": "2026-12-05T16:22:49.523477+00:00",
+  "updatedAt": "2026-12-05T16:37:19.869299+00:00",
   "ok": true,
   "kadenz": {
     "nLaeufe": 20,
-    "spanneH": 4.5,
-    "proTag": 100.9,
-    "lueckeMinMin": 4.0,
+    "spanneH": 4.7,
+    "proTag": 97.1,
+    "lueckeMinMin": 10.8,
     "lueckeMedianMin": 14.9,
     "lueckeMaxMin": 15.8,
     "sollProTag": null,
@@ -21,9 +21,24 @@
     "verdraengt": 0,
     "spanneH": 738.4,
     "erzeugtProTag": 3.3,
-    "widerspruch": "erzeugtProTag 3.3 gegen eine gemessene Kadenz von 100.9/Tag (Faktor 30.6) — die Kadenz ist gegen betfair und poly-global auf ein Prozent geprueft, diese Zahl nicht. NICHT als Beleg verwenden."
+    "widerspruch": "erzeugtProTag 3.3 gegen eine gemessene Kadenz von 97.1/Tag (Faktor 29.4) — die Kadenz ist gegen betfair und poly-global auf ein Prozent geprueft, diese Zahl nicht. NICHT als Beleg verwenden."
   },
   "runs": [
+    {
+      "ts": "2026-12-05T16:37:19.869299+00:00",
+      "workflow": "🟡 Betfair Radar (Betwatch)",
+      "runId": "47542929599",
+      "runUrl": "https://github.com/blummabet/Betting-Dashboard/actions/runs/47542929599",
+      "nSteps": 43,
+      "apiError": null,
+      "ok": true,
+      "failures": [],
+      "createdAt": "2026-12-05T16:35:38Z",
+      "startedAt": "2026-12-05T16:35:38Z",
+      "wartetS": 0.0,
+      "laeuftSeitS": 101.9,
+      "event": "workflow_dispatch"
+    },
     {
       "ts": "2026-12-05T16:22:49.523477+00:00",
       "workflow": "🟡 Betfair Radar (Betwatch)",
@@ -308,21 +323,6 @@
       "wartetS": 0.0,
       "laeuftSeitS": 99.2,
       "event": "schedule"
-    },
-    {
-      "ts": "2026-12-05T11:51:41.707277+00:00",
-      "workflow": "🟡 Betfair Radar (Betwatch)",
-      "runId": "47516473683",
-      "runUrl": "https://github.com/blummabet/Betting-Dashboard/actions/runs/47516473683",
-      "nSteps": 43,
-      "apiError": null,
-      "ok": true,
-      "failures": [],
-      "createdAt": "2026-12-05T11:50:05Z",
-      "startedAt": "2026-12-05T11:50:05Z",
-      "wartetS": 0.0,
-      "laeuftSeitS": 96.7,
-      "event": "workflow_dispatch"
     }
   ]
 }
