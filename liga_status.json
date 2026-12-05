@@ -34,7 +34,7 @@
       "ok": false,
       "nFail": 1,
       "failures": [
-        "💹 Liga (Top-5) Poly Positionen überwachen: seit 987 h kein Lauf mehr verzeichnet"
+        "💹 Liga (Top-5) Poly Positionen überwachen: seit 1002 h kein Lauf mehr verzeichnet"
       ],
       "note": "Quelle: health/*.json (run_health.py). Leere Liste heisst hier wirklich 'nichts gescheitert' — ein nicht abfragbarer Lauf steht oben als UNBEKANNT."
     },
@@ -207,7 +207,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "92/92 mit AH · 92/92 mit Public-O/U."
+      "note": "89/89 mit AH · 88/89 mit Public-O/U."
     },
     {
       "id": "odds_freshness",
@@ -276,9 +276,13 @@
       "id": "lineup_present",
       "label": "Aufstellung da vor Anpfiff (T-90min)",
       "severity": "warn",
-      "ok": true,
-      "nFail": 0,
-      "failures": [],
+      "ok": false,
+      "nFail": 3,
+      "failures": [
+        "65-51: Anpfiff in 57min, KEINE Aufstellung",
+        "533-548: Anpfiff in 57min, KEINE Aufstellung",
+        "169-162: Anpfiff in 57min, KEINE Aufstellung"
+      ],
       "note": "lineup_signal braucht die Startelf. War leer wegen Namens-Match + Wien-Zeit-Bug."
     },
     {
@@ -371,9 +375,11 @@
       "id": "safer_line_applied",
       "label": "Safer-Line abgeleitet wo verfügbar (≥1.35)",
       "severity": "warn",
-      "ok": true,
-      "nFail": 0,
-      "failures": [],
+      "ok": false,
+      "nFail": 1,
+      "failures": [
+        "79-108 Heimsieg @1.42: sichere Linie Doppelte Chance — 1X @1.385 verfügbar (≥1.35), nicht abgeleitet"
+      ],
       "note": "Steam-Pick auf riskanter Linie obwohl sichere Linie ≥1.35 verfügbar — Ableitung greift nicht (oder Pick ist frozen von vor dem Fix)."
     },
     {
@@ -556,7 +562,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "40000/40000 Zeilen · 38.1 Tage Fenster (2026-10-27 bis 2026-12-05). Kurzes Fenster bei freiem Deckel ist normal (der Track fuellt sich); kurzes Fenster AM Deckel ist der Fehler."
+      "note": "40000/40000 Zeilen · 38.0 Tage Fenster (2026-10-28 bis 2026-12-05). Kurzes Fenster bei freiem Deckel ist normal (der Track fuellt sich); kurzes Fenster AM Deckel ist der Fehler."
     },
     {
       "id": "betfair_liefert",
@@ -565,7 +571,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Job vor 0.1h · jüngste Daten vor 0.2h. Ein alter Job mit alten Daten ist ein Ausfall (das meldet der Lauf-Wächter); ein FRISCHER Job mit alten Daten ist ein stiller Schreibfehler."
+      "note": "Job vor 1.2h · jüngste Daten vor 1.2h. Ein alter Job mit alten Daten ist ein Ausfall (das meldet der Lauf-Wächter); ein FRISCHER Job mit alten Daten ist ein stiller Schreibfehler."
     },
     {
       "id": "poly_global_liefert",
@@ -574,9 +580,9 @@
       "ok": false,
       "nFail": 1,
       "failures": [
-        "Der Job lief vor 0.1h, aber die jüngste Poly-Global-Scan-Datei ist 533.4h alt (poly_wallet_track 533.4h, poly_money_broad 533.4h). Der Workflow läuft und liefert NICHTS — am 02.09.2026 zweimal passiert: morgens scheiterte `git add` an einem fehlenden Pfad (staged dann gar nichts), abends beim Poly-Scan aus anderer Ursache."
+        "Der Job lief vor 1.2h, aber die jüngste Poly-Global-Scan-Datei ist 549.0h alt (poly_wallet_track 549.0h, poly_money_broad 549.0h). Der Workflow läuft und liefert NICHTS — am 02.09.2026 zweimal passiert: morgens scheiterte `git add` an einem fehlenden Pfad (staged dann gar nichts), abends beim Poly-Scan aus anderer Ursache."
       ],
-      "note": "Job vor 0.1h · jüngste Daten vor 533.4h. Ein alter Job mit alten Daten ist ein Ausfall (das meldet der Lauf-Wächter); ein FRISCHER Job mit alten Daten ist ein stiller Schreibfehler."
+      "note": "Job vor 1.2h · jüngste Daten vor 549.0h. Ein alter Job mit alten Daten ist ein Ausfall (das meldet der Lauf-Wächter); ein FRISCHER Job mit alten Daten ist ein stiller Schreibfehler."
     },
     {
       "id": "pinn_anker",
@@ -585,16 +591,18 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "43 von 43 Ankern der Handliste treffen den Feed · 427 Ligastrings gesehen · Anker liegt auf 97% von 61 offenen Spielen (aus 41 geholten Wettbewerben). Eine niedrige Abdeckung der HANDLISTE ist kein Fehler mehr (der globale Pool faengt den Rest); ein toter Eintrag schon."
+      "note": "43 von 43 Ankern der Handliste treffen den Feed · 429 Ligastrings gesehen · Anker liegt auf 83% von 30 offenen Spielen (aus 41 geholten Wettbewerben). Eine niedrige Abdeckung der HANDLISTE ist kein Fehler mehr (der globale Pool faengt den Rest); ein toter Eintrag schon."
     },
     {
       "id": "buecher_punkte",
       "label": "Bücher-Punktestand sieht mehr als ein Buch",
       "severity": "error",
-      "ok": true,
-      "nFail": 0,
-      "failures": [],
-      "note": "78 Spiele bewertet · 56 mit mindestens einem fremden Buch · beste Punktzahl 6. Ein leeres Fenster ist kein Fehler; ein dauerhaft einsamer Betfair-Score schon."
+      "ok": false,
+      "nFail": 1,
+      "failures": [
+        "41 Spiele bewertet, aber bei KEINEM war ein zweites Buch erhoben (Nenner überall < 7). Der Punktestand misst dann nur Betfair gegen sich selbst — genau die Bauform, die gemessen NICHT trägt. Poly-Vorfenster und Pinnacle-Abdeckung prüfen."
+      ],
+      "note": "41 Spiele bewertet · 0 mit mindestens einem fremden Buch · beste Punktzahl 3. Ein leeres Fenster ist kein Fehler; ein dauerhaft einsamer Betfair-Score schon."
     },
     {
       "id": "vorregistrierung",
@@ -603,7 +611,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "🔒 Fade-Unter · Ganzspiel-Torlinie: 6811/200 seit 89d · 🔒 Bücher-Score ≥7 von 10: 31/69 seit 94d · 🔒 Liga · Conviction ab 5: 264/80 seit 85d · 🔒 E-Sport ohne Wallet-Nachweis: 443/120 seit 89d · 🔒 Poly-Auswahl · von Betfair bestätigt: 631/60 seit 94d"
+      "note": "🔒 Fade-Unter · Ganzspiel-Torlinie: 6817/200 seit 89d · 🔒 Bücher-Score ≥7 von 10: 29/40 seit 95d · 🔒 Liga · Conviction ab 5: 266/80 seit 85d · 🔒 E-Sport ohne Wallet-Nachweis: 443/120 seit 89d · 🔒 Poly-Auswahl · von Betfair bestätigt: 631/60 seit 95d"
     },
     {
       "id": "killer_push_buch",
@@ -624,6 +632,6 @@
       "note": "0 von 0 ist ein ruhiger Tag (oder eine Laenderspielpause, in der wir gar keine passenden Partien haben). 0 von N ist ein Bruch."
     }
   ],
-  "nFail": 4,
-  "generatedAt": "2026-12-05T00:58:51.755935+00:00"
+  "nFail": 7,
+  "generatedAt": "2026-12-05T16:32:10.182746+00:00"
 }

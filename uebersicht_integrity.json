@@ -171,26 +171,26 @@
       "failures": [],
       "nFail": 0,
       "ok": true,
-      "hinweis": "71 Picks im Fenster, 21 % ohne Preis-Signal."
+      "hinweis": "72 Picks im Fenster, 21 % ohne Preis-Signal."
     },
     {
       "label": "Stumme Signale: wer hat nie gefeuert?",
       "severity": "warn",
       "failures": [
-        "polymarket_sharp: 0 Feuerungen in 592 abgerechneten Picks — entweder ohne Zustaendigkeit in diesem Datensatz oder stumm defekt (wie polymarket_sharp bis 06.09.)",
+        "polymarket_sharp: 0 Feuerungen in 593 abgerechneten Picks — entweder ohne Zustaendigkeit in diesem Datensatz oder stumm defekt (wie polymarket_sharp bis 06.09.)",
         "betfair_coherence: stumm, aber erklaert — 07.09.2026 gemessen: seit der Fit-Schranke (MAX_RMSE 0,02 + Leave-one-out, 06.09.) feuert es fast nie — richtigerweise. Ueber 633 Sprossen aus 150 Spielen blieben 8 echte Kanten >= 4 pp, alle in duennen Ligen (Kasachstan, Litauen, Norwegen 2, Estland), keine einzige in den Top 5. Die Betfair-Tormarkt-Leiter ist auf unserer Aufloesung arbitragefrei.",
         "game_state_openness: stumm, aber erklaert — 07.09.2026 gemessen: braucht asymmetrische Verzweiflung spaet in der Saison. Aktuell Spieltag 3-4 von 34-38, also 34 Runden offen — der Tabellendruck ist per Konstruktion nahe null. Vor dem Winter ist Stille hier der richtige Zustand."
       ],
       "nFail": 3,
       "ok": false,
-      "hinweis": "9 von 33 Signalen schweigen ueber 592 Picks — davon 6 bewusst abgeschaltet (altitude_signal, incentive_signal, pressure_index, steam_lag, travel_burden, weather_signal), 3 an und trotzdem stumm."
+      "hinweis": "9 von 33 Signalen schweigen ueber 593 Picks — davon 6 bewusst abgeschaltet (altitude_signal, incentive_signal, pressure_index, steam_lag, travel_burden, weather_signal), 3 an und trotzdem stumm."
     },
     {
       "label": "Signal-Bilanz: schadet ein Signal belegt?",
       "severity": "warn",
       "failures": [
-        "apif_predictions schadet belegt: Ausgang -0.052 schlechter als ohne (OG -0.008, n=65/352) — abwerten oder nur noch beobachten",
-        "injury schadet belegt: Ausgang -0.043 schlechter als ohne (OG -0.011, n=216/201) — abwerten oder nur noch beobachten",
+        "apif_predictions schadet belegt: Ausgang -0.052 schlechter als ohne (OG -0.008, n=65/353) — abwerten oder nur noch beobachten",
+        "injury schadet belegt: Ausgang -0.042 schlechter als ohne (OG -0.010, n=216/202) — abwerten oder nur noch beobachten",
         "opener_move schadet belegt: CLV -0.82 pp schlechter als ohne dieses Signal (OG -0.30, n=99/232) — abwerten oder nur noch beobachten"
       ],
       "nFail": 3,
@@ -201,11 +201,11 @@
       "label": "Fade-Unter: haelt die Kontrollgruppe?",
       "severity": "error",
       "failures": [
-        "Match Odds H: der Fade gewinnt hier BELEGT (+9.1 %, UG +4.7 %, Geldseite +1.7 pp) — die Rechnung misst sich selbst, der Befund traegt nicht"
+        "Match Odds H: der Fade gewinnt hier BELEGT (+10.0 %, UG +5.6 %, Geldseite +1.6 pp) — die Rechnung misst sich selbst, der Befund traegt nicht"
       ],
       "nFail": 1,
       "ok": false,
-      "hinweis": "seit Vorregistrierung n=6811 (UG +46.9 %) · Rueckblick n=0, nicht Teil des Urteils."
+      "hinweis": "seit Vorregistrierung n=6817 (UG +47.3 %) · Rueckblick n=0, nicht Teil des Urteils."
     },
     {
       "label": "CLV-Urteil passt zur CLV-Zahl",
@@ -255,8 +255,8 @@
       "label": "Positionswert ist frisch",
       "severity": "warn",
       "failures": [
-        "liga_poly_balance.json: Positionswert $14.81 stammt aus einem Lauf vor 987 h — die Datei selbst ist 987 h alt — der Produzent laeuft nicht, das ist kein API-Problem",
-        "mls_poly_balance.json: Positionswert $0.00 stammt aus einem Lauf vor 976 h — die Datei selbst ist 976 h alt — der Produzent laeuft nicht, das ist kein API-Problem"
+        "liga_poly_balance.json: Positionswert $14.81 stammt aus einem Lauf vor 1002 h — die Datei selbst ist 1002 h alt — der Produzent laeuft nicht, das ist kein API-Problem",
+        "mls_poly_balance.json: Positionswert $0.00 stammt aus einem Lauf vor 992 h — die Datei selbst ist 992 h alt — der Produzent laeuft nicht, das ist kein API-Problem"
       ],
       "nFail": 2,
       "ok": false,
@@ -278,7 +278,7 @@
       "failures": [],
       "nFail": 0,
       "ok": true,
-      "hinweis": "1919 Zeilen · 1904 abgerechnet · 1 offen"
+      "hinweis": "1945 Zeilen · 1921 abgerechnet · 10 offen"
     },
     {
       "label": "Artefakte sind lesbar",
@@ -334,7 +334,7 @@
       "label": "Serien-Buch zeigt beide Buecher",
       "severity": "warn",
       "failures": [
-        "die beiden Serien-Buecher sind 7.6 h auseinander (Liga 1272.3 h, MLS 1279.9 h) — ein gemeinsamer Stempel unterschlaegt den aelteren"
+        "die beiden Serien-Buecher sind 7.6 h auseinander (Liga 1287.8 h, MLS 1295.4 h) — ein gemeinsamer Stempel unterschlaegt den aelteren"
       ],
       "nFail": 1,
       "ok": false,
@@ -342,5 +342,5 @@
     }
   ],
   "nFail": 11,
-  "generatedAt": "2026-12-05T00:58:52.425982+00:00"
+  "generatedAt": "2026-12-05T16:32:10.915716+00:00"
 }
