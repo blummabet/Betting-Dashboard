@@ -25,12 +25,12 @@
       "ok": false,
       "nFail": 6,
       "failures": [
-        "36381287: zuletzt 1.403.371 € und Anpfiff erst in 0.6 h — trotzdem nicht mehr im Feed",
-        "36352791: zuletzt 90.357 € und Anpfiff erst in 0.9 h — trotzdem nicht mehr im Feed",
-        "36370730: zuletzt 123.255 € und Anpfiff erst in 1.6 h — trotzdem nicht mehr im Feed",
-        "36381692: zuletzt 148.832 € und Anpfiff erst in 2.1 h — trotzdem nicht mehr im Feed",
-        "36352748: zuletzt 116.597 € und Anpfiff erst in 2.1 h — trotzdem nicht mehr im Feed",
-        "36352770: zuletzt 182.934 € und Anpfiff erst in 2.1 h — trotzdem nicht mehr im Feed"
+        "36381287: zuletzt 1.403.371 € und Anpfiff erst in 0.4 h — trotzdem nicht mehr im Feed",
+        "36352791: zuletzt 90.357 € und Anpfiff erst in 0.6 h — trotzdem nicht mehr im Feed",
+        "36370730: zuletzt 123.255 € und Anpfiff erst in 1.4 h — trotzdem nicht mehr im Feed",
+        "36381692: zuletzt 148.832 € und Anpfiff erst in 1.9 h — trotzdem nicht mehr im Feed",
+        "36352748: zuletzt 116.597 € und Anpfiff erst in 1.9 h — trotzdem nicht mehr im Feed",
+        "36352770: zuletzt 182.934 € und Anpfiff erst in 1.9 h — trotzdem nicht mehr im Feed"
       ],
       "note": "Der Detail-Deckel darf nicht das teuerste Spiel schneiden — genau das ist am 08.09. passiert (alle vier CL-Spiele, Real Madrid mit 102.861 €)."
     },
@@ -41,7 +41,7 @@
       "ok": false,
       "nFail": 1,
       "failures": [
-        "nur 0 von 102 Spielen mit Anpfiff in 6.0 h im Feed — fehlt u. a.: Club 2 de Mayo v Nacional (Par) (Paraguayan Primera Division); Palestino v Everton De Vina (Chilean Primera Division); La Serena v Audax Italiano (Chilean Primera Division)"
+        "nur 0 von 96 Spielen mit Anpfiff in 6.0 h im Feed — fehlt u. a.: Aucas v Univ Catolica (Ecu) (Ecuadorian Serie A); LDU v Independiente (Ecu) (Ecuadorian Serie A); La Serena v Audax Italiano (Chilean Primera Division)"
       ],
       "note": "Der Detail-Deckel darf den heutigen Abend nicht fuer die Vorschau opfern — am 12.10. fehlten alle Spiele der naechsten 6 h (Orsomarso, 11.904 € HZ)."
     },
@@ -97,30 +97,42 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Kontingent: 360382 verbraucht, 4639618 uebrig"
+      "note": "Kontingent: 361065 verbraucht, 4638935 uebrig"
     },
     {
       "id": "anker_namensabgleich",
       "label": "Pinnacle-Anker scheitert nicht am eigenen Abgleich",
       "severity": "warn",
       "ok": false,
-      "nFail": 13,
+      "nFail": 27,
       "failures": [
+        "Lusail v Al Rayyan (Qatari Stars League): name — bester Kandidat „Al-Riyadh v Al-Hazem“",
+        "Al Sharjah v Al-Khaleej Khor Fakkan (UAE Arabian Gulf League): zeit — bester Kandidat „Al-Faisaly KSA FC v Al-Khaleej“ · 119.3h Anpfiff-Abstand",
+        "Al Dhafra v Bani Yas (UAE Arabian Gulf League): name — bester Kandidat „Al-Riyadh v Al-Hazem“",
         "Al Msnaa v Saham (Omani Professional League): name — bester Kandidat „Al-Riyadh v Al-Hazem“",
+        "Walton & Hersham v Billericay Town (English National League South): name — bester Kandidat „Walsall v Crawley Town“",
+        "Southend v Harrogate Town (English National League): name — bester Kandidat „Walsall v Crawley Town“",
+        "Bedford Town v Morecambe (English National League North): name — bester Kandidat „Walsall v Crawley Town“",
         "Queens Park v Arbroath (Scottish Championship): name — bester Kandidat „Stoke City v Queens Park Rangers“",
+        "Elgin City FC v Annan (Scottish League Two): name — bester Kandidat „Tranmere Rovers v Salford City“",
         "Tonbridge Angels v Dorking Wanderers (English National League South): name — bester Kandidat „Wolverhampton Wanderers v Southampton“",
-        "Elgin City FC v Annan (Scottish League Two): name — bester Kandidat „Charlton Athletic v Birmingham City“",
+        "Spennymoor Town v AFC Telford (English National League North): name — bester Kandidat „Walsall v Crawley Town“",
+        "Worksop Town v Radcliffe Borough (English National League North): name — bester Kandidat „Walsall v Crawley Town“",
+        "Brackley Town v Marine FC (English National League North): name — bester Kandidat „Walsall v Crawley Town“",
+        "Hednesford Town v Darlington (English National League North): name — bester Kandidat „Walsall v Crawley Town“",
+        "Stirling v Edinburgh City (Scottish League Two): name — bester Kandidat „Tranmere Rovers v Salford City“",
+        "Hampton and Richmond v Farnham Town (English National League South): name — bester Kandidat „Walsall v Crawley Town“",
         "Al-Muharraq v Aali Club (Bahraini Premier): name — bester Kandidat „Al-Riyadh v Al-Hazem“",
-        "Stirling v Edinburgh City (Scottish League Two): name — bester Kandidat „Charlton Athletic v Birmingham City“",
-        "Farnborough FC v Truro City (English National League South): name — bester Kandidat „Charlton Athletic v Birmingham City“",
-        "Chester v Oxford City (English National League North): name — bester Kandidat „Charlton Athletic v Birmingham City“",
+        "Farnborough FC v Truro City (English National League South): name — bester Kandidat „Tranmere Rovers v Salford City“",
+        "Chester v Oxford City (English National League North): name — bester Kandidat „Tranmere Rovers v Salford City“",
+        "Chelmsford v Slough Town (English National League South): name — bester Kandidat „Walsall v Crawley Town“",
+        "Southport v Merthyr Town (English National League North): name — bester Kandidat „Walsall v Crawley Town“",
+        "Hereford FC v Hebburn Town (English National League North): name — bester Kandidat „Walsall v Crawley Town“",
         "Al-Shabab v Kuwait SC (Kuwaiti Premier League): name — bester Kandidat „Al-Riyadh v Al-Hazem“",
         "Leverkusen v Mgladbach (German Bundesliga): name — bester Kandidat „Bayer Leverkusen v Borussia Monchengladbach“",
-        "Stoke v QPR (English Sky Bet Championship): name — bester Kandidat „Stoke City v Queens Park Rangers“",
-        "Aalesunds v Bodo Glimt (Norwegian Eliteserien): name — bester Kandidat „Aalesund v Bodø/Glimt“",
-        "SV Austria Salzburg v Rapid Vienna (Am) (Austrian Erste Liga): name — bester Kandidat „Union Berlin v Hamburger SV“"
+        "Stoke v QPR (English Sky Bet Championship): name — bester Kandidat „Stoke City v Queens Park Rangers“"
       ],
-      "note": "ohne Anker: kein_kandidat 70 · kein_pinnacle 2 · name 13. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
+      "note": "ohne Anker: kein_kandidat 51 · kein_pinnacle 5 · name 26 · zeit 1. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
     },
     {
       "id": "pinnacle_nicht_verworfen",
@@ -129,7 +141,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Quelle ohne Pinnacle: 2 — Cesena v Carrarese (27 Buecher, ohne Pinnacle); Cracovia Krakow v Widzew Lodz (31 Buecher, ohne Pinnacle)"
+      "note": "Quelle ohne Pinnacle: 4 — Modena v Arezzo (23 Buecher, ohne Pinnacle); Cesena v Carrarese (19 Buecher, ohne Pinnacle); Cracovia Krakow v Widzew Lodz (25 Buecher, ohne Pinnacle); Al Riyadh SC v Al-Hazm (KSA) (23 Buecher, ohne Pinnacle)"
     },
     {
       "id": "totals_vollstaendig",
@@ -138,7 +150,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Totals: 12 gewollt, 12 abgerufen, 0 mit Daten"
+      "note": "Totals: 16 gewollt, 16 abgerufen, 0 mit Daten"
     },
     {
       "id": "consensus_anchor_coverage",
@@ -205,5 +217,5 @@
     }
   ],
   "nFail": 3,
-  "generatedAt": "2026-12-05T15:22:15.258618+00:00"
+  "generatedAt": "2026-12-05T15:36:57.075291+00:00"
 }
