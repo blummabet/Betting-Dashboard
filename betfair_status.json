@@ -25,7 +25,7 @@
       "ok": false,
       "nFail": 1,
       "failures": [
-        "36352774: zuletzt 31.441 € und Anpfiff erst in 46.9 h — trotzdem nicht mehr im Feed"
+        "36352774: zuletzt 31.441 € und Anpfiff erst in 46.6 h — trotzdem nicht mehr im Feed"
       ],
       "note": "Der Detail-Deckel darf nicht das teuerste Spiel schneiden — genau das ist am 08.09. passiert (alle vier CL-Spiele, Real Madrid mit 102.861 €)."
     },
@@ -60,17 +60,9 @@
       "id": "direction_covers_money",
       "label": "Richtung/Vor-Quote deckt Geld-Spiele (Braga-Schutz)",
       "severity": "error",
-      "ok": false,
-      "nFail": 7,
-      "failures": [
-        "nur 22/37 aufgewaermte Geld-Spiele mit Vor-Quote (59% < 60%) → Sprung-/Sub-Schwellen-Guards laufen blind",
-        "Genoa v Torino: keine Vor-Quote fuer 'The Draw'",
-        "Osasuna v Elche: keine Vor-Quote fuer 'Osasuna'",
-        "Newcastle v Sunderland: keine Vor-Quote fuer 'Newcastle'",
-        "Everton v Fulham: keine Vor-Quote fuer 'Everton'",
-        "ESTAC Troyes v Lyon: keine Vor-Quote fuer 'Lyon'",
-        "Lazio v Atalanta: keine Vor-Quote fuer 'Lazio'"
-      ],
+      "ok": true,
+      "nFail": 0,
+      "failures": [],
       "note": "leadPrev aus betfair_direction.json traegt die Sprung-Erkennung UND den Sub-Schwellen-Filter. Ohne Vor-Quote koennen beide die Post-Tor-Push nicht mehr abfangen."
     },
     {
@@ -98,7 +90,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Kontingent: 379652 verbraucht, 4620348 uebrig"
+      "note": "Kontingent: 380447 verbraucht, 4619553 uebrig"
     },
     {
       "id": "anker_namensabgleich",
@@ -107,10 +99,10 @@
       "ok": false,
       "nFail": 2,
       "failures": [
-        "AS Real Bamako v Club Sportif Sfaxien (CAF Confederation Cup): name — bester Kandidat „Athletic Bilbao v Real Madrid“",
+        "Al Wasl v Al-Ittihad (AFC Champions League): zeit — bester Kandidat „Al-Ittihad v Al-Ahli“ · 97.5h Anpfiff-Abstand",
         "CDT Real Oruro v Real Tomayapo (Bolivian Liga de Futbol Profesional): zeit — bester Kandidat „Real Betis v Real Racing Club de Santander“ · 168.5h Anpfiff-Abstand"
       ],
-      "note": "ohne Anker: kein_kandidat 36 · kein_pinnacle 2 · name 1 · zeit 1. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
+      "note": "ohne Anker: kein_kandidat 38 · kein_pinnacle 1 · zeit 2. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
     },
     {
       "id": "pinnacle_nicht_verworfen",
@@ -119,7 +111,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Quelle ohne Pinnacle: 2 — Barcelona v Celta Vigo (37 Buecher, ohne Pinnacle); Hannover v Hertha Berlin (31 Buecher, ohne Pinnacle)"
+      "note": "Quelle ohne Pinnacle: 1 — Hannover v Hertha Berlin (28 Buecher, ohne Pinnacle)"
     },
     {
       "id": "totals_vollstaendig",
@@ -128,7 +120,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Totals: 12 gewollt, 12 abgerufen, 0 mit Daten"
+      "note": "Totals: 11 gewollt, 11 abgerufen, 0 mit Daten"
     },
     {
       "id": "consensus_anchor_coverage",
@@ -194,6 +186,6 @@
       "note": "betfair_public_eval.py wertet Treffer/ROI der oeffentlichen Moneyflow-Signale aus. Nur geprueft, wenn die Datei einen Zeitstempel fuehrt."
     }
   ],
-  "nFail": 3,
-  "generatedAt": "2026-12-05T21:07:31.263666+00:00"
+  "nFail": 2,
+  "generatedAt": "2026-12-05T21:23:04.928038+00:00"
 }
