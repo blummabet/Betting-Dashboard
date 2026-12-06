@@ -25,12 +25,12 @@
       "ok": false,
       "nFail": 6,
       "failures": [
-        "36381340: zuletzt 1.256.249 € und Anpfiff erst in 0.1 h — trotzdem nicht mehr im Feed",
-        "36352802: zuletzt 151.923 € und Anpfiff erst in 0.6 h — trotzdem nicht mehr im Feed",
-        "36352771: zuletzt 78.594 € und Anpfiff erst in 1.1 h — trotzdem nicht mehr im Feed",
-        "36352761: zuletzt 173.833 € und Anpfiff erst in 3.3 h — trotzdem nicht mehr im Feed",
-        "36352804: zuletzt 65.128 € und Anpfiff erst in 3.3 h — trotzdem nicht mehr im Feed",
-        "36352772: zuletzt 135.280 € und Anpfiff erst in 3.6 h — trotzdem nicht mehr im Feed"
+        "36352802: zuletzt 151.923 € und Anpfiff erst in 0.3 h — trotzdem nicht mehr im Feed",
+        "36352771: zuletzt 78.594 € und Anpfiff erst in 0.8 h — trotzdem nicht mehr im Feed",
+        "36352761: zuletzt 173.833 € und Anpfiff erst in 3.1 h — trotzdem nicht mehr im Feed",
+        "36352804: zuletzt 65.128 € und Anpfiff erst in 3.1 h — trotzdem nicht mehr im Feed",
+        "36352772: zuletzt 135.280 € und Anpfiff erst in 3.3 h — trotzdem nicht mehr im Feed",
+        "36352774: zuletzt 38.960 € und Anpfiff erst in 27.3 h — trotzdem nicht mehr im Feed"
       ],
       "note": "Der Detail-Deckel darf nicht das teuerste Spiel schneiden — genau das ist am 08.09. passiert (alle vier CL-Spiele, Real Madrid mit 102.861 €)."
     },
@@ -41,7 +41,7 @@
       "ok": false,
       "nFail": 1,
       "failures": [
-        "nur 0 von 66 Spielen mit Anpfiff in 6.0 h im Feed — fehlt u. a.: CA Atlanta v Deportivo Madryn (Argentinian Primera Nacional); Sol de America v Deportivo Recoleta (Paraguayan Cup); Moca FC v Vega Real (Other Competitions Soccer)"
+        "nur 0 von 54 Spielen mit Anpfiff in 6.0 h im Feed — fehlt u. a.: Sol de America v Deportivo Recoleta (Paraguayan Cup); Penarol v Liverpool Montevideo (Uruguayan Primera Division); River Plate v CA Independiente (Argentinian Primera Division)"
       ],
       "note": "Der Detail-Deckel darf den heutigen Abend nicht fuer die Vorschau opfern — am 12.10. fehlten alle Spiele der naechsten 6 h (Orsomarso, 11.904 € HZ)."
     },
@@ -97,16 +97,18 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Kontingent: 442000 verbraucht, 4558000 uebrig"
+      "note": "Kontingent: 442765 verbraucht, 4557235 uebrig"
     },
     {
       "id": "anker_namensabgleich",
       "label": "Pinnacle-Anker scheitert nicht am eigenen Abgleich",
       "severity": "warn",
-      "ok": true,
-      "nFail": 0,
-      "failures": [],
-      "note": "ohne Anker: kein_kandidat 25 · kein_pinnacle 3. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
+      "ok": false,
+      "nFail": 1,
+      "failures": [
+        "Al Fahaheel FC v Al Salmiyah (Kuwaiti Premier League): zeit — bester Kandidat „Al-Qadsiah v Al-Fateh“ · 115.1h Anpfiff-Abstand"
+      ],
+      "note": "ohne Anker: kein_kandidat 33 · kein_pinnacle 5 · zeit 1. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
     },
     {
       "id": "pinnacle_nicht_verworfen",
@@ -115,7 +117,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Quelle ohne Pinnacle: 3 — AFC Fylde v Luton (18 Buecher, ohne Pinnacle); Univ de Concepcion v Univ Catolica (Chile) (31 Buecher, ohne Pinnacle); St Gallen v Grasshoppers Zurich (22 Buecher, ohne Pinnacle)"
+      "note": "Quelle ohne Pinnacle: 5 — Rennes v Brest (37 Buecher, ohne Pinnacle); Panathinaikos v Aris (33 Buecher, ohne Pinnacle); Univ de Concepcion v Univ Catolica (Chile) (21 Buecher, ohne Pinnacle); St Gallen v Grasshoppers Zurich (10 Buecher, ohne Pinnacle); Tromso v Start (30 Buecher, ohne Pinnacle)"
     },
     {
       "id": "totals_vollstaendig",
@@ -124,7 +126,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Totals: 15 gewollt, 15 abgerufen, 0 mit Daten"
+      "note": "Totals: 16 gewollt, 16 abgerufen, 0 mit Daten"
     },
     {
       "id": "consensus_anchor_coverage",
@@ -190,6 +192,6 @@
       "note": "betfair_public_eval.py wertet Treffer/ROI der oeffentlichen Moneyflow-Signale aus. Nur geprueft, wenn die Datei einen Zeitstempel fuehrt."
     }
   ],
-  "nFail": 2,
-  "generatedAt": "2026-12-06T16:24:29.657308+00:00"
+  "nFail": 3,
+  "generatedAt": "2026-12-06T16:39:38.639891+00:00"
 }
