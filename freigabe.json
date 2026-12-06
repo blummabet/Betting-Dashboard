@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T23:37:35.530968+00:00",
+ "generatedAt": "2026-12-06T00:07:36.801641+00:00",
  "engine": "2026-09-01",
  "engineGefiltert": true,
  "regeln": {
@@ -14,11 +14,11 @@
   {
    "schublade": "🔒 Fade-Unter · Ganzspiel-Torlinie",
    "strom": "betfair",
-   "n": 6834,
+   "n": 6833,
    "status": "freigegeben",
    "grund": "ROI belegt (Untergrenze +47.0 %) — für diese Schublade wird gar kein CLV erhoben. Unbekannt ist kein Nein, aber auch kein Ja.",
    "roi": 0.5801,
-   "pl": 3964.42,
+   "pl": 3963.89,
    "roiLb": 0.4705,
    "clv": null,
    "clvLb": null,
@@ -29,9 +29,9 @@
    "noetigNClv": null,
    "noetigGrund": null,
    "entfernung": {
-    "median": 247,
-    "lo": 198,
-    "hi": 315,
+    "median": 241,
+    "lo": 196,
+    "hi": 313,
     "nieAnteil": 0.0,
     "schaetzbar": true
    },
@@ -54,44 +54,8 @@
     "nBei": 6494,
     "roiBei": 0.0529,
     "rausgefallen": 0,
-    "nNeu": 340,
-    "roiNeu": 10.6496
-   }
-  },
-  {
-   "schublade": "ABWÄGEN · gepusht",
-   "strom": "cards",
-   "n": 98,
-   "status": "freigegeben",
-   "grund": "ROI belegt (Untergrenze +2.5 %) — für diese Schublade wird gar kein CLV erhoben. Unbekannt ist kein Nein, aber auch kein Ja.",
-   "roi": 0.1531,
-   "pl": 15.0,
-   "roiLb": 0.0247,
-   "clv": null,
-   "clvLb": null,
-   "clvUrteil": "nicht erhoben",
-   "clvOg": null,
-   "fehltN": 0,
-   "noetigNRoi": 69,
-   "noetigNClv": null,
-   "noetigGrund": null,
-   "entfernung": {
-    "median": 69,
-    "lo": 18,
-    "hi": 1096,
-    "nieAnteil": 0.028,
-    "schaetzbar": false
-   },
-   "alterTage": 0.3,
-   "art": "push_filter",
-   "quelle": "pick_push_ledger.py",
-   "seitFreigabe": {
-    "ab": "2026-09-27T13:16:59.366129+00:00",
-    "nBei": 58,
-    "roiBei": 0.1676,
-    "rausgefallen": 1,
-    "nNeu": 40,
-    "roiNeu": 0.1321
+    "nNeu": 339,
+    "roiNeu": 10.6793
    }
   },
   {
@@ -128,6 +92,42 @@
     "rausgefallen": 8,
     "nNeu": 381,
     "roiNeu": 0.0688
+   }
+  },
+  {
+   "schublade": "ABWÄGEN · gepusht",
+   "strom": "cards",
+   "n": 100,
+   "status": "freigegeben",
+   "grund": "ROI belegt (Untergrenze +0.1 %) — für diese Schublade wird gar kein CLV erhoben. Unbekannt ist kein Nein, aber auch kein Ja.",
+   "roi": 0.13,
+   "pl": 13.0,
+   "roiLb": 0.0014,
+   "clv": null,
+   "clvLb": null,
+   "clvUrteil": "nicht erhoben",
+   "clvOg": null,
+   "fehltN": 0,
+   "noetigNRoi": 98,
+   "noetigNClv": null,
+   "noetigGrund": null,
+   "entfernung": {
+    "median": 94,
+    "lo": 21,
+    "hi": 3241,
+    "nieAnteil": 0.06,
+    "schaetzbar": false
+   },
+   "alterTage": 0.0,
+   "art": "push_filter",
+   "quelle": "pick_push_ledger.py",
+   "seitFreigabe": {
+    "ab": "2026-09-27T13:16:59.366129+00:00",
+    "nBei": 58,
+    "roiBei": 0.1676,
+    "rausgefallen": 1,
+    "nNeu": 42,
+    "roiNeu": 0.0781
    }
   }
  ],
@@ -886,9 +886,9 @@
    "n": 6067,
    "status": "kandidat",
    "grund": "ROI belegt (Untergrenze +0.2 %) — aber von 428 gleichzeitig geprüften Schubladen legt der Zufall allein 21.4 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
-   "roi": 0.0231,
-   "pl": 140.15,
-   "roiLb": 0.002,
+   "roi": 0.0227,
+   "pl": 137.72,
+   "roiLb": 0.0016,
    "clv": -0.62,
    "clvLb": null,
    "clvUrteil": "gemessen, nicht belegt",
@@ -1026,28 +1026,28 @@
  },
  "stroeme": [
   {
-   "strom": "cards",
-   "zerlegung": "nach Verdikt",
-   "art": "verdict",
-   "gruppen": 2,
-   "basis": null,
-   "n": 417,
-   "pl": 7.17,
-   "roi": 0.0172,
-   "clv": -1.496,
-   "belegte": 1
-  },
-  {
    "strom": "betfair",
    "zerlegung": "nach Markt",
    "art": "markt",
    "gruppen": 7,
    "basis": null,
    "n": 40000,
-   "pl": 362.69,
-   "roi": 0.0091,
+   "pl": 359.42,
+   "roi": 0.009,
    "clv": -0.62,
    "belegte": 26
+  },
+  {
+   "strom": "cards",
+   "zerlegung": "nach Verdikt",
+   "art": "verdict",
+   "gruppen": 2,
+   "basis": null,
+   "n": 422,
+   "pl": 2.17,
+   "roi": 0.0051,
+   "clv": -1.469,
+   "belegte": 1
   }
  ],
  "spiele": [
@@ -1063,9 +1063,9 @@
    "plays": []
   },
   {
-   "schublade": "ABWÄGEN · gepusht",
-   "strom": "cards",
-   "roiLb": 0.0247,
+   "schublade": "Konjunktion · gehalten (Haltepreis)",
+   "strom": "betfair",
+   "roiLb": 0.0119,
    "clvUrteil": "nicht erhoben",
    "aufloesbar": false,
    "grund": "für diesen Schnitt gibt es keine Liste offener Plays — die Schublade rechnet auf Aggregaten, nicht auf einzelnen Zeilen",
@@ -1074,9 +1074,9 @@
    "plays": []
   },
   {
-   "schublade": "Konjunktion · gehalten (Haltepreis)",
-   "strom": "betfair",
-   "roiLb": 0.0119,
+   "schublade": "ABWÄGEN · gepusht",
+   "strom": "cards",
+   "roiLb": 0.0014,
    "clvUrteil": "nicht erhoben",
    "aufloesbar": false,
    "grund": "für diesen Schnitt gibt es keine Liste offener Plays — die Schublade rechnet auf Aggregaten, nicht auf einzelnen Zeilen",
@@ -2419,18 +2419,6 @@
    "belegt": false
   },
   {
-   "liga": "Ecuadorian Serie A",
-   "n": 169,
-   "wins": 79,
-   "hit": 0.4675,
-   "hitLb": 0.4053,
-   "roi": 0.0369,
-   "roiLb": -0.1295,
-   "pl": 6.24,
-   "clv": -0.203,
-   "belegt": false
-  },
-  {
    "liga": "Dutch Cup",
    "n": 191,
    "wins": 105,
@@ -2572,6 +2560,18 @@
    "roiLb": -0.1438,
    "pl": 0.25,
    "clv": 0.428,
+   "belegt": false
+  },
+  {
+   "liga": "Ecuadorian Serie A",
+   "n": 174,
+   "wins": 80,
+   "hit": 0.4598,
+   "hitLb": 0.3987,
+   "roi": 0.0187,
+   "roiLb": -0.1443,
+   "pl": 3.26,
+   "clv": -0.195,
    "belegt": false
   },
   {
@@ -2767,18 +2767,6 @@
    "belegt": false
   },
   {
-   "liga": "German Cup",
-   "n": 110,
-   "wins": 64,
-   "hit": 0.5818,
-   "hitLb": 0.5034,
-   "roi": -0.0157,
-   "roiLb": -0.1589,
-   "pl": -1.73,
-   "clv": 0.55,
-   "belegt": false
-  },
-  {
    "liga": "Albanian Superliga",
    "n": 138,
    "wins": 68,
@@ -2860,6 +2848,18 @@
    "roiLb": -0.1692,
    "pl": 4.16,
    "clv": -0.022,
+   "belegt": false
+  },
+  {
+   "liga": "German Cup",
+   "n": 105,
+   "wins": 61,
+   "hit": 0.581,
+   "hitLb": 0.5007,
+   "roi": -0.024,
+   "roiLb": -0.1696,
+   "pl": -2.52,
+   "clv": 0.633,
    "belegt": false
   },
   {
@@ -4521,11 +4521,11 @@
   {
    "schublade": "🔒 Fade-Unter · Ganzspiel-Torlinie",
    "strom": "betfair",
-   "n": 6834,
+   "n": 6833,
    "status": "freigegeben",
    "grund": "ROI belegt (Untergrenze +47.0 %) — für diese Schublade wird gar kein CLV erhoben. Unbekannt ist kein Nein, aber auch kein Ja.",
    "roi": 0.5801,
-   "pl": 3964.42,
+   "pl": 3963.89,
    "roiLb": 0.4705,
    "clv": null,
    "clvLb": null,
@@ -4536,9 +4536,9 @@
    "noetigNClv": null,
    "noetigGrund": null,
    "entfernung": {
-    "median": 247,
-    "lo": 198,
-    "hi": 315,
+    "median": 241,
+    "lo": 196,
+    "hi": 313,
     "nieAnteil": 0.0,
     "schaetzbar": true
    },
@@ -4561,44 +4561,8 @@
     "nBei": 6494,
     "roiBei": 0.0529,
     "rausgefallen": 0,
-    "nNeu": 340,
-    "roiNeu": 10.6496
-   }
-  },
-  {
-   "schublade": "ABWÄGEN · gepusht",
-   "strom": "cards",
-   "n": 98,
-   "status": "freigegeben",
-   "grund": "ROI belegt (Untergrenze +2.5 %) — für diese Schublade wird gar kein CLV erhoben. Unbekannt ist kein Nein, aber auch kein Ja.",
-   "roi": 0.1531,
-   "pl": 15.0,
-   "roiLb": 0.0247,
-   "clv": null,
-   "clvLb": null,
-   "clvUrteil": "nicht erhoben",
-   "clvOg": null,
-   "fehltN": 0,
-   "noetigNRoi": 69,
-   "noetigNClv": null,
-   "noetigGrund": null,
-   "entfernung": {
-    "median": 69,
-    "lo": 18,
-    "hi": 1096,
-    "nieAnteil": 0.028,
-    "schaetzbar": false
-   },
-   "alterTage": 0.3,
-   "art": "push_filter",
-   "quelle": "pick_push_ledger.py",
-   "seitFreigabe": {
-    "ab": "2026-09-27T13:16:59.366129+00:00",
-    "nBei": 58,
-    "roiBei": 0.1676,
-    "rausgefallen": 1,
-    "nNeu": 40,
-    "roiNeu": 0.1321
+    "nNeu": 339,
+    "roiNeu": 10.6793
    }
   },
   {
@@ -4635,6 +4599,42 @@
     "rausgefallen": 8,
     "nNeu": 381,
     "roiNeu": 0.0688
+   }
+  },
+  {
+   "schublade": "ABWÄGEN · gepusht",
+   "strom": "cards",
+   "n": 100,
+   "status": "freigegeben",
+   "grund": "ROI belegt (Untergrenze +0.1 %) — für diese Schublade wird gar kein CLV erhoben. Unbekannt ist kein Nein, aber auch kein Ja.",
+   "roi": 0.13,
+   "pl": 13.0,
+   "roiLb": 0.0014,
+   "clv": null,
+   "clvLb": null,
+   "clvUrteil": "nicht erhoben",
+   "clvOg": null,
+   "fehltN": 0,
+   "noetigNRoi": 98,
+   "noetigNClv": null,
+   "noetigGrund": null,
+   "entfernung": {
+    "median": 94,
+    "lo": 21,
+    "hi": 3241,
+    "nieAnteil": 0.06,
+    "schaetzbar": false
+   },
+   "alterTage": 0.0,
+   "art": "push_filter",
+   "quelle": "pick_push_ledger.py",
+   "seitFreigabe": {
+    "ab": "2026-09-27T13:16:59.366129+00:00",
+    "nBei": 58,
+    "roiBei": 0.1676,
+    "rausgefallen": 1,
+    "nNeu": 42,
+    "roiNeu": 0.0781
    }
   },
   {
@@ -5391,9 +5391,9 @@
    "n": 6067,
    "status": "kandidat",
    "grund": "ROI belegt (Untergrenze +0.2 %) — aber von 428 gleichzeitig geprüften Schubladen legt der Zufall allein 21.4 über diese Hürde, und drüber liegen 27. Freigabe erst nach Bestätigung nach vorn.",
-   "roi": 0.0231,
-   "pl": 140.15,
-   "roiLb": 0.002,
+   "roi": 0.0227,
+   "pl": 137.72,
+   "roiLb": 0.0016,
    "clv": -0.62,
    "clvLb": null,
    "clvUrteil": "gemessen, nicht belegt",
@@ -5495,12 +5495,12 @@
   {
    "schublade": "Match Odds",
    "strom": "betfair",
-   "n": 6387,
+   "n": 6388,
    "status": "geprueft",
    "grund": "ROI nicht belegt über null",
-   "roi": 0.026,
-   "pl": 166.06,
-   "roiLb": -0.0009,
+   "roi": 0.0258,
+   "pl": 164.81,
+   "roiLb": -0.0011,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -5586,9 +5586,9 @@
    "n": 6166,
    "status": "geprueft",
    "grund": "ROI nicht belegt über null",
-   "roi": 0.0045,
-   "pl": 27.75,
-   "roiLb": -0.0163,
+   "roi": 0.0049,
+   "pl": 30.21,
+   "roiLb": -0.0159,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -5605,7 +5605,7 @@
   {
    "schublade": "First Half Goals 0.5",
    "strom": "betfair",
-   "n": 5423,
+   "n": 5422,
    "status": "geprueft",
    "grund": "ROI nicht belegt über null",
    "roi": 0.0032,
@@ -5630,9 +5630,9 @@
    "n": 5110,
    "status": "geprueft",
    "grund": "ROI nicht belegt über null",
-   "roi": 0.0027,
-   "pl": 13.8,
-   "roiLb": -0.0215,
+   "roi": 0.0023,
+   "pl": 11.75,
+   "roiLb": -0.0219,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -5890,7 +5890,7 @@
     "nieAnteil": 0.223,
     "schaetzbar": false
    },
-   "alterTage": 0.3,
+   "alterTage": 0.4,
    "art": "konjunktion",
    "quelle": "killer.py",
    "zuschnitt": "rest"
@@ -5984,74 +5984,6 @@
    "naeherung": false
   },
   {
-   "schublade": "🔒 Liga · Conviction ab 5",
-   "strom": "cards",
-   "n": 271,
-   "status": "geprueft",
-   "grund": "ROI nicht belegt über null",
-   "roi": 0.029,
-   "pl": 7.85,
-   "roiLb": -0.0524,
-   "clv": -1.232,
-   "clvLb": -1.447,
-   "clvUrteil": "negativ belegt",
-   "clvOg": -1.017,
-   "fehltN": 0,
-   "noetigNRoi": 2138,
-   "noetigNClv": null,
-   "noetigGrund": null,
-   "entfernung": {
-    "median": 811,
-    "lo": 123,
-    "hi": 43700,
-    "nieAnteil": 0.307,
-    "schaetzbar": false
-   },
-   "alterTage": null,
-   "art": "vorangemeldet",
-   "angemeldet": "2026-09-11T12:51:19.660813+00:00",
-   "zielN": 80,
-   "warum": "BELEGT ist nur, dass die Schwelle falsch SITZT: `steam_bet_threshold` stand fuer die Liga auf 8, und in 326 Liga-Picks wurde die 8 NIE erreicht — hoechster Wert 6, also null BET seit Bestehen. Grund ist eine kuerzere Skala, nicht Strenge: die Kontext-Saeule feuert in der Liga in 7 von 326 Picks (2,2 %), weil ihre Mitglieder Turnierdruck/Reise/Hitze messen und im Herbst einer 34er-Liga per Konstruktion schweigen. Die WM lief mit 6 bei einer Decke von 8, die Liga bekam 8 bei einer Decke von 6.\n\nNICHT belegt ist, welcher Wert richtig waere — und der naheliegende ist der falsche. Nach Datensatz GETRENNT gerechnet (96 abgerechnete Liga-Picks):\n    Conv 4  n=50  Treffer 68,0 %  ROI +18,0 %  UG  -3,0 %\n    Conv 5  n=34  Treffer 76,5 %  ROI +37,2 %  UG +12,9 %\n    Conv 6  n=11  Treffer 45,5 %  ROI -28,6 %  UG -69,8 %\nDie 6 — also genau das Band, das eine Absenkung auf 6 neu zulassen wuerde — ist in der Liga das SCHLECHTESTE. Die Schwelle wurde deshalb NICHT gesenkt.\n\n⚠️ Anlass dieser Anmeldung ist mein eigener Fehler: ich hatte Liga und MLS gepoolt und daraus „Conviction 6: n=25, ROI +13,1 %\" gemeldet. Die +45,9 % bei Conv 6 stammen vollstaendig aus der MLS. Getrennt kippt das Bild.\n⚠️ Und die 5 ist genauso rueckwaerts geschnitten wie die 6 — sie sieht nur besser aus. n=34 und eine Untergrenze von +12,9 % sind ein Anlass, kein Beleg. Genau dafuer steht sie hier: ab jetzt zaehlt nur, was NACH der Anmeldung abgerechnet wird. zielN=80, weil die Streuung je Play bei Quoten um 1,5-2,0 alles darunter wieder zum Punktschaetzer macht.",
-   "quelle": "liga_signal_ledger.json → freigabe._liga_conv5_plays()",
-   "nDavor": 44,
-   "rueckblick": {
-    "n": 45,
-    "roi": 0.2113,
-    "roiLb": -0.0077,
-    "clv": -0.961,
-    "hinweis": "Anlass der Anmeldung — NICHT Teil des Urteils (rueckwaerts geschnitten)"
-   }
-  },
-  {
-   "schublade": "Liga · ABWÄGEN",
-   "strom": "cards",
-   "n": 415,
-   "status": "geprueft",
-   "grund": "ROI nicht belegt über null",
-   "roi": 0.0134,
-   "pl": 5.55,
-   "roiLb": -0.0535,
-   "clv": -1.501,
-   "clvLb": -1.703,
-   "clvUrteil": "negativ belegt",
-   "clvOg": -1.3,
-   "fehltN": 0,
-   "noetigNRoi": 10362,
-   "noetigNClv": null,
-   "noetigGrund": null,
-   "entfernung": {
-    "median": 1356,
-    "lo": 229,
-    "hi": 103783,
-    "nieAnteil": 0.378,
-    "schaetzbar": false
-   },
-   "alterTage": 0.5,
-   "art": "verdict",
-   "wert": "ABWÄGEN",
-   "datensatz": "Liga"
-  },
-  {
    "schublade": "Swedish Allsvenskan · First Half Goals 0.5",
    "strom": "betfair",
    "n": 39,
@@ -6072,6 +6004,35 @@
    "alterTage": null,
    "art": "liga_markt",
    "naeherung": false
+  },
+  {
+   "schublade": "Liga · ABWÄGEN",
+   "strom": "cards",
+   "n": 420,
+   "status": "geprueft",
+   "grund": "ROI nicht belegt über null",
+   "roi": 0.0013,
+   "pl": 0.55,
+   "roiLb": -0.0653,
+   "clv": -1.473,
+   "clvLb": -1.674,
+   "clvUrteil": "negativ belegt",
+   "clvOg": -1.271,
+   "fehltN": 0,
+   "noetigNRoi": 1086873,
+   "noetigNClv": null,
+   "noetigGrund": null,
+   "entfernung": {
+    "median": 2318,
+    "lo": 285,
+    "hi": 140308,
+    "nieAnteil": 0.52,
+    "schaetzbar": false
+   },
+   "alterTage": 0.5,
+   "art": "verdict",
+   "wert": "ABWÄGEN",
+   "datensatz": "Liga"
   },
   {
    "schublade": "English National League · Both teams to Score?",
@@ -6142,6 +6103,45 @@
    "hit": 0.6095,
    "hitLb": 0.5636,
    "avgOdd": 1.73
+  },
+  {
+   "schublade": "🔒 Liga · Conviction ab 5",
+   "strom": "cards",
+   "n": 276,
+   "status": "geprueft",
+   "grund": "ROI nicht belegt über null",
+   "roi": 0.0103,
+   "pl": 2.85,
+   "roiLb": -0.0707,
+   "clv": -1.193,
+   "clvLb": -1.409,
+   "clvUrteil": "negativ belegt",
+   "clvOg": -0.977,
+   "fehltN": 0,
+   "noetigNRoi": 16996,
+   "noetigNClv": null,
+   "noetigGrund": null,
+   "entfernung": {
+    "median": 1354,
+    "lo": 163,
+    "hi": 132537,
+    "nieAnteil": 0.422,
+    "schaetzbar": false
+   },
+   "alterTage": null,
+   "art": "vorangemeldet",
+   "angemeldet": "2026-09-11T12:51:19.660813+00:00",
+   "zielN": 80,
+   "warum": "BELEGT ist nur, dass die Schwelle falsch SITZT: `steam_bet_threshold` stand fuer die Liga auf 8, und in 326 Liga-Picks wurde die 8 NIE erreicht — hoechster Wert 6, also null BET seit Bestehen. Grund ist eine kuerzere Skala, nicht Strenge: die Kontext-Saeule feuert in der Liga in 7 von 326 Picks (2,2 %), weil ihre Mitglieder Turnierdruck/Reise/Hitze messen und im Herbst einer 34er-Liga per Konstruktion schweigen. Die WM lief mit 6 bei einer Decke von 8, die Liga bekam 8 bei einer Decke von 6.\n\nNICHT belegt ist, welcher Wert richtig waere — und der naheliegende ist der falsche. Nach Datensatz GETRENNT gerechnet (96 abgerechnete Liga-Picks):\n    Conv 4  n=50  Treffer 68,0 %  ROI +18,0 %  UG  -3,0 %\n    Conv 5  n=34  Treffer 76,5 %  ROI +37,2 %  UG +12,9 %\n    Conv 6  n=11  Treffer 45,5 %  ROI -28,6 %  UG -69,8 %\nDie 6 — also genau das Band, das eine Absenkung auf 6 neu zulassen wuerde — ist in der Liga das SCHLECHTESTE. Die Schwelle wurde deshalb NICHT gesenkt.\n\n⚠️ Anlass dieser Anmeldung ist mein eigener Fehler: ich hatte Liga und MLS gepoolt und daraus „Conviction 6: n=25, ROI +13,1 %\" gemeldet. Die +45,9 % bei Conv 6 stammen vollstaendig aus der MLS. Getrennt kippt das Bild.\n⚠️ Und die 5 ist genauso rueckwaerts geschnitten wie die 6 — sie sieht nur besser aus. n=34 und eine Untergrenze von +12,9 % sind ein Anlass, kein Beleg. Genau dafuer steht sie hier: ab jetzt zaehlt nur, was NACH der Anmeldung abgerechnet wird. zielN=80, weil die Streuung je Play bei Quoten um 1,5-2,0 alles darunter wieder zum Punktschaetzer macht.",
+   "quelle": "liga_signal_ledger.json → freigabe._liga_conv5_plays()",
+   "nDavor": 44,
+   "rueckblick": {
+    "n": 45,
+    "roi": 0.2113,
+    "roiLb": -0.0077,
+    "clv": -0.961,
+    "hinweis": "Anlass der Anmeldung — NICHT Teil des Urteils (rueckwaerts geschnitten)"
+   }
   },
   {
    "schublade": "Paraguayan Primera Division · Over/Under 2.5 Goals",
@@ -6991,34 +6991,6 @@
    "naeherung": false
   },
   {
-   "schublade": "ABWÄGEN · aussortiert",
-   "strom": "cards",
-   "n": 538,
-   "status": "geprueft",
-   "grund": "ROI nicht belegt über null",
-   "roi": -0.0673,
-   "pl": -36.22,
-   "roiLb": -0.1266,
-   "clv": null,
-   "clvLb": null,
-   "clvUrteil": "nicht erhoben",
-   "clvOg": null,
-   "fehltN": 0,
-   "noetigNRoi": null,
-   "noetigNClv": null,
-   "noetigGrund": "nicht_positiv",
-   "entfernung": {
-    "median": 10018,
-    "lo": 1196,
-    "hi": 869497,
-    "nieAnteil": 0.97,
-    "schaetzbar": false
-   },
-   "alterTage": 0.3,
-   "art": "push_filter",
-   "quelle": "pick_push_ledger.py"
-  },
-  {
    "schublade": "German Bundesliga 2 · Over/Under 3.5 Goals",
    "strom": "betfair",
    "n": 42,
@@ -7127,6 +7099,34 @@
    "alterTage": null,
    "art": "liga_markt",
    "naeherung": false
+  },
+  {
+   "schublade": "ABWÄGEN · aussortiert",
+   "strom": "cards",
+   "n": 541,
+   "status": "geprueft",
+   "grund": "ROI nicht belegt über null",
+   "roi": -0.0725,
+   "pl": -39.22,
+   "roiLb": -0.1317,
+   "clv": null,
+   "clvLb": null,
+   "clvUrteil": "nicht erhoben",
+   "clvOg": null,
+   "fehltN": 0,
+   "noetigNRoi": null,
+   "noetigNClv": null,
+   "noetigGrund": "nicht_positiv",
+   "entfernung": {
+    "median": 21617,
+    "lo": 1111,
+    "hi": 52205,
+    "nieAnteil": 0.98,
+    "schaetzbar": false
+   },
+   "alterTage": 0.0,
+   "art": "push_filter",
+   "quelle": "pick_push_ledger.py"
   },
   {
    "schublade": "Spanish Segunda Division · Over/Under 2.5 Goals",
@@ -14249,7 +14249,7 @@
    "noetigNClv": null,
    "noetigGrund": "nicht_positiv",
    "fehltN": 0,
-   "alterTage": 33.1,
+   "alterTage": 33.2,
    "art": "gate"
   },
   {
@@ -14269,7 +14269,7 @@
    "noetigNClv": null,
    "noetigGrund": "nicht_positiv",
    "fehltN": 0,
-   "alterTage": 33.1,
+   "alterTage": 33.2,
    "art": "mix",
    "wert": "money+sharp"
   },
@@ -14341,7 +14341,7 @@
    "strom": "cards",
    "n": 160,
    "status": "ruht",
-   "grund": "letzter Play vor 33 Tagen — die Schublade liefert nichts mehr",
+   "grund": "letzter Play vor 34 Tagen — die Schublade liefert nichts mehr",
    "roi": -0.0236,
    "pl": -3.78,
    "roiLb": -0.1331,
@@ -14363,7 +14363,7 @@
    "strom": "cards",
    "n": 133,
    "status": "ruht",
-   "grund": "letzter Play vor 139 Tagen — die Schublade liefert nichts mehr",
+   "grund": "letzter Play vor 140 Tagen — die Schublade liefert nichts mehr",
    "roi": -0.046,
    "pl": -6.12,
    "roiLb": -0.1766,
@@ -14406,7 +14406,7 @@
    "strom": "cards",
    "n": 25,
    "status": "ruht",
-   "grund": "letzter Play vor 154 Tagen — die Schublade liefert nichts mehr",
+   "grund": "letzter Play vor 155 Tagen — die Schublade liefert nichts mehr",
    "roi": 0.17,
    "pl": 4.25,
    "roiLb": null,
@@ -14491,7 +14491,7 @@
    "strom": "cards",
    "n": 8,
    "status": "ruht",
-   "grund": "letzter Play vor 37 Tagen — die Schublade liefert nichts mehr",
+   "grund": "letzter Play vor 38 Tagen — die Schublade liefert nichts mehr",
    "roi": -0.62,
    "pl": -4.96,
    "roiLb": null,
