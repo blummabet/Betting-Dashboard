@@ -23,13 +23,11 @@
       "label": "Grosses Geld faellt nicht aus dem Feed",
       "severity": "error",
       "ok": false,
-      "nFail": 5,
+      "nFail": 3,
       "failures": [
-        "36352761: zuletzt 173.833 € und Anpfiff erst in 1.3 h — trotzdem nicht mehr im Feed",
-        "36352772: zuletzt 135.280 € und Anpfiff erst in 1.6 h — trotzdem nicht mehr im Feed",
-        "36352774: zuletzt 38.960 € und Anpfiff erst in 25.6 h — trotzdem nicht mehr im Feed",
-        "36365061: zuletzt 65.428 € und Anpfiff erst in 49.6 h — trotzdem nicht mehr im Feed",
-        "36364325: zuletzt 77.399 € und Anpfiff erst in 49.6 h — trotzdem nicht mehr im Feed"
+        "36352774: zuletzt 38.960 € und Anpfiff erst in 25.3 h — trotzdem nicht mehr im Feed",
+        "36365061: zuletzt 65.428 € und Anpfiff erst in 49.3 h — trotzdem nicht mehr im Feed",
+        "36364325: zuletzt 77.399 € und Anpfiff erst in 49.3 h — trotzdem nicht mehr im Feed"
       ],
       "note": "Der Detail-Deckel darf nicht das teuerste Spiel schneiden — genau das ist am 08.09. passiert (alle vier CL-Spiele, Real Madrid mit 102.861 €)."
     },
@@ -40,7 +38,7 @@
       "ok": false,
       "nFail": 1,
       "failures": [
-        "nur 10 von 41 Spielen mit Anpfiff in 6.0 h im Feed — fehlt u. a.: Tristan Suarez v Colon (Argentinian Primera Nacional); LD Alajuelense v CS Cartagines (Copa centroamericana); Diriangen FC v Real Esteli FC (Nicaraguan Primera Division)"
+        "nur 14 von 38 Spielen mit Anpfiff in 6.0 h im Feed — fehlt u. a.: Diriangen FC v Real Esteli FC (Nicaraguan Primera Division); Tristan Suarez v Colon (Argentinian Primera Nacional); LD Alajuelense v CS Cartagines (Copa centroamericana)"
       ],
       "note": "Der Detail-Deckel darf den heutigen Abend nicht fuer die Vorschau opfern — am 12.10. fehlten alle Spiele der naechsten 6 h (Orsomarso, 11.904 € HZ)."
     },
@@ -96,20 +94,19 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Kontingent: 448970 verbraucht, 4551030 uebrig"
+      "note": "Kontingent: 449660 verbraucht, 4550340 uebrig"
     },
     {
       "id": "anker_namensabgleich",
       "label": "Pinnacle-Anker scheitert nicht am eigenen Abgleich",
       "severity": "warn",
       "ok": false,
-      "nFail": 3,
+      "nFail": 2,
       "failures": [
-        "Al Fahaheel FC v Al Salmiyah (Kuwaiti Premier League): zeit — bester Kandidat „Al-Qadsiah v Al-Fateh“ · 115.1h Anpfiff-Abstand",
         "Estoril Praia v Guimaraes (Portuguese Primeira Liga): name — bester Kandidat „Estoril v Vitória SC“",
         "Ham-Kam v Sandefjord (Norwegian Eliteserien): name — bester Kandidat „HamKam v Sandefjord“"
       ],
-      "note": "ohne Anker: kein_kandidat 26 · kein_pinnacle 3 · name 2 · zeit 1. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
+      "note": "ohne Anker: kein_kandidat 25 · kein_pinnacle 3 · name 2. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
     },
     {
       "id": "pinnacle_nicht_verworfen",
@@ -118,7 +115,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Quelle ohne Pinnacle: 3 — Elversberg v Stuttgart (22 Buecher, ohne Pinnacle); Juventus v Udinese (22 Buecher, ohne Pinnacle); AC Horsens v FC Copenhagen (37 Buecher, ohne Pinnacle)"
+      "note": "Quelle ohne Pinnacle: 3 — Juventus v Udinese (16 Buecher, ohne Pinnacle); PAOK v NFC Volos (33 Buecher, ohne Pinnacle); AC Horsens v FC Copenhagen (36 Buecher, ohne Pinnacle)"
     },
     {
       "id": "totals_vollstaendig",
@@ -127,7 +124,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Totals: 13 gewollt, 13 abgerufen, 0 mit Daten"
+      "note": "Totals: 12 gewollt, 12 abgerufen, 0 mit Daten"
     },
     {
       "id": "consensus_anchor_coverage",
@@ -194,5 +191,5 @@
     }
   ],
   "nFail": 3,
-  "generatedAt": "2026-12-06T18:24:49.865507+00:00"
+  "generatedAt": "2026-12-06T18:39:36.100803+00:00"
 }
