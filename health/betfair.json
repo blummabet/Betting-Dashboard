@@ -1,14 +1,14 @@
 {
   "slug": "betfair",
   "workflow": "🟡 Betfair Radar (Betwatch)",
-  "updatedAt": "2026-12-06T22:40:12.957374+00:00",
+  "updatedAt": "2026-12-06T22:55:27.656857+00:00",
   "ok": true,
   "kadenz": {
     "nLaeufe": 20,
-    "spanneH": 4.7,
-    "proTag": 96.9,
-    "lueckeMinMin": 11.7,
-    "lueckeMedianMin": 15.0,
+    "spanneH": 4.8,
+    "proTag": 95.7,
+    "lueckeMinMin": 14.8,
+    "lueckeMedianMin": 15.1,
     "lueckeMaxMin": 15.3,
     "sollProTag": null,
     "liefergradPct": null,
@@ -21,9 +21,24 @@
     "verdraengt": 0,
     "spanneH": 743.5,
     "erzeugtProTag": 3.2,
-    "widerspruch": "erzeugtProTag 3.2 gegen eine gemessene Kadenz von 96.9/Tag (Faktor 30.3) — die Kadenz ist gegen betfair und poly-global auf ein Prozent geprueft, diese Zahl nicht. NICHT als Beleg verwenden."
+    "widerspruch": "erzeugtProTag 3.2 gegen eine gemessene Kadenz von 95.7/Tag (Faktor 29.9) — die Kadenz ist gegen betfair und poly-global auf ein Prozent geprueft, diese Zahl nicht. NICHT als Beleg verwenden."
   },
   "runs": [
+    {
+      "ts": "2026-12-06T22:55:27.656857+00:00",
+      "workflow": "🟡 Betfair Radar (Betwatch)",
+      "runId": "47712848230",
+      "runUrl": "https://github.com/blummabet/Betting-Dashboard/actions/runs/47712848230",
+      "nSteps": 43,
+      "apiError": null,
+      "ok": true,
+      "failures": [],
+      "createdAt": "2026-12-06T22:53:38Z",
+      "startedAt": "2026-12-06T22:53:38Z",
+      "wartetS": 0.0,
+      "laeuftSeitS": 109.7,
+      "event": "workflow_dispatch"
+    },
     {
       "ts": "2026-12-06T22:40:12.957374+00:00",
       "workflow": "🟡 Betfair Radar (Betwatch)",
@@ -308,21 +323,6 @@
       "wartetS": 0.0,
       "laeuftSeitS": 90.5,
       "event": "workflow_dispatch"
-    },
-    {
-      "ts": "2026-12-06T17:57:56.310803+00:00",
-      "workflow": "🟡 Betfair Radar (Betwatch)",
-      "runId": "47682158203",
-      "runUrl": "https://github.com/blummabet/Betting-Dashboard/actions/runs/47682158203",
-      "nSteps": 43,
-      "apiError": null,
-      "ok": true,
-      "failures": [],
-      "createdAt": "2026-12-06T17:56:35Z",
-      "startedAt": "2026-12-06T17:56:35Z",
-      "wartetS": 0.0,
-      "laeuftSeitS": 81.3,
-      "event": "schedule"
     }
   ]
 }
