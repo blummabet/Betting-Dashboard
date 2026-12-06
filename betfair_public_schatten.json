@@ -87385,7 +87385,7 @@ null
 "leadOdd": 2.32,
 "value": 108724.84,
 "sentAt": "2026-12-06T12:54:13.561595+00:00",
-"status": "pending",
+"status": "lost",
 "htScore": [
 0,
 2
@@ -87406,7 +87406,17 @@ null
 0,
 0
 ]
-}
+},
+"clvBf": 7.92,
+"clvPinn": 9.81,
+"settledAt": "2026-12-06T18:39:34.594611+00:00",
+"ftScore": [
+0,
+3
+],
+"profit": -1.0,
+"via": "track",
+"resChk": true
 },
 {
 "k": "fresh:36381379:Match Odds",
@@ -87508,7 +87518,7 @@ null
 "leadOdd": 1.38,
 "value": 11180.79,
 "sentAt": "2026-12-06T13:09:11.990221+00:00",
-"status": "pending",
+"status": "lost",
 "htScore": [
 0,
 2
@@ -87529,7 +87539,17 @@ null
 0,
 1
 ]
-}
+},
+"clvBf": -27.42,
+"clvPinn": null,
+"settledAt": "2026-12-06T18:39:34.594611+00:00",
+"ftScore": [
+0,
+3
+],
+"profit": -1.0,
+"via": "track",
+"resChk": true
 },
 {
 "k": "ht:36382038:First Half Goals 1.5",
@@ -87728,7 +87748,8 @@ null
 1
 ],
 "profit": 6.0,
-"via": "track"
+"via": "track",
+"resChk": true
 },
 {
 "k": "fresh:36391087:Match Odds",
@@ -87742,7 +87763,7 @@ null
 "leadOdd": 9.0,
 "value": 62595.09,
 "sentAt": "2026-12-06T14:09:25.705064+00:00",
-"status": "pending",
+"status": "lost",
 "htScore": null,
 "leadShare": 0.4530914485465234,
 "leadDir": "out",
@@ -87760,7 +87781,17 @@ null
 1,
 0
 ]
-}
+},
+"clvBf": 39.91,
+"clvPinn": null,
+"settledAt": "2026-12-06T18:39:34.594611+00:00",
+"ftScore": [
+1,
+0
+],
+"profit": -1.0,
+"via": "track",
+"resChk": true
 },
 {
 "k": "fresh:36373735:Over/Under 3.5 Goals",
@@ -87774,7 +87805,7 @@ null
 "leadOdd": 1.82,
 "value": 136374.16,
 "sentAt": "2026-12-06T14:09:25.705081+00:00",
-"status": "pending",
+"status": "won",
 "htScore": null,
 "leadShare": 0.6449327350577265,
 "leadDir": "in",
@@ -87792,7 +87823,17 @@ null
 0,
 3
 ]
-}
+},
+"clvBf": 1.55,
+"clvPinn": null,
+"settledAt": "2026-12-06T18:39:34.594611+00:00",
+"ftScore": [
+0,
+3
+],
+"profit": 0.8200000000000001,
+"via": "track",
+"resChk": true
 },
 {
 "k": "fresh:36352805:Match Odds",
@@ -88417,7 +88458,10 @@ null
 "value": 99824.72,
 "sentAt": "2026-12-06T17:39:28.285496+00:00",
 "status": "pending",
-"htScore": null,
+"htScore": [
+0,
+0
+],
 "leadShare": 0.42451969812687684,
 "leadDir": "flat",
 "onLeader": false,
@@ -88449,7 +88493,10 @@ null
 "value": 112479.43,
 "sentAt": "2026-12-06T17:54:12.902528+00:00",
 "status": "pending",
-"htScore": null,
+"htScore": [
+1,
+0
+],
 "leadShare": 0.9294767941124881,
 "leadDir": "out",
 "onLeader": false,
@@ -88465,6 +88512,136 @@ null
 "score": [
 0,
 0
+]
+}
+},
+{
+"k": "ht:36384107:First Half Goals 1.5",
+"matchId": "36384107",
+"scenario": "ht",
+"market": "First Half Goals 1.5",
+"league": "Norwegian Eliteserien",
+"home": "Ham-Kam",
+"away": "Sandefjord",
+"leadName": "Over 1.5 Goals",
+"leadOdd": 2.5,
+"value": 37102.229999999996,
+"sentAt": "2026-12-06T18:24:39.018460+00:00",
+"status": "pending",
+"htScore": null,
+"leadShare": 0.8832083677989168,
+"leadDir": "in",
+"onLeader": false,
+"tier": "rest",
+"magnitude": 37102.2,
+"schwelle": 15000.0,
+"anteilSchwelle": 2.473,
+"raus": "dedup",
+"quelle": "public",
+"gesendet": false,
+"live": {
+"time": 8,
+"score": [
+0,
+0
+]
+}
+},
+{
+"k": "fresh:36381970:Match Odds",
+"matchId": "36381970",
+"scenario": "fresh",
+"market": "Match Odds",
+"league": "Italian Serie B",
+"home": "Entella",
+"away": "Empoli",
+"leadName": "Entella",
+"leadOdd": 2.2,
+"value": 60274.8,
+"sentAt": "2026-12-06T18:24:39.018475+00:00",
+"status": "pending",
+"htScore": null,
+"leadShare": 0.5084950924764577,
+"leadDir": "out",
+"onLeader": null,
+"tier": "rest",
+"magnitude": 37337.1,
+"schwelle": 30000.0,
+"anteilSchwelle": 1.245,
+"raus": "einseitig",
+"quelle": "public",
+"gesendet": false,
+"live": {
+"time": null,
+"score": [
+null,
+null
+]
+}
+},
+{
+"k": "fresh:36384107:First Half Goals 1.5",
+"matchId": "36384107",
+"scenario": "fresh",
+"market": "First Half Goals 1.5",
+"league": "Norwegian Eliteserien",
+"home": "Ham-Kam",
+"away": "Sandefjord",
+"leadName": "Over 1.5 Goals",
+"leadOdd": 1.63,
+"value": 70996.51,
+"sentAt": "2026-12-06T18:39:25.617114+00:00",
+"status": "void",
+"htScore": null,
+"leadShare": 0.8582533141417796,
+"leadDir": "in",
+"onLeader": false,
+"tier": "rest",
+"magnitude": 33894.3,
+"schwelle": 30000.0,
+"anteilSchwelle": 1.13,
+"raus": "ereignis_sprung",
+"quelle": "public",
+"gesendet": false,
+"live": {
+"time": 22,
+"score": [
+1,
+1
+]
+},
+"profit": 0.0,
+"voidGrund": "Ausgang beim Senden bereits entschieden"
+},
+{
+"k": "fresh:36352772:Match Odds",
+"matchId": "36352772",
+"scenario": "fresh",
+"market": "Match Odds",
+"league": "Spanish La Liga",
+"home": "Atletico Madrid",
+"away": "Betis",
+"leadName": "Atletico Madrid",
+"leadOdd": 1.58,
+"value": 158043.31,
+"sentAt": "2026-12-06T18:39:25.617278+00:00",
+"status": "pending",
+"htScore": null,
+"leadShare": 0.8171075384336104,
+"leadDir": "flat",
+"onLeader": null,
+"tier": "top",
+"magnitude": 72602.2,
+"schwelle": 100000.0,
+"anteilSchwelle": 0.726,
+"raus": "unter_geldschwelle",
+"quelle": "trades",
+"gesendet": false,
+"live": {
+"time": null,
+"score": [
+null,
+null
 ]
 }
 }
