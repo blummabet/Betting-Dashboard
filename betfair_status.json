@@ -31,9 +31,11 @@
       "id": "nahe_spiele_im_feed",
       "label": "Bald anpfeifende Spiele sind im Feed",
       "severity": "error",
-      "ok": true,
-      "nFail": 0,
-      "failures": [],
+      "ok": false,
+      "nFail": 1,
+      "failures": [
+        "nur 114 von 152 Spielen mit Anpfiff in 6.0 h im Feed — fehlt u. a.: Verona v Palermo (Italian Serie B); Horoya AC v Pyramids (CAF Champions League); Sturm Graz v Austria Wien (Austrian Bundesliga)"
+      ],
       "note": "Der Detail-Deckel darf den heutigen Abend nicht fuer die Vorschau opfern — am 12.10. fehlten alle Spiele der naechsten 6 h (Orsomarso, 11.904 € HZ)."
     },
     {
@@ -88,7 +90,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Kontingent: 420543 verbraucht, 4579457 uebrig"
+      "note": "Kontingent: 422677 verbraucht, 4577323 uebrig"
     },
     {
       "id": "anker_namensabgleich",
@@ -106,7 +108,7 @@
         "Real Madrid Castilla v Real Jaen (Spanish Primera Federación): zeit — bester Kandidat „Atlético Madrid v Real Betis“ · 9.0h Anpfiff-Abstand",
         "Al Orubah v Al Taee (Saudi 1st Division): zeit — bester Kandidat „Al-Qadsiah v Al-Fateh“ · 119.3h Anpfiff-Abstand"
       ],
-      "note": "ohne Anker: kein_kandidat 81 · name 3 · zeit 5. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
+      "note": "ohne Anker: kein_kandidat 82 · name 3 · zeit 5. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
     },
     {
       "id": "pinnacle_nicht_verworfen",
@@ -124,7 +126,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Totals: 7 gewollt, 7 abgerufen, 0 mit Daten"
+      "note": "Totals: 8 gewollt, 8 abgerufen, 0 mit Daten"
     },
     {
       "id": "consensus_anchor_coverage",
@@ -190,6 +192,6 @@
       "note": "betfair_public_eval.py wertet Treffer/ROI der oeffentlichen Moneyflow-Signale aus. Nur geprueft, wenn die Datei einen Zeitstempel fuehrt."
     }
   ],
-  "nFail": 1,
-  "generatedAt": "2026-12-06T09:54:01.181477+00:00"
+  "nFail": 2,
+  "generatedAt": "2026-12-06T10:24:13.359958+00:00"
 }
