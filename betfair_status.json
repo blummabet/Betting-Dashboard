@@ -23,11 +23,10 @@
       "label": "Grosses Geld faellt nicht aus dem Feed",
       "severity": "error",
       "ok": false,
-      "nFail": 3,
+      "nFail": 2,
       "failures": [
-        "36352774: zuletzt 38.960 € und Anpfiff erst in 24.3 h — trotzdem nicht mehr im Feed",
-        "36365061: zuletzt 65.428 € und Anpfiff erst in 48.3 h — trotzdem nicht mehr im Feed",
-        "36364325: zuletzt 77.399 € und Anpfiff erst in 48.3 h — trotzdem nicht mehr im Feed"
+        "36365061: zuletzt 65.428 € und Anpfiff erst in 48.1 h — trotzdem nicht mehr im Feed",
+        "36364325: zuletzt 77.399 € und Anpfiff erst in 48.1 h — trotzdem nicht mehr im Feed"
       ],
       "note": "Der Detail-Deckel darf nicht das teuerste Spiel schneiden — genau das ist am 08.09. passiert (alle vier CL-Spiele, Real Madrid mit 102.861 €)."
     },
@@ -92,7 +91,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Kontingent: 452629 verbraucht, 4547371 uebrig"
+      "note": "Kontingent: 453435 verbraucht, 4546565 uebrig"
     },
     {
       "id": "anker_namensabgleich",
@@ -101,18 +100,18 @@
       "ok": false,
       "nFail": 10,
       "failures": [
-        "Moca FC v Vega Real (Other Competitions Soccer): name — bester Kandidat „Atlético Madrid v Real Betis“",
         "Antofagasta v San Marcos (Chilean Primera B): name — bester Kandidat „Vancouver Whitecaps FC v San Jose Earthquakes“",
         "San Luis v Deportes Recoleta (Chilean Primera B): name — bester Kandidat „Vancouver Whitecaps FC v San Jose Earthquakes“",
-        "Al Wasl v Al-Ittihad (AFC Champions League): zeit — bester Kandidat „Al-Ittihad v Al-Ahli“ · 97.5h Anpfiff-Abstand",
-        "Al-Quadisiya (KSA) v Al Shamal (AFC Champions League): zeit — bester Kandidat „Al-Faisaly KSA FC v Al-Khaleej“ · 70.8h Anpfiff-Abstand",
+        "Moca FC v Vega Real (Other Competitions Soccer): name — bester Kandidat „Atlético Madrid v Real Betis“",
         "Al-Hilal v Al Ain (AFC Champions League): zeit — bester Kandidat „Al-Kholood v Al-Hilal“ · 92.6h Anpfiff-Abstand",
         "Al-Sadd v Al Quwa Al Jawiya (AFC Champions League): zeit — bester Kandidat „Al-Faisaly KSA FC v Al-Khaleej“ · 68.5h Anpfiff-Abstand",
+        "Al Wasl v Al-Ittihad (AFC Champions League): zeit — bester Kandidat „Al-Ittihad v Al-Ahli“ · 97.5h Anpfiff-Abstand",
+        "Al-Quadisiya (KSA) v Al Shamal (AFC Champions League): zeit — bester Kandidat „Al-Faisaly KSA FC v Al-Khaleej“ · 70.8h Anpfiff-Abstand",
         "Estoril Praia v Guimaraes (Portuguese Primeira Liga): name — bester Kandidat „Estoril v Vitória SC“",
         "Ham-Kam v Sandefjord (Norwegian Eliteserien): name — bester Kandidat „HamKam v Sandefjord“",
         "OHiggins v Coquimbo Unido (Chilean Primera Division): name — bester Kandidat „O'Higgins v Coquimbo Unido“"
       ],
-      "note": "ohne Anker: kein_kandidat 34 · name 6 · zeit 4. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
+      "note": "ohne Anker: kein_kandidat 33 · kein_pinnacle 1 · name 6 · zeit 4. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
     },
     {
       "id": "pinnacle_nicht_verworfen",
@@ -121,7 +120,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Quelle ohne Pinnacle: 0"
+      "note": "Quelle ohne Pinnacle: 1 — Alemannia Aachen v TSV Havelse (18 Buecher, ohne Pinnacle)"
     },
     {
       "id": "totals_vollstaendig",
@@ -197,5 +196,5 @@
     }
   ],
   "nFail": 2,
-  "generatedAt": "2026-12-06T19:39:56.199631+00:00"
+  "generatedAt": "2026-12-06T19:55:03.146645+00:00"
 }
