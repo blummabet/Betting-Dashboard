@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T04:07:47.046271+00:00",
+ "generatedAt": "2026-12-06T04:22:57.108828+00:00",
  "engine": "2026-09-01",
  "engineGefiltert": true,
  "regeln": {
@@ -16,22 +16,22 @@
    "strom": "betfair",
    "n": 6837,
    "status": "freigegeben",
-   "grund": "ROI belegt (Untergrenze +47.1 %) — für diese Schublade wird gar kein CLV erhoben. Unbekannt ist kein Nein, aber auch kein Ja.",
-   "roi": 0.581,
-   "pl": 3972.42,
-   "roiLb": 0.4714,
+   "grund": "ROI belegt (Untergrenze +47.2 %) — für diese Schublade wird gar kein CLV erhoben. Unbekannt ist kein Nein, aber auch kein Ja.",
+   "roi": 0.5813,
+   "pl": 3974.59,
+   "roiLb": 0.4717,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
    "clvOg": null,
    "fehltN": 0,
-   "noetigNRoi": 244,
+   "noetigNRoi": 243,
    "noetigNClv": null,
    "noetigGrund": null,
    "entfernung": {
-    "median": 245,
-    "lo": 198,
-    "hi": 317,
+    "median": 242,
+    "lo": 199,
+    "hi": 303,
     "nieAnteil": 0.0,
     "schaetzbar": true
    },
@@ -55,34 +55,34 @@
     "roiBei": 0.0529,
     "rausgefallen": 0,
     "nNeu": 343,
-    "roiNeu": 10.5795
+    "roiNeu": 10.5855
    }
   },
   {
    "schublade": "Konjunktion · gehalten (Haltepreis)",
    "strom": "betfair",
-   "n": 1595,
+   "n": 1596,
    "status": "freigegeben",
    "grund": "ROI belegt (Untergrenze +1.2 %) — für diese Schublade wird gar kein CLV erhoben. Unbekannt ist kein Nein, aber auch kein Ja.",
-   "roi": 0.0497,
-   "pl": 79.23,
-   "roiLb": 0.0119,
+   "roi": 0.0502,
+   "pl": 80.18,
+   "roiLb": 0.0125,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
    "clvOg": null,
    "fehltN": 0,
-   "noetigNRoi": 923,
+   "noetigNRoi": 903,
    "noetigNClv": null,
    "noetigGrund": null,
    "entfernung": {
-    "median": 845,
-    "lo": 284,
-    "hi": 7752,
+    "median": 825,
+    "lo": 276,
+    "hi": 7758,
     "nieAnteil": 0.017,
     "schaetzbar": false
    },
-   "alterTage": 0.3,
+   "alterTage": 0.0,
    "art": "konjunktion_gehalten",
    "quelle": "killer_ledger.json",
    "seitFreigabe": {
@@ -90,8 +90,8 @@
     "nBei": 1214,
     "roiBei": 0.0437,
     "rausgefallen": 8,
-    "nNeu": 381,
-    "roiNeu": 0.0688
+    "nNeu": 382,
+    "roiNeu": 0.0709
    }
   },
   {
@@ -851,11 +851,11 @@
    "strom": "betfair",
    "n": 6067,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +0.1 %) — aber von 428 gleichzeitig geprüften Schubladen legt der Zufall allein 21.4 über diese Hürde, und drüber liegen 25. Freigabe erst nach Bestätigung nach vorn.",
-   "roi": 0.0218,
-   "pl": 132.26,
-   "roiLb": 0.0006,
-   "clv": -0.65,
+   "grund": "ROI belegt (Untergrenze +0.0 %) — aber von 428 gleichzeitig geprüften Schubladen legt der Zufall allein 21.4 über diese Hürde, und drüber liegen 25. Freigabe erst nach Bestätigung nach vorn.",
+   "roi": 0.0214,
+   "pl": 129.83,
+   "roiLb": 0.0003,
+   "clv": -0.64,
    "clvLb": null,
    "clvUrteil": "gemessen, nicht belegt",
    "clvOg": null,
@@ -962,9 +962,9 @@
    "gruppen": 7,
    "basis": null,
    "n": 40000,
-   "pl": 353.48,
-   "roi": 0.0088,
-   "clv": -0.65,
+   "pl": 344.43,
+   "roi": 0.0086,
+   "clv": -0.64,
    "belegte": 24
   },
   {
@@ -984,7 +984,7 @@
   {
    "schublade": "🔒 Fade-Unter · Ganzspiel-Torlinie",
    "strom": "betfair",
-   "roiLb": 0.4714,
+   "roiLb": 0.4717,
    "clvUrteil": "nicht erhoben",
    "aufloesbar": false,
    "grund": "für diesen Schnitt gibt es keine Liste offener Plays — die Schublade rechnet auf Aggregaten, nicht auf einzelnen Zeilen",
@@ -995,7 +995,7 @@
   {
    "schublade": "Konjunktion · gehalten (Haltepreis)",
    "strom": "betfair",
-   "roiLb": 0.0119,
+   "roiLb": 0.0125,
    "clvUrteil": "nicht erhoben",
    "aufloesbar": false,
    "grund": "für diesen Schnitt gibt es keine Liste offener Plays — die Schublade rechnet auf Aggregaten, nicht auf einzelnen Zeilen",
@@ -2157,6 +2157,18 @@
    "belegt": false
   },
   {
+   "liga": "German Cup",
+   "n": 84,
+   "wins": 54,
+   "hit": 0.6429,
+   "hitLb": 0.5536,
+   "roi": 0.0418,
+   "roiLb": -0.109,
+   "pl": 3.51,
+   "clv": 0.61,
+   "belegt": false
+  },
+  {
    "liga": "English Sky Bet League 2",
    "n": 230,
    "wins": 123,
@@ -2190,18 +2202,6 @@
    "roiLb": -0.1109,
    "pl": 2.66,
    "clv": -0.177,
-   "belegt": false
-  },
-  {
-   "liga": "German Cup",
-   "n": 91,
-   "wins": 57,
-   "hit": 0.6264,
-   "hitLb": 0.5404,
-   "roi": 0.0404,
-   "roiLb": -0.1126,
-   "pl": 3.68,
-   "clv": 0.534,
    "belegt": false
   },
   {
@@ -2358,18 +2358,6 @@
    "roiLb": -0.1321,
    "pl": -5.97,
    "clv": 0.405,
-   "belegt": false
-  },
-  {
-   "liga": "Norwegian Cup",
-   "n": 41,
-   "wins": 25,
-   "hit": 0.6098,
-   "hitLb": 0.4814,
-   "roi": 0.1471,
-   "roiLb": -0.1325,
-   "pl": 6.03,
-   "clv": 0.848,
    "belegt": false
   },
   {
@@ -2817,6 +2805,18 @@
    "belegt": false
   },
   {
+   "liga": "Australian A-League Men",
+   "n": 145,
+   "wins": 75,
+   "hit": 0.5172,
+   "hitLb": 0.4493,
+   "roi": -0.0323,
+   "roiLb": -0.1737,
+   "pl": -4.69,
+   "clv": 0.511,
+   "belegt": false
+  },
+  {
    "liga": "Bulgarian A League",
    "n": 181,
    "wins": 91,
@@ -2949,18 +2949,6 @@
    "belegt": false
   },
   {
-   "liga": "Australian A-League Men",
-   "n": 138,
-   "wins": 70,
-   "hit": 0.5072,
-   "hitLb": 0.4378,
-   "roi": -0.042,
-   "roiLb": -0.1885,
-   "pl": -5.79,
-   "clv": 0.524,
-   "belegt": false
-  },
-  {
    "liga": "Swiss Challenge League",
    "n": 124,
    "wins": 62,
@@ -3033,18 +3021,6 @@
    "belegt": false
   },
   {
-   "liga": "Salvadoran Primera Division",
-   "n": 149,
-   "wins": 71,
-   "hit": 0.4765,
-   "hitLb": 0.4102,
-   "roi": -0.0506,
-   "roiLb": -0.1965,
-   "pl": -7.54,
-   "clv": -0.893,
-   "belegt": false
-  },
-  {
    "liga": "Friendlies International U20",
    "n": 77,
    "wins": 40,
@@ -3102,6 +3078,18 @@
    "roiLb": -0.202,
    "pl": -4.22,
    "clv": -0.115,
+   "belegt": false
+  },
+  {
+   "liga": "Salvadoran Primera Division",
+   "n": 156,
+   "wins": 74,
+   "hit": 0.4744,
+   "hitLb": 0.4096,
+   "roi": -0.0624,
+   "roiLb": -0.2038,
+   "pl": -9.74,
+   "clv": -0.402,
    "belegt": false
   },
   {
@@ -3561,18 +3549,6 @@
    "belegt": false
   },
   {
-   "liga": "Romanian Cup",
-   "n": 106,
-   "wins": 53,
-   "hit": 0.5,
-   "hitLb": 0.4211,
-   "roi": -0.1023,
-   "roiLb": -0.2703,
-   "pl": -10.84,
-   "clv": 0.573,
-   "belegt": false
-  },
-  {
    "liga": "English Women's Matches",
    "n": 35,
    "wins": 20,
@@ -3645,6 +3621,18 @@
    "belegt": false
   },
   {
+   "liga": "Romanian Cup",
+   "n": 105,
+   "wins": 52,
+   "hit": 0.4952,
+   "hitLb": 0.4161,
+   "roi": -0.1166,
+   "roiLb": -0.2845,
+   "pl": -12.24,
+   "clv": 0.522,
+   "belegt": false
+  },
+  {
    "liga": "Saudi 2nd Division",
    "n": 68,
    "wins": 33,
@@ -3702,6 +3690,18 @@
    "roiLb": -0.2919,
    "pl": 0.36,
    "clv": 0.536,
+   "belegt": false
+  },
+  {
+   "liga": "Norwegian Cup",
+   "n": 35,
+   "wins": 20,
+   "hit": 0.5714,
+   "hitLb": 0.4336,
+   "roi": -0.038,
+   "roiLb": -0.2927,
+   "pl": -1.33,
+   "clv": 1.052,
    "belegt": false
   },
   {
@@ -4454,22 +4454,22 @@
    "strom": "betfair",
    "n": 6837,
    "status": "freigegeben",
-   "grund": "ROI belegt (Untergrenze +47.1 %) — für diese Schublade wird gar kein CLV erhoben. Unbekannt ist kein Nein, aber auch kein Ja.",
-   "roi": 0.581,
-   "pl": 3972.42,
-   "roiLb": 0.4714,
+   "grund": "ROI belegt (Untergrenze +47.2 %) — für diese Schublade wird gar kein CLV erhoben. Unbekannt ist kein Nein, aber auch kein Ja.",
+   "roi": 0.5813,
+   "pl": 3974.59,
+   "roiLb": 0.4717,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
    "clvOg": null,
    "fehltN": 0,
-   "noetigNRoi": 244,
+   "noetigNRoi": 243,
    "noetigNClv": null,
    "noetigGrund": null,
    "entfernung": {
-    "median": 245,
-    "lo": 198,
-    "hi": 317,
+    "median": 242,
+    "lo": 199,
+    "hi": 303,
     "nieAnteil": 0.0,
     "schaetzbar": true
    },
@@ -4493,34 +4493,34 @@
     "roiBei": 0.0529,
     "rausgefallen": 0,
     "nNeu": 343,
-    "roiNeu": 10.5795
+    "roiNeu": 10.5855
    }
   },
   {
    "schublade": "Konjunktion · gehalten (Haltepreis)",
    "strom": "betfair",
-   "n": 1595,
+   "n": 1596,
    "status": "freigegeben",
    "grund": "ROI belegt (Untergrenze +1.2 %) — für diese Schublade wird gar kein CLV erhoben. Unbekannt ist kein Nein, aber auch kein Ja.",
-   "roi": 0.0497,
-   "pl": 79.23,
-   "roiLb": 0.0119,
+   "roi": 0.0502,
+   "pl": 80.18,
+   "roiLb": 0.0125,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
    "clvOg": null,
    "fehltN": 0,
-   "noetigNRoi": 923,
+   "noetigNRoi": 903,
    "noetigNClv": null,
    "noetigGrund": null,
    "entfernung": {
-    "median": 845,
-    "lo": 284,
-    "hi": 7752,
+    "median": 825,
+    "lo": 276,
+    "hi": 7758,
     "nieAnteil": 0.017,
     "schaetzbar": false
    },
-   "alterTage": 0.3,
+   "alterTage": 0.0,
    "art": "konjunktion_gehalten",
    "quelle": "killer_ledger.json",
    "seitFreigabe": {
@@ -4528,8 +4528,8 @@
     "nBei": 1214,
     "roiBei": 0.0437,
     "rausgefallen": 8,
-    "nNeu": 381,
-    "roiNeu": 0.0688
+    "nNeu": 382,
+    "roiNeu": 0.0709
    }
   },
   {
@@ -5287,11 +5287,11 @@
    "strom": "betfair",
    "n": 6067,
    "status": "kandidat",
-   "grund": "ROI belegt (Untergrenze +0.1 %) — aber von 428 gleichzeitig geprüften Schubladen legt der Zufall allein 21.4 über diese Hürde, und drüber liegen 25. Freigabe erst nach Bestätigung nach vorn.",
-   "roi": 0.0218,
-   "pl": 132.26,
-   "roiLb": 0.0006,
-   "clv": -0.65,
+   "grund": "ROI belegt (Untergrenze +0.0 %) — aber von 428 gleichzeitig geprüften Schubladen legt der Zufall allein 21.4 über diese Hürde, und drüber liegen 25. Freigabe erst nach Bestätigung nach vorn.",
+   "roi": 0.0214,
+   "pl": 129.83,
+   "roiLb": 0.0003,
+   "clv": -0.64,
    "clvLb": null,
    "clvUrteil": "gemessen, nicht belegt",
    "clvOg": null,
@@ -5363,7 +5363,7 @@
    "grund": "ROI nicht belegt über null",
    "roi": 0.0257,
    "pl": 164.17,
-   "roiLb": -0.0011,
+   "roiLb": -0.0012,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -5466,14 +5466,14 @@
    "naeherung": false
   },
   {
-   "schublade": "Over/Under 2.5 Goals",
+   "schublade": "First Half Goals 0.5",
    "strom": "betfair",
-   "n": 6167,
+   "n": 5420,
    "status": "geprueft",
    "grund": "ROI nicht belegt über null",
-   "roi": 0.0041,
-   "pl": 25.28,
-   "roiLb": -0.0167,
+   "roi": 0.0048,
+   "pl": 26.02,
+   "roiLb": -0.017,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -5488,14 +5488,14 @@
    "naeherung": false
   },
   {
-   "schublade": "First Half Goals 0.5",
+   "schublade": "Over/Under 2.5 Goals",
    "strom": "betfair",
-   "n": 5420,
+   "n": 6167,
    "status": "geprueft",
    "grund": "ROI nicht belegt über null",
-   "roi": 0.0042,
-   "pl": 22.76,
-   "roiLb": -0.0176,
+   "roi": 0.0037,
+   "pl": 22.82,
+   "roiLb": -0.0171,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -5515,9 +5515,9 @@
    "n": 5113,
    "status": "geprueft",
    "grund": "ROI nicht belegt über null",
-   "roi": 0.0036,
-   "pl": 18.41,
-   "roiLb": -0.0207,
+   "roi": 0.0026,
+   "pl": 13.29,
+   "roiLb": -0.0217,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -5603,9 +5603,9 @@
    "n": 5883,
    "status": "geprueft",
    "grund": "ROI nicht belegt über null",
-   "roi": -0.0032,
-   "pl": -18.83,
-   "roiLb": -0.0255,
+   "roi": -0.003,
+   "pl": -17.65,
+   "roiLb": -0.0253,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -5669,9 +5669,9 @@
    "n": 4962,
    "status": "geprueft",
    "grund": "ROI nicht belegt über null",
-   "roi": 0.0019,
-   "pl": 9.43,
-   "roiLb": -0.0309,
+   "roi": 0.0012,
+   "pl": 5.95,
+   "roiLb": -0.0316,
    "clv": null,
    "clvLb": null,
    "clvUrteil": "nicht erhoben",
@@ -14061,7 +14061,7 @@
    "noetigNClv": null,
    "noetigGrund": null,
    "fehltN": 0,
-   "alterTage": 33.2,
+   "alterTage": 33.3,
    "art": "conviction",
    "wert": 6
   },
