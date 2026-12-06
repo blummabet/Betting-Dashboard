@@ -25,9 +25,9 @@
       "ok": false,
       "nFail": 3,
       "failures": [
-        "36352774: zuletzt 38.960 € und Anpfiff erst in 24.6 h — trotzdem nicht mehr im Feed",
-        "36365061: zuletzt 65.428 € und Anpfiff erst in 48.6 h — trotzdem nicht mehr im Feed",
-        "36364325: zuletzt 77.399 € und Anpfiff erst in 48.6 h — trotzdem nicht mehr im Feed"
+        "36352774: zuletzt 38.960 € und Anpfiff erst in 24.3 h — trotzdem nicht mehr im Feed",
+        "36365061: zuletzt 65.428 € und Anpfiff erst in 48.3 h — trotzdem nicht mehr im Feed",
+        "36364325: zuletzt 77.399 € und Anpfiff erst in 48.3 h — trotzdem nicht mehr im Feed"
       ],
       "note": "Der Detail-Deckel darf nicht das teuerste Spiel schneiden — genau das ist am 08.09. passiert (alle vier CL-Spiele, Real Madrid mit 102.861 €)."
     },
@@ -35,11 +35,9 @@
       "id": "nahe_spiele_im_feed",
       "label": "Bald anpfeifende Spiele sind im Feed",
       "severity": "error",
-      "ok": false,
-      "nFail": 1,
-      "failures": [
-        "nur 27 von 35 Spielen mit Anpfiff in 6.0 h im Feed — fehlt u. a.: Rosario Central v Boca Juniors (Argentinian Primera Division); Tristan Suarez v Colon (Argentinian Primera Nacional); Diriangen FC v Real Esteli FC (Nicaraguan Primera Division)"
-      ],
+      "ok": true,
+      "nFail": 0,
+      "failures": [],
       "note": "Der Detail-Deckel darf den heutigen Abend nicht fuer die Vorschau opfern — am 12.10. fehlten alle Spiele der naechsten 6 h (Orsomarso, 11.904 € HZ)."
     },
     {
@@ -94,21 +92,27 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Kontingent: 451891 verbraucht, 4548109 uebrig"
+      "note": "Kontingent: 452629 verbraucht, 4547371 uebrig"
     },
     {
       "id": "anker_namensabgleich",
       "label": "Pinnacle-Anker scheitert nicht am eigenen Abgleich",
       "severity": "warn",
       "ok": false,
-      "nFail": 4,
+      "nFail": 10,
       "failures": [
-        "Moca FC v Vega Real (Other Competitions Soccer): name — bester Kandidat „Girona FC v Real Valladolid CF“",
+        "Moca FC v Vega Real (Other Competitions Soccer): name — bester Kandidat „Atlético Madrid v Real Betis“",
+        "Antofagasta v San Marcos (Chilean Primera B): name — bester Kandidat „Vancouver Whitecaps FC v San Jose Earthquakes“",
+        "San Luis v Deportes Recoleta (Chilean Primera B): name — bester Kandidat „Vancouver Whitecaps FC v San Jose Earthquakes“",
+        "Al Wasl v Al-Ittihad (AFC Champions League): zeit — bester Kandidat „Al-Ittihad v Al-Ahli“ · 97.5h Anpfiff-Abstand",
+        "Al-Quadisiya (KSA) v Al Shamal (AFC Champions League): zeit — bester Kandidat „Al-Faisaly KSA FC v Al-Khaleej“ · 70.8h Anpfiff-Abstand",
+        "Al-Hilal v Al Ain (AFC Champions League): zeit — bester Kandidat „Al-Kholood v Al-Hilal“ · 92.6h Anpfiff-Abstand",
+        "Al-Sadd v Al Quwa Al Jawiya (AFC Champions League): zeit — bester Kandidat „Al-Faisaly KSA FC v Al-Khaleej“ · 68.5h Anpfiff-Abstand",
         "Estoril Praia v Guimaraes (Portuguese Primeira Liga): name — bester Kandidat „Estoril v Vitória SC“",
-        "OHiggins v Coquimbo Unido (Chilean Primera Division): name — bester Kandidat „O'Higgins v Coquimbo Unido“",
-        "Ham-Kam v Sandefjord (Norwegian Eliteserien): name — bester Kandidat „HamKam v Sandefjord“"
+        "Ham-Kam v Sandefjord (Norwegian Eliteserien): name — bester Kandidat „HamKam v Sandefjord“",
+        "OHiggins v Coquimbo Unido (Chilean Primera Division): name — bester Kandidat „O'Higgins v Coquimbo Unido“"
       ],
-      "note": "ohne Anker: kein_kandidat 29 · kein_pinnacle 2 · name 4. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
+      "note": "ohne Anker: kein_kandidat 34 · name 6 · zeit 4. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
     },
     {
       "id": "pinnacle_nicht_verworfen",
@@ -117,7 +121,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Quelle ohne Pinnacle: 2 — Getafe v Valencia (11 Buecher, ohne Pinnacle); PAOK v NFC Volos (11 Buecher, ohne Pinnacle)"
+      "note": "Quelle ohne Pinnacle: 0"
     },
     {
       "id": "totals_vollstaendig",
@@ -126,7 +130,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Totals: 11 gewollt, 11 abgerufen, 0 mit Daten"
+      "note": "Totals: 9 gewollt, 9 abgerufen, 0 mit Daten"
     },
     {
       "id": "consensus_anchor_coverage",
@@ -192,6 +196,6 @@
       "note": "betfair_public_eval.py wertet Treffer/ROI der oeffentlichen Moneyflow-Signale aus. Nur geprueft, wenn die Datei einen Zeitstempel fuehrt."
     }
   ],
-  "nFail": 3,
-  "generatedAt": "2026-12-06T19:24:51.916227+00:00"
+  "nFail": 2,
+  "generatedAt": "2026-12-06T19:39:56.199631+00:00"
 }
