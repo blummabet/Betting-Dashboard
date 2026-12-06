@@ -88,16 +88,19 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Kontingent: 404834 verbraucht, 4595166 uebrig"
+      "note": "Kontingent: 405609 verbraucht, 4594391 uebrig"
     },
     {
       "id": "anker_namensabgleich",
       "label": "Pinnacle-Anker scheitert nicht am eigenen Abgleich",
       "severity": "warn",
       "ok": false,
-      "nFail": 13,
+      "nFail": 14,
       "failures": [
         "Nara Club v FC Osaka (Japanese J League 3): name — bester Kandidat „Gamba Osaka v Yokohama F Marinos“",
+        "Tottori v Kagoshima Utd (Japanese J League 3): name — bester Kandidat „Jeonbuk Hyundai Motors v Incheon United“",
+        "Kamatamare Sanuki v Fukushima Utd (Japanese J League 3): name — bester Kandidat „Jeonbuk Hyundai Motors v Incheon United“",
+        "Real Madrid Castilla v Real Jaen (Spanish Primera Federación): zeit — bester Kandidat „Atlético Madrid v Real Betis“ · 9.0h Anpfiff-Abstand",
         "Al-Hilal v Al Ain (AFC Champions League): zeit — bester Kandidat „Al-Kholood v Al-Hilal“ · 92.6h Anpfiff-Abstand",
         "Al-Sadd v Al Quwa Al Jawiya (AFC Champions League): zeit — bester Kandidat „Al-Faisaly KSA FC v Al-Khaleej“ · 68.5h Anpfiff-Abstand",
         "Al Wasl v Al-Ittihad (AFC Champions League): zeit — bester Kandidat „Al-Ittihad v Al-Ahli“ · 97.5h Anpfiff-Abstand",
@@ -106,12 +109,10 @@
         "Al Gharafa v Al Nassr (AFC Champions League): zeit — bester Kandidat „Al-Nassr v Al-Shabab“ · 97.5h Anpfiff-Abstand",
         "Al Ahli v Al Ahli (UAE) (AFC Champions League): zeit — bester Kandidat „Al-Ittihad v Al-Ahli“ · 71.2h Anpfiff-Abstand",
         "Al Jeel v Al-Anwar Club (Saudi 1st Division): zeit — bester Kandidat „Al-Qadsiah v Al-Fateh“ · 119.7h Anpfiff-Abstand",
-        "Buriram Utd v Port FC (Thai League 1): name — bester Kandidat „Newcastle United v Sunderland“",
         "Al-Ula FC v Al-Saqer FC (Saudi 1st Division): zeit — bester Kandidat „Al-Qadsiah v Al-Fateh“ · 119.1h Anpfiff-Abstand",
-        "Real Madrid Castilla v Real Jaen (Spanish Primera Federación): zeit — bester Kandidat „Atlético Madrid v Real Betis“ · 9.0h Anpfiff-Abstand",
         "Al Orubah v Al Taee (Saudi 1st Division): zeit — bester Kandidat „Al-Qadsiah v Al-Fateh“ · 119.3h Anpfiff-Abstand"
       ],
-      "note": "ohne Anker: kein_kandidat 69 · kein_pinnacle 1 · name 3 · zeit 10. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
+      "note": "ohne Anker: kein_kandidat 68 · name 4 · zeit 10. Loesung bei „name“: Alias in betfair_consensus._ALIAS."
     },
     {
       "id": "pinnacle_nicht_verworfen",
@@ -120,7 +121,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Quelle ohne Pinnacle: 1 — Cruz Azul v Toluca (14 Buecher, ohne Pinnacle)"
+      "note": "Quelle ohne Pinnacle: 0"
     },
     {
       "id": "totals_vollstaendig",
@@ -129,7 +130,7 @@
       "ok": true,
       "nFail": 0,
       "failures": [],
-      "note": "Totals: 9 gewollt, 9 abgerufen, 0 mit Daten"
+      "note": "Totals: 8 gewollt, 8 abgerufen, 0 mit Daten"
     },
     {
       "id": "consensus_anchor_coverage",
@@ -196,5 +197,5 @@
     }
   ],
   "nFail": 1,
-  "generatedAt": "2026-12-06T04:53:26.505709+00:00"
+  "generatedAt": "2026-12-06T05:08:16.688064+00:00"
 }
