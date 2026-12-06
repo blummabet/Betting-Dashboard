@@ -1,13 +1,13 @@
 {
   "slug": "betfair",
   "workflow": "🟡 Betfair Radar (Betwatch)",
-  "updatedAt": "2026-12-06T06:08:25.566408+00:00",
+  "updatedAt": "2026-12-06T06:23:22.360454+00:00",
   "ok": true,
   "kadenz": {
     "nLaeufe": 20,
-    "spanneH": 4.7,
-    "proTag": 97.6,
-    "lueckeMinMin": 10.1,
+    "spanneH": 4.8,
+    "proTag": 95.9,
+    "lueckeMinMin": 14.5,
     "lueckeMedianMin": 15.0,
     "lueckeMaxMin": 15.4,
     "sollProTag": null,
@@ -21,9 +21,24 @@
     "verdraengt": 0,
     "spanneH": 742.3,
     "erzeugtProTag": 3.2,
-    "widerspruch": "erzeugtProTag 3.2 gegen eine gemessene Kadenz von 97.6/Tag (Faktor 30.5) — die Kadenz ist gegen betfair und poly-global auf ein Prozent geprueft, diese Zahl nicht. NICHT als Beleg verwenden."
+    "widerspruch": "erzeugtProTag 3.2 gegen eine gemessene Kadenz von 95.9/Tag (Faktor 30.0) — die Kadenz ist gegen betfair und poly-global auf ein Prozent geprueft, diese Zahl nicht. NICHT als Beleg verwenden."
   },
   "runs": [
+    {
+      "ts": "2026-12-06T06:23:22.360454+00:00",
+      "workflow": "🟡 Betfair Radar (Betwatch)",
+      "runId": "47617546835",
+      "runUrl": "https://github.com/blummabet/Betting-Dashboard/actions/runs/47617546835",
+      "nSteps": 43,
+      "apiError": null,
+      "ok": true,
+      "failures": [],
+      "createdAt": "2026-12-06T06:22:00Z",
+      "startedAt": "2026-12-06T06:22:00Z",
+      "wartetS": 0.0,
+      "laeuftSeitS": 82.4,
+      "event": "workflow_dispatch"
+    },
     {
       "ts": "2026-12-06T06:08:25.566408+00:00",
       "workflow": "🟡 Betfair Radar (Betwatch)",
@@ -308,21 +323,6 @@
       "wartetS": 0.0,
       "laeuftSeitS": 99.6,
       "event": "workflow_dispatch"
-    },
-    {
-      "ts": "2026-12-06T01:28:08.007679+00:00",
-      "workflow": "🟡 Betfair Radar (Betwatch)",
-      "runId": "47593094948",
-      "runUrl": "https://github.com/blummabet/Betting-Dashboard/actions/runs/47593094948",
-      "nSteps": 43,
-      "apiError": null,
-      "ok": true,
-      "failures": [],
-      "createdAt": "2026-12-06T01:26:28Z",
-      "startedAt": "2026-12-06T01:26:28Z",
-      "wartetS": 0.0,
-      "laeuftSeitS": 100.0,
-      "event": "schedule"
     }
   ]
 }
