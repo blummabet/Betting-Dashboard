@@ -1,12 +1,12 @@
 {
   "slug": "betfair",
   "workflow": "🟡 Betfair Radar (Betwatch)",
-  "updatedAt": "2026-12-07T11:41:10.337157+00:00",
+  "updatedAt": "2026-12-07T11:56:37.106511+00:00",
   "ok": true,
   "kadenz": {
     "nLaeufe": 20,
     "spanneH": 4.8,
-    "proTag": 96.0,
+    "proTag": 95.2,
     "lueckeMinMin": 1.5,
     "lueckeMedianMin": 15.1,
     "lueckeMaxMin": 29.6,
@@ -21,9 +21,24 @@
     "verdraengt": 0,
     "spanneH": 746.2,
     "erzeugtProTag": 3.2,
-    "widerspruch": "erzeugtProTag 3.2 gegen eine gemessene Kadenz von 96.0/Tag (Faktor 30.0) — die Kadenz ist gegen betfair und poly-global auf ein Prozent geprueft, diese Zahl nicht. NICHT als Beleg verwenden."
+    "widerspruch": "erzeugtProTag 3.2 gegen eine gemessene Kadenz von 95.2/Tag (Faktor 29.8) — die Kadenz ist gegen betfair und poly-global auf ein Prozent geprueft, diese Zahl nicht. NICHT als Beleg verwenden."
   },
   "runs": [
+    {
+      "ts": "2026-12-07T11:56:37.106511+00:00",
+      "workflow": "🟡 Betfair Radar (Betwatch)",
+      "runId": "47814774550",
+      "runUrl": "https://github.com/blummabet/Betting-Dashboard/actions/runs/47814774550",
+      "nSteps": 43,
+      "apiError": null,
+      "ok": true,
+      "failures": [],
+      "createdAt": "2026-12-07T11:55:00Z",
+      "startedAt": "2026-12-07T11:55:00Z",
+      "wartetS": 0.0,
+      "laeuftSeitS": 97.1,
+      "event": "workflow_dispatch"
+    },
     {
       "ts": "2026-12-07T11:41:10.337157+00:00",
       "workflow": "🟡 Betfair Radar (Betwatch)",
@@ -308,21 +323,6 @@
       "wartetS": 0.0,
       "laeuftSeitS": 94.2,
       "event": "schedule"
-    },
-    {
-      "ts": "2026-12-07T06:56:08.570390+00:00",
-      "workflow": "🟡 Betfair Radar (Betwatch)",
-      "runId": "47767506600",
-      "runUrl": "https://github.com/blummabet/Betting-Dashboard/actions/runs/47767506600",
-      "nSteps": 43,
-      "apiError": null,
-      "ok": true,
-      "failures": [],
-      "createdAt": "2026-12-07T06:54:27Z",
-      "startedAt": "2026-12-07T06:54:27Z",
-      "wartetS": 0.0,
-      "laeuftSeitS": 101.6,
-      "event": "workflow_dispatch"
     }
   ]
 }
