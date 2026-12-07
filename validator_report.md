@@ -1,11 +1,11 @@
-# 🟡 Picks Validator — 07.12.2026 00:27
+# 🟡 Picks Validator — 07.12.2026 11:35
 
-**6 Spiele geprüft** · 🔴 0 Fehler · 🟡 5 Warnungen · 🔵 22 Hinweise
+**7 Spiele geprüft** · 🔴 0 Fehler · 🟡 5 Warnungen · 🔵 24 Hinweise
 
 ```
 =================================================================
   🐕 CocoBet — Picks Logik-Check
-  07.12.2026 00:27
+  07.12.2026 11:35
   Filter: nächste 3 Tag(e)
 =================================================================
 
@@ -31,6 +31,12 @@
 ─────────────────────────────────────────────────────────────────
   🇪🇸 La Liga  (rl=22)
 ─────────────────────────────────────────────────────────────────
+  🔵 HINWEIS [CARDS35_LOW_FV]
+     📅 09.12.2026  Rayo Vallecano vs Athletic Club
+     Liga-Baserate=3.4 → Poisson FV für Über 3.5 Karten = 44.2% (typische Quote ~1.80 → impl.Prob ~55.6%; Lücke ~+11.4%). FV-Gate (GOALS_REAL=0.05 → flaggt unter 50.6%) sollte Karten-3.5-Pick blocken. Kein refAvg im Validator — JS-Ergebnis kann durch hohen refAvg abweichen.
+  🔵 HINWEIS [CARDS45_LOW_FV]
+     📅 09.12.2026  Rayo Vallecano vs Athletic Club
+     Liga-Baserate=3.4 → Poisson FV für Über 4.5 Karten = 25.6%. JS-FV-Gate blockt falls Bookie-Quote zu kurz — aber refAvg kann das Bild drehen. Kein refAvg im Validator — JS-Ergebnis zählt, dieser Check ist nur Hinweis.
   🔵 HINWEIS [CARDS35_LOW_FV]
      📅 07.12.2026  Sevilla vs Malaga
      Liga-Baserate=3.4 → Poisson FV für Über 3.5 Karten = 44.2% (typische Quote ~1.80 → impl.Prob ~55.6%; Lücke ~+11.4%). FV-Gate (GOALS_REAL=0.05 → flaggt unter 50.6%) sollte Karten-3.5-Pick blocken. Kein refAvg im Validator — JS-Ergebnis kann durch hohen refAvg abweichen.
@@ -111,9 +117,9 @@
      Hibernian expH≈1.20 (statischer Proxy) → FV über 1.5 = 33.7%. JS-expH aus xG/Att-Strength typischerweise höher — Gate greift dort zuverlässiger.
 
 ═════════════════════════════════════════════════════════════════
-  Geprüft: 6 Spiele
+  Geprüft: 7 Spiele
   🟡 5 Warnungen — manuelle Prüfung empfohlen
-  🔵 22 Hinweise — Pick-Richtung kontrollieren
+  🔵 24 Hinweise — Pick-Richtung kontrollieren
 ═════════════════════════════════════════════════════════════════
 
 ```
