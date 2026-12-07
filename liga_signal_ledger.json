@@ -2,8 +2,8 @@
   "_meta": {
     "description": "Append-only Lern-Gedächtnis: je aufgelöster Card-Pick ein Snapshot der gefeuerten Signale + Outcome. Quelle für update_signal_weights.py (Bayesian-Loop). Dedup nach matchKey|market.",
     "version": "1.0",
-    "updated_at": "2026-12-07T19:23:26Z",
-    "total_records": 441,
+    "updated_at": "2026-12-07T21:04:43Z",
+    "total_records": 442,
     "oddsBackfilled": "2026-09-06 — Quote/entryOdd aus den Pick-Dateien nachgetragen; der Ledger trug sie nie (0 von 318)."
   },
   "records": [
@@ -628,7 +628,7 @@
           "score": 0.66
         }
       ],
-      "resolvedAt": "2026-12-07T19:23:25Z",
+      "resolvedAt": "2026-12-07T21:04:43Z",
       "source": "steam",
       "convictionScore": 6,
       "lateEntry": true,
@@ -18837,6 +18837,58 @@
       "clvBasis": "fair"
     },
     {
+      "key": "ITA-14-517-488|Doppelte Chance — 1X",
+      "matchKey": "ITA-14-517-488",
+      "market": "Doppelte Chance — 1X",
+      "result": "WIN",
+      "signals": [
+        {
+          "name": "form_trend",
+          "score": -0.93
+        },
+        {
+          "name": "h2h_pattern",
+          "score": -1.2
+        },
+        {
+          "name": "xg_strength",
+          "score": 2.77
+        },
+        {
+          "name": "lineup_signal",
+          "score": -2.58
+        },
+        {
+          "name": "form_rating",
+          "score": 3.1
+        },
+        {
+          "name": "topscorer_momentum",
+          "score": -0.73
+        },
+        {
+          "name": "transfer_shift",
+          "score": 0.48
+        },
+        {
+          "name": "betfair_money",
+          "score": 2.4
+        }
+      ],
+      "resolvedAt": "2026-12-07T21:04:40Z",
+      "source": "steam",
+      "convictionScore": 5,
+      "lateEntry": true,
+      "engineVersion": "v1",
+      "clvPP": -4.4,
+      "clvResolved": true,
+      "odds": 1.35,
+      "entryOdd": 1.35,
+      "entryBook": "soft",
+      "processVerdict": "JUSTIFIED",
+      "clvBasis": "roh"
+    },
+    {
       "key": "ITA-2-1579-494|Über 2.5 Tore",
       "matchKey": "ITA-2-1579-494",
       "market": "Über 2.5 Tore",
@@ -20953,7 +21005,7 @@
           "score": 2.05
         }
       ],
-      "resolvedAt": "2026-12-07T19:23:25Z",
+      "resolvedAt": "2026-12-07T21:04:43Z",
       "source": "steam",
       "convictionScore": 5,
       "lateEntry": true,
