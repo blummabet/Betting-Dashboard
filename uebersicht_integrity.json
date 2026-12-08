@@ -200,11 +200,11 @@
       "label": "Fade-Unter: haelt die Kontrollgruppe?",
       "severity": "error",
       "failures": [
-        "Match Odds H: der Fade gewinnt hier BELEGT (+10.4 %, UG +6.1 %, Geldseite +1.4 pp) — die Rechnung misst sich selbst, der Befund traegt nicht"
+        "Match Odds H: der Fade gewinnt hier BELEGT (+10.1 %, UG +5.7 %, Geldseite +1.5 pp) — die Rechnung misst sich selbst, der Befund traegt nicht"
       ],
       "nFail": 1,
       "ok": false,
-      "hinweis": "seit Vorregistrierung n=6867 (UG +47.5 %) · Rueckblick n=0, nicht Teil des Urteils."
+      "hinweis": "seit Vorregistrierung n=6855 (UG +48.7 %) · Rueckblick n=0, nicht Teil des Urteils."
     },
     {
       "label": "CLV-Urteil passt zur CLV-Zahl",
@@ -254,8 +254,8 @@
       "label": "Positionswert ist frisch",
       "severity": "warn",
       "failures": [
-        "liga_poly_balance.json: Positionswert $14.81 stammt aus einem Lauf vor 1055 h — die Datei selbst ist 1055 h alt — der Produzent laeuft nicht, das ist kein API-Problem",
-        "mls_poly_balance.json: Positionswert $0.00 stammt aus einem Lauf vor 1044 h — die Datei selbst ist 1044 h alt — der Produzent laeuft nicht, das ist kein API-Problem"
+        "liga_poly_balance.json: Positionswert $14.81 stammt aus einem Lauf vor 1064 h — die Datei selbst ist 1064 h alt — der Produzent laeuft nicht, das ist kein API-Problem",
+        "mls_poly_balance.json: Positionswert $0.00 stammt aus einem Lauf vor 1054 h — die Datei selbst ist 1054 h alt — der Produzent laeuft nicht, das ist kein API-Problem"
       ],
       "nFail": 2,
       "ok": false,
@@ -265,7 +265,7 @@
       "label": "Public-Stille ist erklaert",
       "severity": "warn",
       "failures": [
-        "Betfair-Public schweigt seit 29 Tagen (2026-11-08), obwohl Alarme ankamen — sie bleiben haengen an: einseitig (682), drift (284), fix (263)"
+        "Betfair-Public schweigt seit 29 Tagen (2026-11-09), obwohl Alarme ankamen — sie bleiben haengen an: einseitig (640), drift (270), fix (261)"
       ],
       "nFail": 1,
       "ok": false,
@@ -277,7 +277,7 @@
       "failures": [],
       "nFail": 0,
       "ok": true,
-      "hinweis": "2056 Zeilen · 2030 abgerechnet · 7 offen"
+      "hinweis": "2057 Zeilen · 2038 abgerechnet · 0 offen"
     },
     {
       "label": "Artefakte sind lesbar",
@@ -324,24 +324,22 @@
     {
       "label": "Datenbau ist nicht stehengeblieben",
       "severity": "error",
-      "failures": [
-        "liga-data.json: der Datenbau hat zuletzt vor 20 h geschrieben — entweder ist der Cron ausgefallen oder ein anderer Workflow hat einen aelteren Stand darueber committet"
-      ],
-      "nFail": 1,
-      "ok": false,
+      "failures": [],
+      "nFail": 0,
+      "ok": true,
       "hinweis": ""
     },
     {
       "label": "Serien-Buch zeigt beide Buecher",
       "severity": "warn",
       "failures": [
-        "die beiden Serien-Buecher sind 7.6 h auseinander (Liga 1340.3 h, MLS 1348.0 h) — ein gemeinsamer Stempel unterschlaegt den aelteren"
+        "die beiden Serien-Buecher sind 7.6 h auseinander (Liga 1349.4 h, MLS 1357.1 h) — ein gemeinsamer Stempel unterschlaegt den aelteren"
       ],
       "nFail": 1,
       "ok": false,
       "hinweis": "Liga n=95 · MLS n=82 · Urteil beide 'Erwartung zu duenn'"
     }
   ],
-  "nFail": 12,
-  "generatedAt": "2026-12-07T21:04:45.602439+00:00"
+  "nFail": 11,
+  "generatedAt": "2026-12-08T06:10:22.028612+00:00"
 }
