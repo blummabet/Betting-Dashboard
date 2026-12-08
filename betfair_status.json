@@ -75,10 +75,12 @@
     {
       "id": "consensus_fresh",
       "label": "Konsens frisch (Zweitmeinung wird gebaut)",
-      "severity": "error",
-      "ok": true,
-      "nFail": 0,
-      "failures": [],
+      "severity": "warn",
+      "ok": false,
+      "nFail": 1,
+      "failures": [
+        "Konsens: juengster Stand vor 1.5 h (> 1.5 h erwartet) · 15 Spiele, 14 mit Anker"
+      ],
       "note": "betfair_consensus.json speist die Zweitmeinung der Trades-Frisch-Push. Steht generatedAt, ist die Zweitmeinung alt."
     },
     {
@@ -204,6 +206,6 @@
       "note": "betfair_public_eval.py wertet Treffer/ROI der oeffentlichen Moneyflow-Signale aus. Nur geprueft, wenn die Datei einen Zeitstempel fuehrt."
     }
   ],
-  "nFail": 1,
-  "generatedAt": "2026-12-08T10:13:37.015647+00:00"
+  "nFail": 2,
+  "generatedAt": "2026-12-08T10:28:22.926514+00:00"
 }
