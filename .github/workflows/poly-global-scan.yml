@@ -85,6 +85,7 @@ jobs:
         timeout-minutes: 5
 
       - name: 🎯 Cross-Sport Poly-Radar (Poly vs Pinnacle, read-only)
+        if: false   # 08.12.2026 (Lucas): Odds API gekündigt, endet 22.12. — Schritt aus
         run: ${{ env.POLY_PYTHON }} poly_cross_sport.py
         continue-on-error: true
         env:

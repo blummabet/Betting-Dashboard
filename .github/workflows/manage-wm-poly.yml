@@ -114,6 +114,7 @@ jobs:
         continue-on-error: true
 
       - name: 📈 Pinnacle-Odds frisch (Phase 1 Steam-Frische)
+        if: false   # 08.12.2026 (Lucas): Odds API gekündigt, endet 22.12. — Schritt aus
         run: ${{ env.POLY_PYTHON }} fetch_wm_odds.py
         continue-on-error: true
         env:
